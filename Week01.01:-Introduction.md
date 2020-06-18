@@ -27,15 +27,38 @@ My perspective toward design education is more of craftmanship (please refer to 
 
 ---
 
-Discussion: Visual + Storytelling
-Assignment01: Before & After (6/29)
+## Topic of visualization and interface design in Digital Humanities
 
-(readings/references) 
+
+
+Discussion: Visual + Storytelling
+
+---
+
+## Introduction of Tool and Data, Contents 
+
+- start your visualization journal, interface
+
+---
+
+## Structure of visual storytelling 
+
+- how to construct your visualization
+
+---
+
+## Action items/ Todos
+
+- Assignment01: Before & After (6/29)
+
+---
+
+### readings/references 
 
 Storytelling with data (Ch.1 -2)
 Design as craftsmanship: Bauhaus Manifesto, 1-page (PDF)
 Teaching to see, 40-min (Video)
 Visualize this (Ch. 1)
 
-(tool/ skills)
+tool/ skills
 Framer Basics: drawing, color
