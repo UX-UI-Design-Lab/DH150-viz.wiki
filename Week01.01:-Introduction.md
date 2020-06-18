@@ -1,0 +1,41 @@
+Agenda: 
+1) Course overview - things to remember from the syllabus, about the instructor, about classmates 
+2) Visualization and interface in DH - learning objectives, pedagogical notes, understanding of design approach
+3) Introduction of Tool and Data, Contents - start your visualization journal, interface
+4) Structure of visual storytelling - how to construct your visualization
+---
+
+## Welcome to DH150: visualization and interface design!
+In this first week, the first part, I would like to introduce the basic plans for the next six weeks. 
+
+### Things to remember:
+- we will have six weekly assignments, no midterm/ no final exam. (60%)
+- besides the assignment, there are several activities (30%), which will be counted as attendance/participation
+- you will have at least one moment to present something for other classmates (individual research topic, 10%)
+- there is late work policy, 50% deduction of the total, no re-submission will be graded
+- the course materials will be updated every Monday noon with the two parts (one for Tuesday, one for Thursday). I expect you to work on part1 by Tuesday midnight, and part2 by Thursday midnight (so that the activity due will be set accordingly). The assignment due is by Monday midnight. 
+
+### About the instructor:
+Just because it is helpful to understand the instructor's background - what it mean by the key concepts like visualization and design. Briefly, I was trained in industrial design strongly influenced by Bauhaus design. I learned design from engineering school along with mechanical workshop and technical drawings + 3D modelings. My influencers in design are Prof. BJ Lee (studied in TU Braunschweig, Germany) and Prof. Gunpyo Lee (studied in Illinois Institute of Technology, U.S.A.) who helped me think design in broader than applied/decorative art. Later, I studied German Aesthetics and wrote master's thesis about aesthetic experience based on Immanual Kant's Kritik der Urteilskraft. The other important turning point of my life as a designer is a period in University of Michigan, where I was mentored by a social psychologist Dr. Gonzalez. I learned about bias and judgment especially on perception and design experiment -- deeply influenced by Dr. A. Tversky's works. I wrote the doctoral thesis about Kindchenschema, how much we are influenced by the visual traits of the object in the world -- based on Dr. K. Lorenz's ethological theory. My recent teaching and research was involved with visual communication and design of communication. 
+
+My perspective toward design education is more of craftmanship (please refer to the Bauhaus manifesto) -- it needs efforts and time to be trained to acquire the skills, like visualization, but important thing is it is a skill you can learn, not about inspiration or talent. It is true that some can learn fast than the other, some would have stronger motivation and curiosity to push oneself harder so to reach to a masterly faster (check Outliers by Malcolm Gladwell) -- we should admit that there are some individual differences. But I don't think it is right to make feel someone frustrated who works really hard. The goal of this course is to help you to see the world like "D" designer (. If you start seeing the world as Designers would see, you can understand what is the problem you can fix or improve with your design activity -- or at least you can understand what design theories explain you about and you will know how to take an action.
+
+### About classmates
+
+- What do you know about your classmates? 
+- What do you want your classmates to know about you?
+
+---
+
+Discussion: Visual + Storytelling
+Assignment01: Before & After (6/29)
+
+(readings/references) 
+
+Storytelling with data (Ch.1 -2)
+Design as craftsmanship: Bauhaus Manifesto, 1-page (PDF)
+Teaching to see, 40-min (Video)
+Visualize this (Ch. 1)
+
+(tool/ skills)
+Framer Basics: drawing, color
