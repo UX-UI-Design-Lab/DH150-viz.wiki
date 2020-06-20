@@ -44,6 +44,7 @@ http://www.stat.columbia.edu/~gelman/communication/Wainer1984.pdf
 Schmid:
 https://ia800904.us.archive.org/16/items/HandbookOfGraphicPresentation/HandbookOfGraphicPresentation.pdf
 
+Manuel Lima:
 http://www.visualcomplexity.com/vc/
 
 Nathan Yau:
@@ -52,7 +53,7 @@ https://msucreativecomp.files.wordpress.com/2016/08/data_points.pdf
 Data + Design (data visualization)
 https://orm-atlas2-prod.s3.amazonaws.com/pdf/13a07b19e01a397d8855c0463d52f454.pdf
 
-Mapping:
+Mapping of time:
 https://themorningnews.org/gallery/cartographies-of-time
 
 About interface/ design elements:
@@ -63,9 +64,7 @@ https://blog.datawrapper.de/gendercolor/
 About Digital Humanities:
 [Digital_Humanities, Burdick et al., 2012)](https://www.dropbox.com/s/zcfhiphslciqe2k/9248.pdf?dl=1)
 
-Q4-2: Or, can you share any relevant project you've done in DH about visualization? What kind of (research) question did you wanted to answer and what did you find out?
-
-
+Q4-2: If relevant, can you share any relevant project you've done in DH about visualization? What kind of (research) question did you wanted to answer and what did you find out? What do you feel you are hungry for in this field?
 
 ---
 
@@ -73,18 +72,33 @@ Q4-2: Or, can you share any relevant project you've done in DH about visualizati
 
 - how to construct your visualization
 
+Reading: storytelling with data (chapter1)
+
+I choose this book to follow in the middle level of data visualization and the interface/communication design - the book is very elementary level and easy to follow, a bit limited but clear and simple. Just one easy reading during the summer. (Seriously, you can read it through one weekend) -- and even if you won't be in the design area, you will learn something how to communicate with visuals efficiently. So, I assume that you will AT LEAST read this book through. If you have any (financial) reason not to be able to get the book, please contact me. 
+
+Summary of Ch.1: Important of context
+
+Storytelling is a technique how to tell a story. Not about the story itself (what is the story?) - so before you practice a storytelling, you need to have a story. (that is what the chapter one's saying "explanatory analysis"). Just telling something doesn't make a good storytelling, or won't make any good story automatically. 
+
+The contexts of storytelling: audience + storyteller + THE MESSAGE (action to call) + how.
+
+Q5: "What" are you? Tell us about you in 3-minute story and a big-idea.
+
 ---
 
 ## Introduction of Tool and Data, Contents 
 
 - start your visualization journal, interface
 
----
+Demo: 
 
+---
 
 ## Action items/ Todos
 
+- Share your thoughts on the 5 questions above (this week's activity)
 - Assignment01: Before & After (6/29)
+- Choose the individual research topic and Signup
 
 ---
 
