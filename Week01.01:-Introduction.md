@@ -93,7 +93,7 @@ Q4: "What" are you? Tell us about you in 3-minute story  and a big-idea. Refer t
 
 I will help you to practice on visual-storytelling. I don't assume that you have used any Adobe Products (photoshop, illustrator) or similar but will cover the basic features of visualization that you can do with any relevant graphic authoring tools. I assume that you have at least a computer with internet browser, so the tools I would use will be open-source/free web/apps. I recommend you, though, to use the relatively recent version of thee Chrome browser. I will use [Framer](https://framer.com) for the assignment demo.
 
-05: start your visualization journal, interface -- I will add video demonstration here.
+Q5: start your visualization journal, interface -- I will add video demonstration.
 1) start a project (+ new)
 2) make a frame, choose screen size (Device): MacBook Air (1440 x 900). You can see the related attributes on the right.
 3) change the name of the frame to "FirstScreen" (on the left, you can see the layers)
@@ -102,6 +102,8 @@ I will help you to practice on visual-storytelling. I don't assume that you have
 6) write "I am XXX" as XXX is the short answer of Q4. 
 7) preview (play) and see how the work looks like
 8) share the work and submit the link as the evidence of your activity.
+
+We will revisit this work again. 
 
 ---
 
