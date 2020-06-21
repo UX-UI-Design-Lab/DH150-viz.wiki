@@ -124,7 +124,9 @@ We will revisit this work again.
 [Teaching to see, 40-min](https://vimeo.com/45232468)
 
 [Visualize this, Nathan Yao, Ch. 1](#)
+
 ---
 
+### Practice/ Skills
 
-Framer: drawing a frame, change background color, text
+Framer: drawing a frame, change background color, text-change font-size/font-color, managing a layer
