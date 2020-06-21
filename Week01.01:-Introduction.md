@@ -63,7 +63,7 @@ Pink vs. Blue:
 https://blog.datawrapper.de/gendercolor/
 
 About Digital Humanities:
-[Digital_Humanities, Burdick et al., 2012)](https://www.dropbox.com/s/zcfhiphslciqe2k/9248.pdf?dl=1)
+[Digital_Humanities, Burdick et al., 2012 - p.42-45](https://www.dropbox.com/s/zcfhiphslciqe2k/9248.pdf?dl=1)
 
 Q3-2: If relevant, can you share any relevant project you've done in DH about visualization? What kind of (research) question did you wanted to answer and what did you find out? What do you feel you are hungry for in this field?
 
@@ -91,7 +91,7 @@ Q4: "What" are you? Tell us about you in 3-minute story  and a big-idea. Refer t
 
 ## Introduction of Tool and Data, Contents 
 
-I will help you to practice on visual-storytelling. I don't assume that you have used any Adobe Products (photoshop, illustrator) or similar but will cover the basic features of visualization that you can do with any relevant graphic authoring tools. I assume that you have at least a computer with internet browser, so the tools I would use will be open-source/free web/apps. I recommend you, though, to use the relatively recent version of thee Chrome browser. I will use [Framer](https://framer.com) for the assignment demo.
+I will help you to practice on visual-storytelling. I don't assume that you have used any Adobe Products (photoshop, illustrator) or similar but will cover the basic features of visualization that you can do with any relevant graphic authoring tools. I assume that you have at least a computer with internet browser, so the tools I would use will be open-source/free web/apps. I recommend you, though, to use the relatively recent version of thee Chrome browser. I will use [Framer](https://framer.com) for the assignment demo. This course is too short to cover the data and contents generation/management -- but I will show as detail as possible when I process the data for you. The creative part would be your contents and your visual interpretation, which is the main learning point. 
 
 Q5: start your visualization journal, interface -- I will add video demonstration.
 1) start a project (+ new)
