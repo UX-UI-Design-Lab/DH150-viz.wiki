@@ -93,7 +93,8 @@ Q4: "What" are you? Tell us about you in 3-minute story  and a big-idea. Refer t
 
 I will help you to practice on visual-storytelling. I don't assume that you have used any Adobe Products (photoshop, illustrator) or similar but will cover the basic features of visualization that you can do with any relevant graphic authoring tools. I assume that you have at least a computer with internet browser, so the tools I would use will be open-source/free web/apps. I recommend you, though, to use the relatively recent version of thee Chrome browser. I will use [Framer](https://framer.com) for the assignment demo. This course is too short to cover the data and contents generation/management -- but I will show as detail as possible when I process the data for you. The creative part would be your contents and your visual interpretation, which is the main learning point. 
 
-Q5: start your visualization journal, interface -- I will add video demonstration.
+Q5: As starting your visualization journal, could you try to make something visual about you? 
+
 1) start a project (+ new)
 2) make a frame, choose screen size (Device): MacBook Air (1440 x 900). You can see the related attributes on the right.
 3) change the name of the frame to "FirstScreen" (on the left, you can see the layers)
@@ -103,15 +104,15 @@ Q5: start your visualization journal, interface -- I will add video demonstratio
 7) preview (play) and see how the work looks like
 8) share the work and submit the link as the evidence of your activity.
 
-We will revisit this work again. 
+We will revisit this work again. -- I will add video demonstration.
 
 ---
 
 ## Action items/ Todos
 
 - Share your thoughts on the 5 questions above 
-- Assignment01: Before & After (6/29)
-- Choose the individual research topic and Signup
+- Assignment01: Before & After (6/29) -- the rubric / instructions will be posted by Monday
+- Choose the individual research topic and Signup -- the topics of choice will be by Monday
 
 ---
 
