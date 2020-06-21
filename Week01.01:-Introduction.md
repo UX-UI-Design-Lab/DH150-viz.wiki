@@ -24,14 +24,15 @@ Q1: Let's have some time to have your questions/ thoughts about course.
 
 ### About classmates
 
-Q2: What do you know about your classmates? 
-Q3: What do you want your classmates to know about you?
+Q2-1: What do you want to know about your classmates? 
+
+Q2-2: What do you want your classmates to know about you?
 
 ---
 
 ## Topic of visualization and interface design in Digital Humanities
 
-Q4-1: What did you learn about visualization and interface in DH101?
+Q3-1: What did you learn about visualization and interface in DH101?
 
 It is not testing but checking - because some students haven't taken the DH101, I would like to ask you to fill in those who are new to digital humanities. 
 
@@ -64,7 +65,7 @@ https://blog.datawrapper.de/gendercolor/
 About Digital Humanities:
 [Digital_Humanities, Burdick et al., 2012)](https://www.dropbox.com/s/zcfhiphslciqe2k/9248.pdf?dl=1)
 
-Q4-2: If relevant, can you share any relevant project you've done in DH about visualization? What kind of (research) question did you wanted to answer and what did you find out? What do you feel you are hungry for in this field?
+Q3-2: If relevant, can you share any relevant project you've done in DH about visualization? What kind of (research) question did you wanted to answer and what did you find out? What do you feel you are hungry for in this field?
 
 ---
 
@@ -82,21 +83,31 @@ Storytelling is a technique how to tell a story. Not about the story itself (wha
 
 The contexts of storytelling: audience + storyteller + THE MESSAGE (action to call) + how.
 
-Q5: "What" are you? Tell us about you in 3-minute story and a big-idea.
+How is a big part in this course - you will tell a story with visualization - it can be graphs(data) or interface(ex. colors). Something different would be your normal oral storytelling is linear, but this visual storytelling would be non-linear -- at least 2-dimensional (or higher). To start with, I want you to be prepared with one story and tell us about it, with the topic which always will make you think (and sometimes you don't want to think) -- about YOU.
+
+Q4: "What" are you? Tell us about you in 3-minute story  and a big-idea. Refer to p.29-31. 
 
 ---
 
 ## Introduction of Tool and Data, Contents 
 
-- start your visualization journal, interface
+I will help you to practice on visual-storytelling. I don't assume that you have used any Adobe Products (photoshop, illustrator) or similar but will cover the basic features of visualization that you can do with any relevant graphic authoring tools. I assume that you have at least a computer with internet browser, so the tools I would use will be open-source/free web/apps. I recommend you, though, to use the relatively recent version of thee Chrome browser. I will use [Framer](https://framer.com) for the assignment demo.
 
-Demo: 
+05: start your visualization journal, interface -- I will add video demonstration here.
+1) start a project (+ new)
+2) make a frame, choose screen size (Device): MacBook Air (1440 x 900). You can see the related attributes on the right.
+3) change the name of the frame to "FirstScreen" (on the left, you can see the layers)
+4) change the background color as black (or any dark colors)
+5) write your name, change the font size big, font color as white
+6) write "I am XXX" as XXX is the short answer of Q4. 
+7) preview (play) and see how the work looks like
+8) share the work and submit the link as the evidence of your activity.
 
 ---
 
 ## Action items/ Todos
 
-- Share your thoughts on the 5 questions above (this week's activity)
+- Share your thoughts on the 5 questions above 
 - Assignment01: Before & After (6/29)
 - Choose the individual research topic and Signup
 
@@ -104,10 +115,8 @@ Demo:
 
 ### readings/references 
 
-Storytelling with data (Ch.1 -2)
+Storytelling with data (Ch.1)
 Design as craftsmanship: Bauhaus Manifesto, 1-page (PDF)
-Teaching to see, 40-min (Video)
-Visualize this (Ch. 1)
 
 tool/ skills
-Framer Basics: drawing, color
+Framer: drawing a frame
