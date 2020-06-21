@@ -115,10 +115,16 @@ We will revisit this work again.
 
 ---
 
-### readings/references 
+### Readings/References 
 
-Storytelling with data (Ch.1)
-Design as craftsmanship: Bauhaus Manifesto, 1-page (PDF)
+[Storytelling with data, Ch.1-2]
 
-tool/ skills
-Framer: drawing a frame
+[Design as craftsmanship: Bauhaus Manifesto, 1-page PDF](http://files8.webydo.com/94/9495476/UploadedFiles/22DEFF7B-4F9F-3F4D-1D27-AD6241D02157.pdf)
+
+[Teaching to see, 40-min](https://vimeo.com/45232468)
+
+[Visualize this, Nathan Yao, Ch. 1](#)
+---
+
+
+Framer: drawing a frame, change background color, text
