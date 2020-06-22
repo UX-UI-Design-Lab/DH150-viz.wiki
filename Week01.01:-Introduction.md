@@ -2,7 +2,7 @@ Agenda:
 1) Course overview - things to remember from the syllabus, about the instructor, about classmates 
 2) Visualization and interface in DH - learning objectives, pedagogical notes, understanding of design approach
 3) Introduction of Tool and Data, Contents - start your visualization journal, interface
-4) Structure of visual storytelling - how to construct your visualization
+4) Structure of visual storytelling - how to construct your visualization (background + msg)
 ---
 
 ## Welcome to DH150: visualization and interface design!
@@ -95,6 +95,9 @@ I will help you to practice on visual-storytelling. I don't assume that you have
 
 Q5: As starting your visualization journal, could you try to make something visual about you? 
 
+During this process of initial sketch, I want you to think about the elements you create and the attributes of the elements you can make a change. 
+
+0) go to Framer - https://framer.com (create an account)
 1) start a project (+ new)
 2) make a frame, choose screen size (Device): MacBook Air (1440 x 900). You can see the related attributes on the right.
 3) change the name of the frame to "FirstScreen" (on the left, you can see the layers)
@@ -124,7 +127,7 @@ We will revisit this work again. -- I will add video demonstration.
 
 [Teaching to see, 40-min](https://vimeo.com/45232468)
 
-[Visualize this, Nathan Yao, Ch. 1](#)
+[Visualize this, Nathan Yao, Ch. 1](#) - will scan my book and post it.
 
 ---
 
