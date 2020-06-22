@@ -127,10 +127,8 @@ We will revisit this work again. -- I will add video demonstration.
 
 [Teaching to see, 40-min](https://vimeo.com/45232468)
 
-[Visualize this, Nathan Yao, Ch. 1](#) - will scan my book and post it.
-
 ---
 
 ### Practice/ Skills
 
-Framer: drawing a frame, change background color, text-change font-size/font-color, managing a layer
+Framer: drawing a frame, change background color, text-change font-size/font-color, managing layers
