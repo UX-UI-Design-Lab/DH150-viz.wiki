@@ -115,7 +115,7 @@ We will revisit this work again. -- I will add video demonstration.
 
 - Share your thoughts on the 5 questions above 
 - [Assignment01: Before & After (6/29)](https://docs.google.com/document/d/1-LcufxpyCVPtZ7eqD0z6Uarj8UMlaR-U_422zjgaOpo/edit?usp=sharing) 
-- Choose the individual research topic and Signup -- the topics of choice will be by Monday
+- [Choose the individual research topic and Signup](https://docs.google.com/spreadsheets/d/1yWzW5H9DwyArc3urH_LRsMlGaO-kfjKl4gGRXjH7ebs/edit?usp=sharing)
 
 ---
 
