@@ -2,6 +2,10 @@ Agenda:
 1. Structure of visual storytelling - how to construct your visualization
 ---
 
+![Michael Jackson - Times, March. 19th 1984](http://img.timeinc.net/time/magazine/archive/covers/1984/1101840319_400.jpg)
+
+
+
 - start with the title - that can summarize your story
 - explain the message or not-explain the message (negative space)
 - summarize your story (again)
