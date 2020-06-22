@@ -114,7 +114,7 @@ We will revisit this work again. -- I will add video demonstration.
 ## Action items/ Todos
 
 - Share your thoughts on the 5 questions above 
-- Assignment01: Before & After (6/29) -- the rubric / instructions will be posted by Monday
+- [Assignment01: Before & After (6/29)](https://docs.google.com/document/d/1-LcufxpyCVPtZ7eqD0z6Uarj8UMlaR-U_422zjgaOpo/edit?usp=sharing) 
 - Choose the individual research topic and Signup -- the topics of choice will be by Monday
 
 ---
