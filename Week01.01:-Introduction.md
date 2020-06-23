@@ -12,7 +12,7 @@ In this first week, the first part, I would like to introduce the basic plans fo
 - we will have six weekly assignments, no midterm/ no final exam. (60%)
 - besides the assignment, there are several activities (30%), which will be counted as attendance/participation
 - you will have at least one moment to present something for other classmates (individual research topic, 10%)
-- there is late work policy, 50% deduction of the total, no re-submission will be graded
+- there is a late work policy, 50% deduction of the total, no re-submission will be graded
 - the course materials will be updated every Monday noon with the two parts (one for Tuesday, one for Thursday). I expect you to work on part1 by Tuesday midnight, and part2 by Thursday midnight (so that the activity due will be set accordingly). The assignment due is by Monday midnight. 
 
 ### About the instructor:
