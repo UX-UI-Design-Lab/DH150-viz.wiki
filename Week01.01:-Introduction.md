@@ -107,7 +107,9 @@ During this process of initial sketch, I want you to think about the elements yo
 7) preview (play) and see how the work looks like
 8) share the work and submit the link as the evidence of your activity.
 
-We will revisit this work again. -- I will add video demonstration.
+We will revisit this work again. -- I will add ~video~ demonstration. [Demo script here](https://docs.google.com/document/d/1hSuvLoeRanSrh-uxEX_5x8OsgW0owIV8QjqKTU-yLi8/edit?usp=sharing).
+
+ 
 
 ---
 
