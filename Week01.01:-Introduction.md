@@ -123,7 +123,8 @@ We will revisit this work again. -- I will add ~video~ demonstration. [Demo scri
 
 ### Readings/References 
 
-[Storytelling with data, Ch.1-2]
+[Storytelling with data By  C. Knaflic, Ch.1-2](https://books.google.com/books?id=IheRCgAAQBAJ&printsec=frontcover#v=onepage&q&f=false)
+
 
 [Design as craftsmanship: Bauhaus Manifesto, 1-page PDF](http://files8.webydo.com/94/9495476/UploadedFiles/22DEFF7B-4F9F-3F4D-1D27-AD6241D02157.pdf)
 
