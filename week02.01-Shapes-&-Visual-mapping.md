@@ -74,7 +74,7 @@ How to place the marks on the 2-dimensional plane to express the correspondences
 
 ![Diagram, Network, Map, Symbol](https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_01.jpg)
 
-Semiology of graphics, J. Bertin 1983. [ccle]
+Semiology of graphics, J. Bertin 1987. 
 
 ### Gestalt (Form, Shape, Figure) Principles
 
@@ -83,8 +83,10 @@ Gestalt psychologists investigated the interesting psychological phenomena that 
 How we group the information to form a figure is largely based on the context -- what kind of objects are (similar or not), how close they are (proximity), whether they are related under a certain environmental factors (line, shades - (en)closure, connection). We tend to find the most optimized forms (simple). 
 
 - Read Storytelling with Data Ch.3. 
-- Understand proximity, similarity, enclosure, closure, continuity, and connection
+- Understand proximity, similarity, enclosure, closure, continuity, and connection 
+- Research more rules about gestalt principles, beyond those visual perception, what other principle has been suggested? 
 
+For example, check out Visual Intelligence (by D. Hoffman) ch. 3: The invisible surface that glows. 
 
 
 Q: Find one good example of the graphs applied with any one+ of the gestalt principle of visual perception
