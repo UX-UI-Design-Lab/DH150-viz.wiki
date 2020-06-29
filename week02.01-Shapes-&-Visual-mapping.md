@@ -76,6 +76,8 @@ How to place the marks on the 2-dimensional plane to express the correspondences
 
 Semiology of graphics, J. Bertin 1987. 
 
+---
+
 ### Gestalt (Form, Shape, Figure) Principles
 
 Gestalt psychologists investigated the interesting psychological phenomena that what we perceived is not only the combination of the objective parts but we interpret more than the given perceptual information. For example, we see a line by a row of dots, even though there are only dots -- our mind to connect the dots and understand it as a line. Researchers explain that it is our mental ability to understand the form, shape, or figure by grouping the information provided. 
@@ -86,12 +88,12 @@ How we group the information to form a figure is largely based on the context --
 - Understand proximity, similarity, enclosure, closure, continuity, and connection 
 - Research more rules about gestalt principles, beyond those visual perception, what other principle has been suggested? 
 
-For example, check out Visual Intelligence (by D. Hoffman) ch. 3: The invisible surface that glows. 
+For example, check out [Visual Intelligence (by D. Hoffman), ch. 3: The invisible surface that glows](https://books.google.com/books?id=_2iBn_G3E7MC&lpg=PP1&pg=PA47#v=onepage&q&f=false)
 
 
-Q: Find one good example of the graphs applied with any one+ of the gestalt principle of visual perception
+(Q-2) Find one good example of the graphs applied with any one+ of the gestalt principle of visual perception
 
-For example, this graph is good to represent the difference between states by simplifying the shape as hexagon, it applied similarity.
+For example, this graph looks good to represent the difference between states by simplifying the shape as hexagon, it applied similarity.
 
 ![example of good usage of similarity, NPR](https://media.npr.org/assets/img/2020/06/28/new_cases_wide-8c62a88d12d17262e79c71758aa0dc9f78fb0680-s1900-c85.png)
 
@@ -101,7 +103,9 @@ https://datausa.io/
 
 https://flowingdata.com/tag/npr/
 
-and NewYork Times Visualizations.
+https://flowingdata.com/tag/new-york-times/
+
+https://twitter.com/nytgraphics?lang=en
 
 ---
 
@@ -113,24 +117,24 @@ The graphics can deliver the message more efficiently than texts.
 
 ##### Little things, A comic look at aging; from Visualize This (ch.1, Yau)
 
-Graphics are useful to show patterns and relationship. But how to choose which graph for which kind of story (or data)?
 
-It totally depends on the function of your storytelling -- and the function depends on your user/audience. You will choose the form that can limit the meaning of the graph - to help the users/audience clearly understand the message (story, or data).
+Graphics are especially useful to show patterns and relationship. >> These "pattern and relationship" are the "whole" part (meaning) of the graph in Gestalt principle -- we perceive the visual elements/ attributes and that perception is linked to a certain meaning like "increasing over time" (for example, when you have a diagram by time(x) and price(y)). This is where the semiotics works for your graphical representation and perception -- and as a designer you want to choose the effective elements and to apply the attribute for the information, in order to deliver the message (meaning) you want to tell. 
 
-visual mapping: shape > position > arrangement > attributes (differences) 
+[advanced reading: Form follows function? by A. Cairo](#)
+
+But how to choose which graph for which kind of story (or data)? 
+-- It totally depends on the function of your storytelling and the function depends on your user/audience. You will choose the form that can limit the meaning of the graph - to help the users/audience clearly understand the message (a story from data).
+
+- Read Storytelling with Data Ch.2 
+- IF you are not familiar with those, get familiar with the basic graphs/charts 
+
 
 What kind of graphs/charts are used in this article?
+
 https://www.npr.org/sections/health-shots/2020/03/16/816707182/map-tracking-the-spread-of-the-coronavirus-in-the-u-s
 
+What other type of graphs are you familiar with? or wanted to try someday?
 
-### visual perception (chartjunk, illusion)
-
-
-
-### mis-information analysis
-
-https://informationisbeautiful.net/visualizations/coronavirus-myths-mythconceptions/
-
-https://www.washingtonpost.com/business/2019/10/14/youve-been-reading-charts-wrong-heres-how-pro-does-it/
+https://observablehq.com/@d3/gallery
 
 
