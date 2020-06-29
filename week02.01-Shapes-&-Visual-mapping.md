@@ -120,9 +120,8 @@ The graphics can deliver the message more efficiently than texts.
 
 Graphics are especially useful to show patterns and relationship. >> These "pattern and relationship" are the "whole" part (meaning) of the graph in Gestalt principle -- we perceive the visual elements/ attributes and that perception is linked to a certain meaning like "increasing over time" (for example, when you have a diagram by time(x) and price(y)). This is where the semiotics works for your graphical representation and perception -- and as a designer you want to choose the effective elements and to apply the attribute for the information, in order to deliver the message (meaning) you want to tell. 
 
-[advanced reading: Form follows function? by A. Cairo](#)
 
-But how to choose which graph for which kind of story (or data)? 
+Then, how to choose which graph for which kind of story (or data)? 
 -- It totally depends on the function of your storytelling and the function depends on your user/audience. You will choose the form that can limit the meaning of the graph - to help the users/audience clearly understand the message (a story from data).
 
 - Read Storytelling with Data Ch.2 
@@ -137,4 +136,16 @@ What other type of graphs are you familiar with? or wanted to try someday?
 
 https://observablehq.com/@d3/gallery
 
+Q3: Those graphics are generated/created by digital tools (computational machine). What do you see the difference, from the reader's perspective vs. creator's perspective, from the work that was much involved with anthropological process (human)?
+1) Comparing with the old-methods of technical drawing of information (by schmidt, reading link) 
+2) comparing with the before-digital methods of creative interpretation of information (by Nigel Holmnes, reading link) 
 
+---
+
+[advanced reading: Form follows function? by A. Cairo](#)
+(extra Q-1): What it means by "form follows function" and why Cairo argue that it doesn't fit in this information design? Do you agree with the perspective Cairo suggested?
+[advanced reading/watching: Definition of Design, interview with Charles and Ray Eames](https://www.hermanmiller.com/stories/why-magazine/design-q-and-a-charles-and-ray-eames/)
+
+![![What is Design](http://img.youtube.com/vi/bmgxDCujTUw/0.jpg)](https://youtu.be/bmgxDCujTUw)
+
+(extra Q-2): What do you think "constraints" in Eames's definition of design? How do you see the concept of design constraints can be related to Cairo's argument that form limits the function -- or considering the negative space that shapes the figure (in Gestalt theory)?
