@@ -49,7 +49,7 @@ In many cases, a story may not be easily told by representative figures or photo
 
 Graphic representation is, however, _monosemic_, unlike the figurative imagery (including photography). It is like Mathematics, playing with the definitions. An equation can be comprehended only when the unique meaning of each term has been specified (by the legend). It uses visible mark and two-dimensional plane. The mark can vary in size, value, texture, color, orientation, and shape. Within the plane, this mark can represent a point (a position without area), a line (a linear position without area), or an area. From  the same information, there are great many possible variations produced by the combination of those properties (size, value, texture, color, orientation, and shape on two dimensional space) but a certain choice become compelling due to their greater efficiency - or if one can be perceived shorter than the other (less mental cost). Q: which graph looks easier to understand? (variation of shape vs. size)
 
-
+![size, value, texture, color, orientation, shapes](https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_p68.jpg) 
 
 A mark can be in three type of signification: point, line and area. 
 - A point represents a location/position on the plane that has no theoretical length or area. It can vary size.
@@ -77,15 +77,19 @@ How we group the information to form a figure is largely based on the context --
 - Read Storytelling with Data Ch.3. 
 - Understand proximity, similarity, enclosure, closure, continuity, and connection
 
-Q: find one good example of the graphs applied with any one+ of the gestalt principle of visual perception
+Q: Find one good example of the graphs applied with any one+ of the gestalt principle of visual perception
+
+For example, this graph is good to represent the difference between states by simplifying the shape as hexagon, it applied similarity.
 
 ![example of good usage of similarity, NPR](https://media.npr.org/assets/img/2020/06/28/new_cases_wide-8c62a88d12d17262e79c71758aa0dc9f78fb0680-s1900-c85.png)
 
-These sites are useful to find some good graphs/charts
+If you needed some sites where to find some good examples of graphs
 
 https://datausa.io/
 
 https://flowingdata.com/tag/npr/
+
+and NewYork Times Visualizations.
 
 ---
 
@@ -95,7 +99,7 @@ The graphics can deliver the message more efficiently than texts.
 
 ![A comic look at aging](https://ux-ui-design-lab.github.io/DH150-viz/images/Visualize_This_p8.jpg) 
 
-// Little things from Visualize This (ch.1, Yau)
+##### Little things, A comic look at aging; from Visualize This (ch.1, Yau)
 
 Graphics are useful to show patterns and relationship. But how to choose which graph for which kind of story (or data)?
 
