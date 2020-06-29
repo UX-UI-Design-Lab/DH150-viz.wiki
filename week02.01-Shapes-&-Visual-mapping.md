@@ -49,7 +49,7 @@ In many cases, a story may not be easily told by representative figures or photo
 
 ![graphic sign system, monosemic](https://ux-ui-design-lab.github.io/DH150-viz/images/graphics_sign_system.jpg)
 
-Graphic representation is, unlike the figurative imagery (including photography), _monosemic_. It is like Mathematics, playing with the definitions. An equation can be comprehended only when the unique meaning of each term has been specified (by the legend). It uses visible mark and two-dimensional plane. The mark can vary in size, value, texture, color, orientation, and shape. Within the plane, this mark can represent a point (a position without area), a line (a linear position without area), or an area. From  the same information, there are great many possible variations produced by the combination of those properties (size, value, texture, color, orientation, and shape on two dimensional space) but a certain choice become compelling due to their greater efficiency - or if one can be perceived shorter than the other (less mental cost). Q: which graph looks easier to understand? (variation of shape vs. size)
+Graphic representation is, unlike the figurative imagery (including photography), _monosemic_. It is like Mathematics, playing with the definitions. An equation can be comprehended only when the unique meaning of each term has been specified (by the legend). It uses visible mark and two-dimensional plane. The mark can vary in size, value, texture, color, orientation, and shape. Within the plane, this mark can represent a point (a position without area), a line (a linear position without area), or an area. From  the same information, there are great many possible variations produced by the combination of those properties (size, value, texture, color, orientation, and shape on two dimensional space) but a certain choice become compelling due to their greater efficiency - or if one can be perceived shorter than the other (less mental cost).
 
 <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_p68.jpg" width="400">
 
@@ -84,6 +84,8 @@ How we group the information to form a figure is largely based on the context --
 
 - Read Storytelling with Data Ch.3. 
 - Understand proximity, similarity, enclosure, closure, continuity, and connection
+
+
 
 Q: Find one good example of the graphs applied with any one+ of the gestalt principle of visual perception
 
