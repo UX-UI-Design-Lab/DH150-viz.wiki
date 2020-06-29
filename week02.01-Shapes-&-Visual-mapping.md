@@ -2,9 +2,9 @@ Agenda
 1. semiology of image, 
 2. visual mapping: semiology of graphics (intro, Bertin): understanding shapes (point, line, plane)
 3. gestalt theory, see more from the shapes (storytelling with data, ch.3)
-4. choose the right visuals (storytelling with data, ch.2) understanding the types of graphics
-5. visual perception (chartjunk, illusion)
-6. mis-information analysis
+4. choose the right visuals (storytelling with data, ch.2) 
+~5. visual perception (chartjunk, illusion)~
+~6. mis-information analysis~
 
 ---
 
@@ -136,8 +136,8 @@ What other type of graphs are you familiar with? or wanted to try someday?
 
 https://observablehq.com/@d3/gallery
 
-Q3: Those graphics are generated/created by digital tools (computational machine). What do you see the difference, from the reader's perspective vs. creator's perspective, from the work that was much involved with anthropological process (human)?
-1) Comparing with the old-methods of technical drawing of information (by schmidt, reading link) 
+Q3: Those graphics are generated/created by digital tools (computational machine). What do you see the difference from the work that was much involved with anthropological process? (ex. from the reader's perspective vs. creator's perspective, or regarding subjectivity and objectivity of information) 
+1) Comparing with the old-methods of technical drawing of information (by Schmidt, reading link) 
 2) comparing with the before-digital methods of creative interpretation of information (by Nigel Holmes, reading link) 
 
 ---
