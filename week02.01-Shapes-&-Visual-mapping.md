@@ -47,7 +47,7 @@ Q1-2: How did you use the text for the image in your magazine cover design, to l
 
 In many cases, a story may not be easily told by representative figures or photograph. From Greek graphē ‘writing’, Graphics is a language for the eyes - a diagram or map for example, can be used to store, understand, and communicate the information. 
 
-![graphic sign system, monosemic](https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_p2.jpg)
+![graphic sign system, monosemic](https://ux-ui-design-lab.github.io/DH150-viz/images/graphics_sign_system.jpg)
 
 Graphic representation is, unlike the figurative imagery (including photography), _monosemic_. It is like Mathematics, playing with the definitions. An equation can be comprehended only when the unique meaning of each term has been specified (by the legend). It uses visible mark and two-dimensional plane. The mark can vary in size, value, texture, color, orientation, and shape. Within the plane, this mark can represent a point (a position without area), a line (a linear position without area), or an area. From  the same information, there are great many possible variations produced by the combination of those properties (size, value, texture, color, orientation, and shape on two dimensional space) but a certain choice become compelling due to their greater efficiency - or if one can be perceived shorter than the other (less mental cost). Q: which graph looks easier to understand? (variation of shape vs. size)
 
@@ -60,7 +60,7 @@ A mark can be in three type of signification: point, line and area.
 - A line represents the boundary between two areas, measurable in length but no area. It can vary width
 - A area signifies something on the plane that has a measurable size. It cannot vary in size, shape, nor orientation but vary in value, texture, and color. 
 
-
+![Diagram, Network, Map, Symbol](https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_02.jpg)
 
 When a mark in graph is large enough, it is helpful for users to recognize a pattern (similar vs. different) Also the users can associate a shape with some symbolism -- but be cautious that there is no universal shape signification. The meaning of a symbol becomes familiar to us through the repetition and socio-culturally learnable. 
 
