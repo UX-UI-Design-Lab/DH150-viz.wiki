@@ -36,13 +36,10 @@ Q: So, which one is using the text as the anchorage, and which one is using the 
 </tr>
 </table>
 
-![Michael Jackson | Time, Mar. 19, 1984](http://img.timeinc.net/time/magazine/archive/covers/1984/1101840319_400.jpg)
-
-![The Case for Moms Staying Home | Mar. 22, 2004](http://img.timeinc.net/time/magazine/archive/covers/2004/1101040322_400.jpg)
 
 Q1-2: How did you use the text for the image in your magazine cover design, to limit the meaning of images into specific (anchorage) or to open the meaning that the image doesn't show (relay)?
 
-[Rhetoric of the Image - Roland Barthes, 1964]
+[Rhetoric of the Image - Roland Barthes, 1964](http://williamwolff.org/wp-content/uploads/2014/08/Barthes-Rhetoric-of-the-image-ex.pdf)
 
 ---
  
@@ -51,6 +48,8 @@ Q1-2: How did you use the text for the image in your magazine cover design, to l
 In many cases, a story may not be easily told by representative figures or photograph. From Greek graphē ‘writing’, Graphics is a language for the eyes - a diagram or map for example, can be used to store, understand, and communicate the information. 
 
 Graphic representation is, however, _monosemic_, unlike the figurative imagery (including photography). It is like Mathematics, playing with the definitions. An equation can be comprehended only when the unique meaning of each term has been specified (by the legend). It uses visible mark and two-dimensional plane. The mark can vary in size, value, texture, color, orientation, and shape. Within the plane, this mark can represent a point (a position without area), a line (a linear position without area), or an area. From  the same information, there are great many possible variations produced by the combination of those properties (size, value, texture, color, orientation, and shape on two dimensional space) but a certain choice become compelling due to their greater efficiency - or if one can be perceived shorter than the other (less mental cost). Q: which graph looks easier to understand? (variation of shape vs. size)
+
+
 
 A mark can be in three type of signification: point, line and area. 
 - A point represents a location/position on the plane that has no theoretical length or area. It can vary size.
@@ -92,7 +91,11 @@ https://flowingdata.com/tag/npr/
 
 ### Form of information : choose right visuals
 
-![A comic look at aging](#) // Little things from Visualize This (ch.1, Yau)
+The graphics can deliver the message more efficiently than texts.
+
+![A comic look at aging](https://github.com/UX-UI-Design-Lab/DH150-viz/images/Visualize_This_p8.png) 
+
+// Little things from Visualize This (ch.1, Yau)
 
 Graphics are useful to show patterns and relationship. But how to choose which graph for which kind of story (or data)?
 
