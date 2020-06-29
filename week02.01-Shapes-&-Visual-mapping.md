@@ -51,14 +51,14 @@ In many cases, a story may not be easily told by representative figures or photo
 
 Graphic representation is, unlike the figurative imagery (including photography), _monosemic_. It is like Mathematics, playing with the definitions. An equation can be comprehended only when the unique meaning of each term has been specified (by the legend). It uses visible mark and two-dimensional plane. The mark can vary in size, value, texture, color, orientation, and shape. Within the plane, this mark can represent a point (a position without area), a line (a linear position without area), or an area. From  the same information, there are great many possible variations produced by the combination of those properties (size, value, texture, color, orientation, and shape on two dimensional space) but a certain choice become compelling due to their greater efficiency - or if one can be perceived shorter than the other (less mental cost).
 
-<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_p68.jpg" width="400">
-
-
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/Design_For_Information_p127.jpg" width="400">
 
 A mark can be in three type of signification: point, line and area. 
 - A point represents a location/position on the plane that has no theoretical length or area. It can vary size.
 - A line represents the boundary between two areas, measurable in length but no area. It can vary width
 - A area signifies something on the plane that has a measurable size. It cannot vary in size, shape, nor orientation but vary in value, texture, and color. 
+
+Bertin introduced how such graphic elements and properties and be corresponding signifying properties (meaning of data) -- Dark gray means for appropriate visual mapping. (ex. position x, y is appropriate to represent quantitative, ordered selective, associative data). MacEachren added more detailed visual subvariables, like blur(crispness), color value vs. hue. Look closely how Shape is differently elaborated -- Associative vs. Selective. Why do you think such different interpretation can be suggested? 
 
 ![Diagram, Network, Map, Symbol](https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_02.jpg)
 
