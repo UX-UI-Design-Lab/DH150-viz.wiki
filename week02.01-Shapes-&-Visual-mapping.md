@@ -93,7 +93,7 @@ https://flowingdata.com/tag/npr/
 
 The graphics can deliver the message more efficiently than texts.
 
-![A comic look at aging](https://github.com/UX-UI-Design-Lab/DH150-viz/images/Visualize_This_p8.png) 
+![A comic look at aging](https://ux-ui-design-lab.github.io/DH150-viz/images/Visualize_This_p8.jpg) 
 
 // Little things from Visualize This (ch.1, Yau)
 
