@@ -29,6 +29,17 @@ Q: So, which one is using the text as the anchorage, and which one is using the 
 - [ ] Story: Michael Jackson, Image: A portrait on Time's cover
 - [ ] Story: Stay home mom, Image: A child image on Time's cover
 
+<table>
+<tr>
+<td> <img src="http://img.timeinc.net/time/magazine/archive/covers/1984/1101840319_400.jpg" width="300px"></td>
+<td> <img src="http://img.timeinc.net/time/magazine/archive/covers/2004/1101040322_400.jpg" width="300px"></td>
+</tr>
+</table>
+
+![Michael Jackson | Time, Mar. 19, 1984](http://img.timeinc.net/time/magazine/archive/covers/1984/1101840319_400.jpg)
+
+![The Case for Moms Staying Home | Mar. 22, 2004](http://img.timeinc.net/time/magazine/archive/covers/2004/1101040322_400.jpg)
+
 Q1-2: How did you use the text for the image in your magazine cover design, to limit the meaning of images into specific (anchorage) or to open the meaning that the image doesn't show (relay)?
 
 [Rhetoric of the Image - Roland Barthes, 1964]
