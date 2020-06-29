@@ -135,7 +135,7 @@ What other type of graphs are you familiar with? or wanted to try someday?
 https://observablehq.com/@d3/gallery
 
 Q3: Those graphics are generated/created by digital tools (computational machine). What do you see the difference from the work that was much involved with anthropological process? (ex. from the reader's perspective vs. creator's perspective, or regarding subjectivity and objectivity of information) 
-1) Comparing with the old-methods of technical drawing of information (by Schmidt, reading link) 
+1) Comparing with the transitional methods of technical drawing of information (by Calvin Schmidt, reading link) 
 2) comparing with the before-digital methods of creative interpretation of information (by Nigel Holmes, reading link) 
 
 ---
