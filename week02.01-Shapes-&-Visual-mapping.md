@@ -3,8 +3,6 @@ Agenda
 2. visual mapping: semiology of graphics (intro, Bertin): understanding shapes (point, line, plane)
 3. gestalt theory, see more from the shapes (storytelling with data, ch.3)
 4. choose the right visuals (storytelling with data, ch.2)
- ~visual perception (chartjunk, illusion)~
- ~mis-information analysis~
 
 ---
 
