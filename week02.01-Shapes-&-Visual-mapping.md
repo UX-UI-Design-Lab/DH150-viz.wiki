@@ -140,7 +140,7 @@ Q3: Those graphics are generated/created by digital tools (computational machine
 
 ---
 
-[advanced reading: Form follows function? by A. Cairo](#)
+[advanced reading: Form follows function? by A. Cairo](CCLE)
 
 (extra Q-1): What it means by "form follows function" and why Cairo argue that it doesn't fit in this information design? Do you agree with the perspective Cairo suggested?
 
