@@ -54,7 +54,7 @@ How to place the marks on the 2-dimensional plane to express the correspondences
 - Maps: the relationship between multiple components, arranged according to a geographic order = geographic map
 - symbols: the relationship is not purely within the plane depending on the reader's interpretation.
 
-![Diagram, Network, Map, Symbol](https://drive.google.com/file/d/12Ear0pBPO5EEKHukp7e7QtRBQGRWp5ZK/preview)
+![Diagram, Network, Map, Symbol](https://ux-ui-design-lab.github.io/DH150-viz/images/semiology_graphics_01.jpg)
 
 Semiology of graphics, J. Bertin 1983. [ccle]
 
