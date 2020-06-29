@@ -138,7 +138,7 @@ https://observablehq.com/@d3/gallery
 
 Q3: Those graphics are generated/created by digital tools (computational machine). What do you see the difference, from the reader's perspective vs. creator's perspective, from the work that was much involved with anthropological process (human)?
 1) Comparing with the old-methods of technical drawing of information (by schmidt, reading link) 
-2) comparing with the before-digital methods of creative interpretation of information (by Nigel Holmnes, reading link) 
+2) comparing with the before-digital methods of creative interpretation of information (by Nigel Holmes, reading link) 
 
 ---
 
