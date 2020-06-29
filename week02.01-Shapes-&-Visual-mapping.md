@@ -3,10 +3,8 @@ Agenda
 2. visual mapping: semiology of graphics (intro, Bertin): understanding shapes (point, line, plane)
 3. gestalt theory, see more from the shapes (storytelling with data, ch.3)
 4. choose the right visuals (storytelling with data, ch.2)
- 
-~5. visual perception (chartjunk, illusion)~
-
-~6. mis-information analysis~
+ ~visual perception (chartjunk, illusion)~
+ ~mis-information analysis~
 
 ---
 
@@ -145,9 +143,11 @@ Q3: Those graphics are generated/created by digital tools (computational machine
 ---
 
 [advanced reading: Form follows function? by A. Cairo](#)
+
 (extra Q-1): What it means by "form follows function" and why Cairo argue that it doesn't fit in this information design? Do you agree with the perspective Cairo suggested?
+
 [advanced reading/watching: Definition of Design, interview with Charles and Ray Eames](https://www.hermanmiller.com/stories/why-magazine/design-q-and-a-charles-and-ray-eames/)
 
-![![What is Design](http://img.youtube.com/vi/bmgxDCujTUw/0.jpg)](https://youtu.be/bmgxDCujTUw)
+[![What is Design](http://img.youtube.com/vi/bmgxDCujTUw/0.jpg)](https://youtu.be/bmgxDCujTUw)
 
 (extra Q-2): What do you think "constraints" in Eames's definition of design? How do you see the concept of design constraints can be related to Cairo's argument that form limits the function -- or considering the negative space that shapes the figure (in Gestalt theory)?
