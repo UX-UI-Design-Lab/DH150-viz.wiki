@@ -39,6 +39,13 @@ Even though we perceive the same element in same attribute, the context can infl
 
 Also, other graphical elements in context can influence the perceived value of the graphics. For example, the same sized circles would be perceived smaller or larger when it is surrounded by the larger or smaller circles (= Ebbinghaus illusion). The lines in the same length can be perceived longer or shorter depending on the background lines (Ponzo illusion) or the shape at the end (arrow inward or outward, Muller-Lyer illusion). the same color can be perceived lighter or darker depending on the background (White's illusion). The parallel lines look angled when it has short lines with a different angles. 
 
+![ebbinghaus](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_01.jpg)
+![delboeuf](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_02.jpg)
+![muller-lyuer](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_03.jpg)
+![white](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_04.jpg)
+![zollner](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_05.jpg)
+
+
 ![visual illusions](https://blogs.scientificamerican.com/blogs/assets/File/Muller_lyer_star_OR2.gif)
 
 https://blogs.scientificamerican.com/illusion-chasers/the-best-illusions-of-the-year/
