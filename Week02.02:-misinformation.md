@@ -96,6 +96,8 @@ So, can you see why these graphics are problematic or what did Tufte criticize t
 
 ##### [for more of recent Nigel Holmes works, click here](https://www.johngrimwade.com/blog/2016/10/03/nigel-holmes-on-humor/)
 
+Q4: Analyze visual attribute of mis-information - [please pick one work from here](https://github.com/UX-UI-Design-Lab/DH150-viz/images/assignment02/) and 1) criticize what visual attributes/ graphic components were not properly used; and 2) how you think you can make it better. This work of choice will be the one you will redraw to make it simple and easy to understand for your assignment2.
+
 
 But, from the creativity standpoint, the works are pretty interesting -- 
 Please check this reading about fun and functionality (by A. Cairo).
