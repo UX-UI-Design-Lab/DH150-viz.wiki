@@ -68,7 +68,7 @@ Therefore, it is critical to control the unnecessary visuals. Not only it is was
 
 Readings: 
 - Visual Display of Quantitative Information (1, 2, 5, 7, E. Tufte)
-- How to Display Data Badly (Wainer, 1984)
+- How to Display Data Badly [Wainer, 1984](http://www.stat.columbia.edu/~gelman/communication/Wainer1984.pdf)
 
 Take a note and list out what you think make a good graphic vs. bad graphics. You will need your summary of reading for your assignment.
 
