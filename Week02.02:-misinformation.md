@@ -33,6 +33,7 @@ However, when the comparison within the perceptual attributes, our eyes seems to
 
 ##### Design for Information, I. Meirelles 2014
 
+
 ---
 
 ### Relative judgements in perception + visual illusion
@@ -42,6 +43,8 @@ Even though we perceive the same element in same attribute, the context can infl
 ![Stevens' psychological power law](https://ux-ui-design-lab.github.io/DH150-viz/images/PerceptualLaw_Design_for_Information_p129.jpg)
 
 ##### Design for Information, I. Meirelles 2014, p.129
+
+
 
 Also, other graphical elements in context can influence the perceived value of the graphics. For example, the same sized circles would be perceived smaller or larger when it is surrounded by the larger or smaller circles (= Ebbinghaus illusion). The lines in the same length can be perceived longer or shorter depending on the background lines (Ponzo illusion) or the shape at the end (arrow inward or outward, Muller-Lyer illusion). the same color can be perceived lighter or darker depending on the background (White's illusion). The parallel lines look angled when it has short lines with a different angles. 
 
@@ -66,8 +69,9 @@ Well, with some reason we add something (ex. meaning) more to what we see. This 
 
 ![FACE vs. Column, integral dimensions vs. separable dimensions](https://ux-ui-design-lab.github.io/DH150-viz/images/FACES-03.jpg)
 
-Visualize This, N. Yao (p.238-243)
+##### Visualize This, N. Yao (p.238-243) || 
 The Grammar of Graphics, L. Wilkinson (p.268-269)
+
 
 Can you see what Los Angeles is like as a city? Can you compare LA with Orlando - and what do you see? 
 
@@ -91,7 +95,7 @@ So, can you see why these graphics are problematic or what did Tufte criticize t
 
 ![Monster and Girl with Chart by Nigel Holmes](https://eagereyes.org/media/2010/usefuljunk-teaser.jpg)
 
-[for more of recent Nigel Holmes works, click here](https://www.johngrimwade.com/blog/2016/10/03/nigel-holmes-on-humor/)
+##### [for more of recent Nigel Holmes works, click here](https://www.johngrimwade.com/blog/2016/10/03/nigel-holmes-on-humor/)
 
 
 But, from the creativity standpoint, the works are pretty interesting -- 
