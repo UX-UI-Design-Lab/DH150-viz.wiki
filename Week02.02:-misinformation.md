@@ -23,11 +23,11 @@ So, it seems that when we perceive the world there are several level's of proces
 
 However, when the comparison within the perceptual attributes, our eyes seems to well-trained to recognize subtle differences much better (and accurately) than another - changes in the position is least likely missed or mistaken, but color saturation may not be noticed. Cleveland and McGill experimented with some graphs (for analyzing scientific data) and found that some information are harder to be recognized depending on how it were visualized. For example, human brain doesn't seem to work sharp comparisons in angels, directions, curvature, and area. 
 
-![graphical perception for analyzing scientific data](Cleveland_McGill_result.png)
+![graphical perception for analyzing scientific data](https://ux-ui-design-lab.github.io/DH150-viz/images/Cleveland_McGill_result.png)
 
 [Graphical Perception and Graphical Methods for Analyzing Scientific Data, Science, Cleveland & McGill 1985](https://pdfs.semanticscholar.org/565d/843c2c0e60915709268ac4224894469d82d5.pdf?_ga=2.161503036.1035846825.1593301080-1864726571.1593301080)
 
-![elementary perceptual attributes in graphics](https://ux-ui-design-lab.github.io/DH150-viz/images/Design_for_Information_p23.jpg)
+![elementary perceptual attributes in graphics](https://ux-ui-design-lab.github.io/DH150-viz/images/Design_for_Inforamtion_p23.jpg)
 
 ---
 
