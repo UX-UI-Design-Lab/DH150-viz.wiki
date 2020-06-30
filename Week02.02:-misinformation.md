@@ -74,7 +74,7 @@ Well, with some reason we add something (ex. meaning) more to what we see. This 
 
 Can you see what Los Angeles is like as a city? Can you compare LA with Orlando - and what do you see? 
 
-How is this FACES effective or ineffective? Comparing with Bar chart, what do you think integral dimensions in FACES fail? 
+How is this FACES effective or ineffective? Comparing with Bar chart, what do you think integral dimensions in FACES fail or success? 
 
 >> the answer is that it is very hard to recognize the details - selective attention is difficult with FACES. But we can clearly see how city life between LA vs. Orlando would be different as a whole . 
 
