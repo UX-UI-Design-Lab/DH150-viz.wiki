@@ -87,7 +87,7 @@ So, can you see why these graphics are problematic or what did Tufte criticize t
 
 ![Monster and Girl with Chart by Nigel Holmes](https://eagereyes.org/media/2010/usefuljunk-teaser.jpg)
 
-[for more of recent Nigel Holmes works](https://www.johngrimwade.com/blog/2016/10/03/nigel-holmes-on-humor/)
+[for more of recent Nigel Holmes works, click here](https://www.johngrimwade.com/blog/2016/10/03/nigel-holmes-on-humor/)
 
 
 But, from the creativity standpoint, the works are pretty interesting -- 
