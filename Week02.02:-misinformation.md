@@ -21,7 +21,7 @@ So, it seems that when we perceive the world there are several level's of proces
 
 ### Visual perceptions of graphics
 
-However, when the comparison within the perceptual attributes, our eyes seems to well-trained to recognize subtle differences much better (and accurately) than another - changes in the position is least likely missed or mistaken, but color saturation may not be noticed. Cleveland and McGill experimented with some graphs (for analyzing scientific data) and found that some information are harder to be recognized depending on how it were visualized. For example, human brain doesn't seem to work sharp comparisons in angels, directions, curvature, and area. 
+However, when the comparison within the perceptual attributes, our eyes seems to well-trained to recognize subtle differences much better (and accurately) than another - changes in the position is least likely missed or mistaken, but color saturation may not be noticed. Cleveland and McGill experimented with some graphs (for analyzing scientific data) and found that some information are harder to be recognized depending on how it were visualized. For example, human brain doesn't seem to work for sharp comparisons in angels, directions, curvature, and area. 
 
 ![graphical perception for analyzing scientific data](https://ux-ui-design-lab.github.io/DH150-viz/images/Cleveland_McGill_result.png)
 
