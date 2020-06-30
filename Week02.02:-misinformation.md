@@ -1,9 +1,9 @@
 Agenda 
-1. pre-attentive attributes (storytelling with data, ch. 4)
-2. visual perception of graphics 
+1. Pre-attentive attributes (storytelling with data, ch. 4)
+2. Visual perception of graphics 
 3. Relative judgements in perception + visual illusion
-4. mis-information analysis (chartjunk)
-5. assignment02 demo
+4. Mis-information analysis (chartjunk)
+5. Assignment02 ~demo~
 
 ---
 
@@ -86,6 +86,8 @@ Please check this reading about fun and functionality (by A. Cairo).
 ### Assignment02: Redrawn simply
 
 In this assignment, I want you to choose any one work of Nigel Holmes and redraw it 1) for a scientific data presentation and 2) for a general magazine for public.  
+
+Detailed instruction and demo will be posted soon.
 
 
 
