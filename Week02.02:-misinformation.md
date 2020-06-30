@@ -96,11 +96,19 @@ So, can you see why these graphics are problematic or what did Tufte criticize t
 
 ##### [for more of recent Nigel Holmes works, click here](https://www.johngrimwade.com/blog/2016/10/03/nigel-holmes-on-humor/)
 
-Q4: Analyze visual attribute of mis-information - [please pick one work from here](https://github.com/UX-UI-Design-Lab/DH150-viz/tree/master/images/assignment02) and 1) criticize what visual attributes/ graphic components were not properly used; and 2) how you think you can make it better. This work of choice will be the one you will redraw to make it simple and easy to understand for your assignment2.
+Q4: Analyze visual attribute of mis-information
 
+[please navigate those charts and pick one work to analyze](https://ux-ui-design-lab.github.io/DH150-viz/images/assignment02/) and right-click on the image > open Image in New tab in order to see the large version. 
 
-But, from the creativity standpoint, the works are pretty interesting -- 
-Please check this reading about fun and functionality (by A. Cairo).
+1) criticize what visual attributes/ graphic components were not properly used; 
+2) explain your draft idea how you think you can make it better. 
+
+This work of choice will be the one you will redraw to make it simple and easy to understand for your assignment2.
+
+---
+
+But, it should be noted that, from the creativity standpoint, those works are pretty interesting -- 
+Please check these readings about how such illustrated graphics works: fun and memorability.
 
 - The functional Art, ch. 3: Engineers vs. Designers (ccle)
 - [Useful Junk? Bateman et al., 2010](https://dl.acm.org/doi/pdf/10.1145/1753326.1753716)
