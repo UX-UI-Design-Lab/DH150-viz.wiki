@@ -78,8 +78,8 @@ How is this FACES effective or ineffective? Comparing with Bar chart, what do yo
 Therefore, it is critical to control the unnecessary visuals. Not only it is waste of resources (data-ink ratio, E. Tufte), but also the unnecessary visuals disturbs people from seeing the data. Showing the data clearly and accurately. You can find Do vs. Don't dos in the reading below. 
 
 Readings: 
-- Visual Display of Quantitative Information (1, 2, 5, 7, E. Tufte)
-- How to Display Data Badly [Wainer, 1984](http://www.stat.columbia.edu/~gelman/communication/Wainer1984.pdf)
+- Visual Display of Quantitative Information (ch1, 2, 5, 7, E. Tufte, ccle)
+- How to Display Data Badly [Wainer, 1984](http://www.stat.columbia.edu/~gelman/communication/Wainer1984.pdf) 
 
 Take a note and list out what you think make a good graphic vs. bad graphics. You will need your summary of reading for your assignment.
 
@@ -93,7 +93,7 @@ So, can you see why these graphics are problematic or what did Tufte criticize t
 But, from the creativity standpoint, the works are pretty interesting -- 
 Please check this reading about fun and functionality (by A. Cairo).
 
-- The functional Art, ch. 3: Engineers vs. Designers
+- The functional Art, ch. 3: Engineers vs. Designers (ccle)
 
 ---
 
