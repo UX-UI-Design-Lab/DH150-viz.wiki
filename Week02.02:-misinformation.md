@@ -83,9 +83,9 @@ Readings:
 
 Take a note and list out what you think make a good graphic vs. bad graphics. You will need your summary of reading for your assignment.
 
-So, can you see why this graphic is problematic or what Tufte criticized it about?
+So, can you see why these graphics are problematic or what did Tufte criticize them about?
 
-![Monster and Girl with Chart by Nigel Holmes](https://miro.medium.com/max/1400/1*R7cK46Mq6gScBYT9QKOwyw.png)
+![Monster and Girl with Chart by Nigel Holmes](https://eagereyes.org/media/2010/usefuljunk-teaser.jpg)
 
 But, from the creativity standpoint, the works are pretty interesting -- 
 Please check this reading about fun and functionality (by A. Cairo).
