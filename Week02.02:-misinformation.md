@@ -29,6 +29,8 @@ However, when the comparison within the perceptual attributes, our eyes seems to
 
 ![elementary perceptual attributes in graphics](https://ux-ui-design-lab.github.io/DH150-viz/images/Design_for_Inforamtion_p23.jpg)
 
+##### Design for Information, I. Meirelles 2014
+
 ---
 
 ### Relative judgements in perception + visual illusion
@@ -44,6 +46,8 @@ Also, other graphical elements in context can influence the perceived value of t
 ![muller-lyuer](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_03.jpg)
 ![white](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_04.jpg)
 ![zollner](https://ux-ui-design-lab.github.io/DH150-viz/images/illusion_05.jpg)
+
+##### Design for Information, I. Meirelles 2014
 
 
 ![visual illusions](https://blogs.scientificamerican.com/blogs/assets/File/Muller_lyer_star_OR2.gif)
