@@ -35,7 +35,7 @@ However, when the comparison within the perceptual attributes, our eyes seems to
 
 Even though we perceive the same element in same attribute, the context can influence the judgement. First, psychological magnitude may not be linearly correlated with the stimulus magnitude (visual element's attribute). For example, when we increase one unit of length, we perceive the length one unit increased; but when area was one unit increased, the perceived area in our mind is not one-unit increasing but less than one. (therefore, we are not good at guessing the area). It implies that our visual mapping of quantitative scale can be perceived more or less than what the designer intended. 
 
-![Stevens' psychological power law](https://ux-ui-design-lab.github.io/DH150-viz/images/PerceptualLaw_Design_for_Information.jpg)
+![Stevens' psychological power law](https://ux-ui-design-lab.github.io/DH150-viz/images/PerceptualLaw_Design_for_Information_p129.jpg)
 
 Also, other graphical elements in context can influence the perceived value of the graphics. For example, the same sized circles would be perceived smaller or larger when it is surrounded by the larger or smaller circles (= Ebbinghaus illusion). The lines in the same length can be perceived longer or shorter depending on the background lines (Ponzo illusion) or the shape at the end (arrow inward or outward, Muller-Lyer illusion). the same color can be perceived lighter or darker depending on the background (White's illusion). The parallel lines look angled when it has short lines with a different angles. 
 
