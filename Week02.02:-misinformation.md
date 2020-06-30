@@ -13,7 +13,7 @@ In this part, we will learn how the message can be different from what designers
 
 It has been questioned whether the image is what our mind created or what the object engraved in in our mind -- In cognition theory, researchers explain that it is the interactive process between the objective traits and the subjective processing. There are some attributes out mind and eyes are optimized to process so quickly, it is like a magnetic -- a certain visual attributes "pop out" and so easily distinguished from the background. For example, you can easily see the letters in the different shade comparing to the letters in the same shade; in different size, or in different orientation.
 
-![preattentive attributes, size, orientation, color](#)
+![preattentive attributes, size, orientation, color](https://ux-ui-design-lab.github.io/DH150-viz/images/Functional_Art_p114_preattentive.jpg)
 
 So, it seems that when we perceive the world there are several level's of processing -- visual hierarchy. If we apply this attributes in information design we can help users/readers what to pay attention first and next.  
 
@@ -23,11 +23,11 @@ So, it seems that when we perceive the world there are several level's of proces
 
 However, when the comparison within the perceptual attributes, our eyes seems to well-trained to recognize subtle differences much better (and accurately) than another - changes in the position is least likely missed or mistaken, but color saturation may not be noticed. Cleveland and McGill experimented with some graphs (for analyzing scientific data) and found that some information are harder to be recognized depending on how it were visualized. For example, human brain doesn't seem to work sharp comparisons in angels, directions, curvature, and area. 
 
-![graphical perception for analyzing scientific data](#)
+![graphical perception for analyzing scientific data](Cleveland_McGill_result.png)
 
 [Graphical Perception and Graphical Methods for Analyzing Scientific Data, Science, Cleveland & McGill 1985](https://pdfs.semanticscholar.org/565d/843c2c0e60915709268ac4224894469d82d5.pdf?_ga=2.161503036.1035846825.1593301080-1864726571.1593301080)
 
-![elementary perceptual attributes in graphics](#)
+![elementary perceptual attributes in graphics](https://ux-ui-design-lab.github.io/DH150-viz/images/Design_for_Information_p23.jpg)
 
 ---
 
@@ -35,7 +35,7 @@ However, when the comparison within the perceptual attributes, our eyes seems to
 
 Even though we perceive the same element in same attribute, the context can influence the judgement. First, psychological magnitude may not be linearly correlated with the stimulus magnitude (visual element's attribute). For example, when we increase one unit of length, we perceive the length one unit increased; but when area was one unit increased, the perceived area in our mind is not one-unit increasing but less than one. (therefore, we are not good at guessing the area). It implies that our visual mapping of quantitative scale can be perceived more or less than what the designer intended. 
 
-![Stevens' psychological power law](#)
+![Stevens' psychological power law](https://ux-ui-design-lab.github.io/DH150-viz/images/PerceptualLaw_Design_for_Information.jpg)
 
 Also, other graphical elements in context can influence the perceived value of the graphics. For example, the same sized circles would be perceived smaller or larger when it is surrounded by the larger or smaller circles (= Ebbinghaus illusion). The lines in the same length can be perceived longer or shorter depending on the background lines (Ponzo illusion) or the shape at the end (arrow inward or outward, Muller-Lyer illusion). the same color can be perceived lighter or darker depending on the background (White's illusion). The parallel lines look angled when it has short lines with a different angles. 
 
@@ -45,11 +45,11 @@ https://blogs.scientificamerican.com/illusion-chasers/the-best-illusions-of-the-
 
 Well, with some reason we add something (ex. meaning) more to what we see. This is what Gestalt psychology are interested in "wholistic perception, in which multidimensional stimuli were perceived in an unanalyzable whole. This tendency makes us hard to distinguish the difference in parts -- when  the whole is what we are familiar with (ex. culturally coded). Chernoff's FACES (1973) is an interesting experiment. You can assign, for example, the city's data into the facial features (the rating of a city's health-care facilities to the curvature of the mouth; pleasantness of climate to angle of the eyebrow.) 
 
-![FACE framework](#)
+![FACE framework](https://ux-ui-design-lab.github.io/DH150-viz/images/FACES-01.jpg)
 
-![FACE features](#)
+![FACE features](https://ux-ui-design-lab.github.io/DH150-viz/images/FACES-02.jpg)
 
-![FACE vs. Column, integral dimensions vs. separable dimensions](#)
+![FACE vs. Column, integral dimensions vs. separable dimensions](https://ux-ui-design-lab.github.io/DH150-viz/images/FACES-03.jpg)
 
 Visualize This, N. Yao (p.238-243)
 The Grammar of Graphics, L. Wilkinson (p.268-269)
