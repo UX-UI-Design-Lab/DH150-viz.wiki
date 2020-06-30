@@ -69,8 +69,7 @@ Well, with some reason we add something (ex. meaning) more to what we see. This 
 
 ![FACE vs. Column, integral dimensions vs. separable dimensions](https://ux-ui-design-lab.github.io/DH150-viz/images/FACES-03.jpg)
 
-##### Visualize This, N. Yao (p.238-243) || 
-The Grammar of Graphics, L. Wilkinson (p.268-269)
+##### Visualize This, N. Yao (p.238-243) | The Grammar of Graphics, L. Wilkinson (p.268-269)
 
 
 Can you see what Los Angeles is like as a city? Can you compare LA with Orlando - and what do you see? 
