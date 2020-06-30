@@ -101,6 +101,7 @@ But, from the creativity standpoint, the works are pretty interesting --
 Please check this reading about fun and functionality (by A. Cairo).
 
 - The functional Art, ch. 3: Engineers vs. Designers (ccle)
+- [Useful Junk? Bateman et al., 2010](https://dl.acm.org/doi/pdf/10.1145/1753326.1753716)
 
 ---
 
