@@ -3,19 +3,21 @@ Agenda
 2. visual perception of graphics 
 3. Relative judgements in perception + visual illusion
 4. mis-information analysis (chartjunk)
-4. assignment02 demo
+5. assignment02 demo
 
 ---
 
 In this part, we will learn how the message can be different from what designers meant - or when/how the graphics can be ineffective and inefficient. Assignment02 is designed to help you practice diagnose the potentially unsuccessful visual mapping.
 
-### Pre-attentive attributes & 
+### Pre-attentive attributes 
 
 It has been questioned whether the image is what our mind created or what the object engraved in in our mind -- In cognition theory, researchers explain that it is the interactive process between the objective traits and the subjective processing. There are some attributes out mind and eyes are optimized to process so quickly, it is like a magnetic -- a certain visual attributes "pop out" and so easily distinguished from the background. For example, you can easily see the letters in the different shade comparing to the letters in the same shade; in different size, or in different orientation.
 
-![preattentive attribute, size, orientation, color](#)
+![preattentive attributes, size, orientation, color](#)
 
 So, it seems that when we perceive the world there are several level's of processing -- visual hierarchy. If we apply this attributes in information design we can help users/readers what to pay attention first and next.  
+
+---
 
 ### Visual perceptions of graphics
 
@@ -27,6 +29,8 @@ However, when the comparison within the perceptual attributes, our eyes seems to
 
 ![elementary perceptual attributes in graphics](#)
 
+---
+
 ### Relative judgements in perception + visual illusion
 
 Even though we perceive the same element in same attribute, the context can influence the judgement. First, psychological magnitude may not be linearly correlated with the stimulus magnitude (visual element's attribute). For example, when we increase one unit of length, we perceive the length one unit increased; but when area was one unit increased, the perceived area in our mind is not one-unit increasing but less than one. (therefore, we are not good at guessing the area). It implies that our visual mapping of quantitative scale can be perceived more or less than what the designer intended. 
@@ -37,8 +41,51 @@ Also, other graphical elements in context can influence the perceived value of t
 
 ![visual illusions](https://blogs.scientificamerican.com/blogs/assets/File/Muller_lyer_star_OR2.gif)
 
+https://blogs.scientificamerican.com/illusion-chasers/the-best-illusions-of-the-year/
+
+Well, with some reason we add something (ex. meaning) more to what we see. This is what Gestalt psychology are interested in "wholistic perception, in which multidimensional stimuli were perceived in an unanalyzable whole. This tendency makes us hard to distinguish the difference in parts -- when  the whole is what we are familiar with (ex. culturally coded). Chernoff's FACES (1973) is an interesting experiment. You can assign, for example, the city's data into the facial features (the rating of a city's health-care facilities to the curvature of the mouth; pleasantness of climate to angle of the eyebrow.) 
+
+![FACE framework](#)
+
+![FACE features](#)
+
+![FACE vs. Column, integral dimensions vs. separable dimensions](#)
+
+Visualize This, N. Yao (p.238-243)
+The Grammar of Graphics, L. Wilkinson (p.268-269)
+
+Can you see what Los Angeles is like as a city? Can you compare LA with Orlando - and what do you see? 
+
+How is this FACES effective or ineffective? Comparing with Bar chart, what do you think integral dimensions in FACES fail? 
+
+>> the answer is that it is very hard to recognize the details - selective attention is difficult with FACES. But we can clearly see how city life between LA vs. Orlando would be different as a whole . 
+
+---
+
+### Mis-information, Chartjunk
+
+Therefore, it is critical to control the unnecessary visuals. Not only it is waste of resources (data-ink ratio, E. Tufte), but also the unnecessary visuals disturbs people from seeing the data. Showing the data clearly and accurately. You can find Do vs. Don't dos in the reading below. 
+
+Readings: 
+- Visual Display of Quantitative Information (1, 2, 5, 7, E. Tufte)
+- How to Display Data Badly (Wainer, 1984)
+
+Take a note and list out what you think make a good graphic vs. bad graphics. You will need your summary of reading for your assignment.
+
+So, can you see why this graphic is problematic or what Tufte criticized it about?
+
+![Monster and Girl with Chart by Nigel Holmes](https://miro.medium.com/max/1400/1*R7cK46Mq6gScBYT9QKOwyw.png)
+
+But, from the creativity standpoint, the works are pretty interesting -- 
+Please check this reading about fun and functionality (by A. Cairo).
+
+- The functional Art, ch. 3: Engineers vs. Designers
+
+---
+
+### Assignment02: Redrawn simply
+
+In this assignment, I want you to choose any one work of Nigel Holmes and redraw it 1) for a scientific data presentation and 2) for a general magazine for public.  
 
 
-
-Chart: proportion, relation, difference, and temporal/spatial changes
 
