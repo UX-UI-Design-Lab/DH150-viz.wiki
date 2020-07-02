@@ -119,7 +119,7 @@ Please check these readings about how such illustrated graphics works: fun and m
 
 In this assignment, I want you to choose any one work of Nigel Holmes and redraw it 1) for a scientific data presentation and 2) for a general magazine for public.  
 
-Detailed instruction and demo will be posted soon.
+[Detailed instruction/rubrics can be found here](https://docs.google.com/document/d/1GgbQvQskE_gU8x4mAxVhobj0H-ri8j76jUk3WdWPugc/edit?usp=sharing) and the demo script will be posted soon.
 
 
 
