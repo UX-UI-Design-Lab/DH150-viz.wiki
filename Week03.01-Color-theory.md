@@ -5,6 +5,8 @@ Agenda:
 4. Meaning of colors, color code / symbolism 
 ---
 
+### 
+
 Q1: Reflection of the graph analysis assignment -- what went well but what was a surprise you learned during the process of redrawing?
 
 You might have felt that this assignment was a click business (because you know how to draw a graph, maybe from your 4th grade in elementary school) -- so hope everything went smoothly. But we want to hear about your thoughts during the analysis, replication, and redesign of the information. What was something you learned from your experience of dealing with the design creatively interpret the data? 
@@ -16,6 +18,8 @@ For me, I always feel grateful about the digital computational technology that h
 
 ---
 
+### Designer's usage of colors. 
+
 In this week, we will dive into the visual attributes in detail, starting with color. 
 
 So, how did you use the color in your assignment02? what did you map with color? Did you have different hues -- then what were the hues you used (by name)? Did you apply different kind of shades? How did you use the changes in hues (or shades) to represent what? -- or did you use the default color the visualization tool set for your draft graph? (and then, WHY...?)
@@ -24,17 +28,21 @@ In the reading (storytelling with data, ch.4), you can see what people want to u
 
 In the reading, The guidelines how to use color were listed 
 1) use it sparingly
-2) use it consistently, 
+2) use it consistently 
 3) consider someone who can't tell the colors (=accessibility)
 4) conscious of the tone color conveys
 5) consider the brand colors
 
-Think this way -- every color cost money -- it is a kind of luxurious item for your design, not like "would be good to have as much as I can" because it costs (mentally and technologically, and energy wise as well). So, please use the color when you can expect a certain positive effect.
+---
+#### 1) use it sparingly
+Think it in this way -- every color cost money -- it is a kind of luxurious item for your design, not like "would be good to have as much as I can" because it costs (mentally and technologically, and energy wise as well). So, please use the color when you can expect a certain positive effect.
 
 (example here: busy colors without any effects, parsimonious color scheme)
 
+#### 2) use it consistently 
 Again, in the same logic, try to reuse the colors once you adopt -- and keep its usage consistent across the interface/design, then it will be perceived much comfortable (familiarity, mere exposure effect) and easier to use/learn (coded meaning, ex., exit sign is in always green light; danger is always in red) because you don't need to decode the meaning of the color. But if you use the different color for the same meaning (ex. exit sign in pink or yellow sometimes), or use the color for the different meaning (green for go, but sometimes green for stop) when people are really busy and no time to think, it will be very likely cause the error. The interesting cognitive delay has been experimented with [Stroop testing](https://faculty.washington.edu/chudler/words.html). When the color of the text doesn't fit to the name of the color, it will take longer to react. [test yourself here](https://faculty.washington.edu/chudler/java/ready.html)
 
+#### 3) 
 Well, it turns to be a common sense as a designer -- to be considerate for someone who don't see the colors as you do (or color accessibility). There are (surprisingly) many people who have issues on color processing, some people cannot see the difference between red and green, some people cannot bear with too bright background.
 
 The chrome extension will help you to check how some people with limited color vision would see your design:
@@ -43,12 +51,10 @@ https://chrome.google.com/webstore/detail/colorblind-dalton-for-goo/afcafnelafcg
 
 https://github.com/LeonardoCardoso/Colorblinding
 
-
+#### 4) 
 Different color has different tone of voices -- it can be the color (hue) alone or how it is contrasted with others. The meaning of the color and the lots of examples can be found in this video:
 
-![![The Effect of Color | Off Book | PBS Digital Studios](http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg)](http://youtu.be/nX0DHd5QNS8)
-
-Designer's usage of colors. 
+[![The Effect of Color | Off Book | PBS Digital Studios](http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg)](http://youtu.be/nX0DHd5QNS8)
 
 ---
 
