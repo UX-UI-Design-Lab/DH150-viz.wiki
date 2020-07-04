@@ -29,6 +29,22 @@ In the reading, The guidelines how to use color were listed
 4) conscious of the tone color conveys
 5) consider the brand colors
 
+Think this way -- every color cost money -- it is a kind of luxurious item for your design, not like "would be good to have as much as I can" because it costs (mentally and technologically, and energy wise as well). So, please use the color when you can expect a certain positive effect.
+
+(example here: busy colors without any effects, parsimonious color scheme)
+
+Again, in the same logic, try to reuse the colors once you adopt -- and keep its usage consistent across the interface/design, then it will be perceived much comfortable (familiarity, mere exposure effect) and easier to use/learn (coded meaning, ex., exit sign is in always green light; danger is always in red) because you don't need to decode the meaning of the color. But if you use the different color for the same meaning (ex. exit sign in pink or yellow sometimes), or use the color for the different meaning (green for go, but sometimes green for stop) when people are really busy and no time to think, it will be very likely cause the error. The interesting cognitive delay has been experimented with [Stroop testing](https://faculty.washington.edu/chudler/words.html). When the color of the text doesn't fit to the name of the color, it will take longer to react. [test yourself here](https://faculty.washington.edu/chudler/java/ready.html)
+
+Well, it turns to be a common sense as a designer -- to be considerate for someone who don't see the colors as you do (or color accessibility). There are (surprisingly) many people who have issues on color processing, some people cannot see the difference between red and green, some people cannot bear with too bright background.
+
+The chrome extension will help you to check how some people with limited color vision would see your design:
+
+https://chrome.google.com/webstore/detail/colorblind-dalton-for-goo/afcafnelafcgjinkaeohkalmfececool?hl=en
+
+https://github.com/LeonardoCardoso/Colorblinding
+
+
+
 Designer's usage of colors. 
 
 ---
