@@ -44,8 +44,9 @@ https://chrome.google.com/webstore/detail/colorblind-dalton-for-goo/afcafnelafcg
 https://github.com/LeonardoCardoso/Colorblinding
 
 
-The meaning of the color
-![![The Effect of Color | Off Book | PBS Digital Studios]{http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg}](http://youtu.be/nX0DHd5QNS8)
+Different color has different tone of voices -- it can be the color (hue) alone or how it is contrasted with others. The meaning of the color and the lots of examples can be found in this video:
+
+![![The Effect of Color | Off Book | PBS Digital Studios](http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg)](http://youtu.be/nX0DHd5QNS8)
 
 Designer's usage of colors. 
 
