@@ -57,21 +57,28 @@ Different color has different tone of voices -- it can be the color (hue) alone 
 [![The Effect of Color | Off Book | PBS Digital Studios](http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg)](http://youtu.be/nX0DHd5QNS8)
 
 #### 5) consider the brand colors
-This means, always consider the context when you use the color -- you want to make visual storytelling coherent, so it is wise to check what would be the main color. If your brand has a certain identity color (ex. blue and yellow), you may want to pick your color that can go with the identity color. Usually if the identity colors are highly saturated, you may not want to add any other colors -- so, use gray scale and white/black as the focus color. 
+This means, always consider the context when you use the color -- you want to make visual storytelling coherent, so it is wise to check what would be the main color. If your brand has a certain identity color (ex. blue and yellow), you may want to pick your color that can go with the identity color. If the identity colors are highly saturated, you may not want to add any other colors -- so, may be better to use gray scale and white/black as the focus color. 
 
 
 ---
 
+### Color theory
+
+colors on screen (=lights) vs. colors as pigment 
 
 
+[Science of color: physics](https://youtu.be/82ItpxqPP4I)
+[Science of color: physiology](https://youtu.be/V73k_0KuUJo)
 
-colors on screen (=lights) vs. colors as pigment -- physiology of colors
+physiology of colors
+[![The Effect of Color](https://www.pbs.org/video/braincraft-colour/)](https://www.pbs.org/video/braincraft-colour/)
 
-https://www.pbs.org/video/braincraft-colour/
-
+color as brand/identity/product
 https://youtu.be/1pKHfwC2btI
 
+---
 
+basics understanding of color: hue, value(lightness), saturation(intensity, chroma)
 
 interaction colors -- color illusions
 
