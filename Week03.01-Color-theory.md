@@ -5,9 +5,9 @@ Agenda:
 4. Meaning of colors, color code / symbolism 
 ---
 
-### 
+### Reflection of the graph analysis assignment
 
-Q1: Reflection of the graph analysis assignment -- what went well but what was a surprise you learned during the process of redrawing?
+Q1: What went well and/or what was a surprise you learned during the process of redrawing?
 
 You might have felt that this assignment was a click business (because you know how to draw a graph, maybe from your 4th grade in elementary school) -- so hope everything went smoothly. But we want to hear about your thoughts during the analysis, replication, and redesign of the information. What was something you learned from your experience of dealing with the design creatively interpret the data? 
 1) Was it okay to understand/ see the data? What did you find about the effect of the illustrated images and texts (relay) - when you removed the supplementary graphics) what did you feel challenged? 
@@ -35,14 +35,14 @@ In the reading, The guidelines how to use color were listed
 
 ---
 #### 1) use it sparingly
-Think it in this way -- every color cost money -- it is a kind of luxurious item for your design, not like "would be good to have as much as I can" because it costs (mentally and technologically, and energy wise as well). So, please use the color when you can expect a certain positive effect.
+Think it in this way -- every color cost money -- it is a kind of a luxurious item in your design property, not like "would be good to have as much as I can" because it costs a lot (mentally and technologically, and energy_wise as well). So, please use the color when you can expect a certain positive effect.
 
 (example here: busy colors without any effects, parsimonious color scheme)
 
 #### 2) use it consistently 
 Again, in the same logic, try to reuse the colors once you adopt -- and keep its usage consistent across the interface/design, then it will be perceived much comfortable (familiarity, mere exposure effect) and easier to use/learn (coded meaning, ex., exit sign is in always green light; danger is always in red) because you don't need to decode the meaning of the color. But if you use the different color for the same meaning (ex. exit sign in pink or yellow sometimes), or use the color for the different meaning (green for go, but sometimes green for stop) when people are really busy and no time to think, it will be very likely cause the error. The interesting cognitive delay has been experimented with [Stroop testing](https://faculty.washington.edu/chudler/words.html). When the color of the text doesn't fit to the name of the color, it will take longer to react. [test yourself here](https://faculty.washington.edu/chudler/java/ready.html)
 
-#### 3) 
+#### 3) consider someone who can't tell the colors (=accessibility)
 Well, it turns to be a common sense as a designer -- to be considerate for someone who don't see the colors as you do (or color accessibility). There are (surprisingly) many people who have issues on color processing, some people cannot see the difference between red and green, some people cannot bear with too bright background.
 
 The chrome extension will help you to check how some people with limited color vision would see your design:
@@ -51,10 +51,14 @@ https://chrome.google.com/webstore/detail/colorblind-dalton-for-goo/afcafnelafcg
 
 https://github.com/LeonardoCardoso/Colorblinding
 
-#### 4) 
+#### 4) conscious of the tone color conveys
 Different color has different tone of voices -- it can be the color (hue) alone or how it is contrasted with others. The meaning of the color and the lots of examples can be found in this video:
 
 [![The Effect of Color | Off Book | PBS Digital Studios](http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg)](http://youtu.be/nX0DHd5QNS8)
+
+#### 5) consider the brand colors
+This means, always consider the context when you use the color -- you want to make visual storytelling coherent, so it is wise to check what would be the main color. If your brand has a certain identity color (ex. blue and yellow), you may want to pick your color that can go with the identity color. Usually if the identity colors are highly saturated, you may not want to add any other colors -- so, use gray scale and white/black as the focus color. 
+
 
 ---
 
