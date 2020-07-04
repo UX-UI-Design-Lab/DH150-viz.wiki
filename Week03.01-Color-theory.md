@@ -44,12 +44,23 @@ https://chrome.google.com/webstore/detail/colorblind-dalton-for-goo/afcafnelafcg
 https://github.com/LeonardoCardoso/Colorblinding
 
 
+The meaning of the color
+![![The Effect of Color | Off Book | PBS Digital Studios]{http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg}](http://youtu.be/nX0DHd5QNS8)
 
 Designer's usage of colors. 
 
 ---
 
+
+
+
 colors on screen (=lights) vs. colors as pigment -- physiology of colors
+
+https://www.pbs.org/video/braincraft-colour/
+
+https://youtu.be/1pKHfwC2btI
+
+
 
 interaction colors -- color illusions
 
@@ -58,6 +69,9 @@ interaction colors -- color illusions
 Practice: (harmonious) color scheme
 
 ---
+
+https://youtu.be/hOHmfuD58lM
+
 assignment03: color practice
 - pick one color (by name, so the range of hue can be wider than the code)
 - collect colors - take as many pictures as you can whenever you spot the color, both from nature and from designed objects.
