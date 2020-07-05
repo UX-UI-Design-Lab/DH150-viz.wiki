@@ -90,6 +90,13 @@ Second, there is an information about the color, though, we can communicate with
 
 Third, there is some individual differences -- depending on something happens in vision system (including eyes). this is a physiological part of color. 
 
+Lastly, your previous experience and the culture you are educated/surrounded influence your understanding of the color. Psychology of colors - and meaning (semiotics). 
+
+[image: color models]
+
+-----
+
+
 
 
 - what do you feel about this red: attractive vs. danger?
@@ -107,9 +114,6 @@ conclusion: color is in context.
 Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, Albers](#)
 
 
-
-
-[image: color models]
 
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
