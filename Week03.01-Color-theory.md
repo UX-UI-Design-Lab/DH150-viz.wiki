@@ -86,7 +86,7 @@ First, let's think about what "color" is. What is this color?
 We can say this car is in red - but we know that when we check the car in the garage (with less sunlight), it may not look this kind of red. 
 Also, if we see it at night, the color may not look red after all. As Monet captured, the perception of color depends on the light - time of the day or the weather. This is the color what we perceive.
 
-Second, there is an information about the color, though, we can communicate with. Snow is white, Strawberries are red. The car again is red - it is painted with -- for example Torch Red (C7) for Corvette, Victory Red from Chevrolet, Viper Red form Dodge. It has some specific chemical/substance information (color code or name) with which you can get the paint/pigment. In this case, the material/surface characteristics matters -- so what you see in the paint container may look different when you paint on the car exterior. The color also will look different how you apply it with brush or spray; and how many layers either before or after completely dry. (or from my product design training, it also influenced by how much you sand the surface (and how much the material is absorbent), and the primer before the actual color painting and the finishing coat you put after the main color). This is a physics part of color.
+Second, there is an information about the color, though, we can communicate with. Snow is white, Strawberries are red. The car again is red - it is painted with -- for example, [Torch Red (C7) for Corvette](https://www.google.com/search?q=torch+red+corvette&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjKstfx-bbqAhX0JTQIHSi1CHAQ_AUoAXoECA0QAw&biw=1330&bih=767), [Victory Red of Chevrolet](https://www.google.com/search?tbm=isch&source=hp&biw=1330&bih=767&ei=fTgCX8CQJIS50PEPou-5oAk&q=Victory+Red+of+Chevrolet&oq=Victory+Red+of+Chevrolet&gs_lcp=CgNpbWcQA1DxB1jxB2DAEWgBcAB4AIABgAGIAYABkgEDMC4xmAEAoAECoAEBqgELZ3dzLXdpei1pbWewAQA&sclient=img&ved=0ahUKEwiAw-mT-rbqAhWEHDQIHaJ3DpQQ4dUDCAc&uact=5), or [Viper Red of Dodge](https://www.google.com/search?q=Viper+Red+Dodge&tbm=isch&ved=2ahUKEwi2ia6V-rbqAhUyIn0KHQK_DhEQ2-cCegQIABAA&oq=Viper+Red+Dodge&gs_lcp=CgNpbWcQAzICCAAyBggAEAgQHjIGCAAQCBAeMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeMgYIABAIEB5QoosFWLijBWDupQVoAHAAeACAAaIBiAGpBJIBAzAuNJgBAKABAaoBC2d3cy13aXotaW1nsAEA&sclient=img&ei=gDgCX7bJMbLE9AOC_rqIAQ&bih=767&biw=1330). It has some specific chemical/substance information (color code or name) with which you can get the paint/pigment. In this case, the material/surface characteristics matters -- so what you see in the paint container may look different when you paint on the car exterior. The color also will look different how you apply it with brush or spray; and how many layers either before or after completely dry. (or by learning from my product design training, it also influenced by how much you sand the surface (and how much the material is absorbent), and the primer before the actual color painting and the finishing coat you put after the main color). This is a physics part of color.
 
 Third, there is some individual differences -- depending on something happens in vision system (including eyes). this is a physiological part of color. 
 
@@ -94,10 +94,9 @@ Lastly, your previous experience and the culture you are educated/surrounded inf
 
 [image: color models]
 
+We will limit the study of color in this course about the colors on the computer screen display (material/physics). 
+
 -----
-
-
-
 
 - what do you feel about this red: attractive vs. danger?
 
@@ -109,7 +108,7 @@ approach vs. avoidance behavior (Meier et. al., 2012)
 
 - how about stop sign?
 
-conclusion: color is in context. 
+conclusion: color is contextual. 
 
 Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, Albers](#)
 
