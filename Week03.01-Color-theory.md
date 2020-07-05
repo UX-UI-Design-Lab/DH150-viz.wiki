@@ -37,7 +37,7 @@ In the reading, The guidelines how to use color were listed
 #### 1) use it sparingly
 Think it in this way -- every color cost money -- it is a kind of a luxurious item in your design property, not like "would be good to have as much as I can" because it costs a lot (mentally and technologically, and energy_wise as well). So, please use the color when you can expect a certain positive effect.
 
-(example here: busy colors without any effects, parsimonious color scheme)
+(You can find the examples very easily -- when you search with the keyword "bad web design" or "bad color scheme" -- most of the bad examples have used too much saturated colors without logical reasons and make the interface look super busy and hard to understand the main information)
 
 #### 2) use it consistently 
 Again, in the same logic, try to reuse the colors once you adopt -- and keep its usage consistent across the interface/design, then it will be perceived much comfortable (familiarity, mere exposure effect) and easier to use/learn (coded meaning, ex., exit sign is in always green light; danger is always in red) because you don't need to decode the meaning of the color. But if you use the different color for the same meaning (ex. exit sign in pink or yellow sometimes), or use the color for the different meaning (green for go, but sometimes green for stop) when people are really busy and no time to think, it will be very likely cause the error. The interesting cognitive delay has been experimented with [Stroop testing](https://faculty.washington.edu/chudler/words.html). When the color of the text doesn't fit to the name of the color, it will take longer to react. [test yourself here](https://faculty.washington.edu/chudler/java/ready.html)
@@ -51,21 +51,53 @@ https://chrome.google.com/webstore/detail/colorblind-dalton-for-goo/afcafnelafcg
 
 https://github.com/LeonardoCardoso/Colorblinding
 
+For the web accessibility, the background and the text (foreground) color should be contrasted more then 4.5:1 -- and these are the tools you can check the color contrast:
+
+https://color.adobe.com/create/color-accessibility
+
+https://webaim.org/resources/contrastchecker/
+
+https://contrast-ratio.com/
+
+https://colourcontrast.cc/
+
+(we will visit this in the part2)
+
 #### 4) conscious of the tone color conveys
 Different color has different tone of voices -- it can be the color (hue) alone or how it is contrasted with others. The meaning of the color and the lots of examples can be found in this video:
 
 [![The Effect of Color | Off Book | PBS Digital Studios](http://img.youtube.com/vi/nX0DHd5QNS8/0.jpg)](http://youtu.be/nX0DHd5QNS8)
 
+(we will visit this "tone" again -- and again in the topic of proportion)
+
 #### 5) consider the brand colors
 This means, always consider the context when you use the color -- you want to make visual storytelling coherent, so it is wise to check what would be the main color. If your brand has a certain identity color (ex. blue and yellow), you may want to pick your color that can go with the identity color. If the identity colors are highly saturated, you may not want to add any other colors -- so, may be better to use gray scale and white/black as the focus color. 
 
+Well, up to here is about a simplified "do vs. don't do" guideline - but in the below, I want you think about the theory behind.
 
 ---
 
 ### Color theory
 
-colors on screen (=lights) vs. colors as pigment 
+First, let's think about what "color" is -- for example, how would you explain it if you were invited in 3rd grade classroom and need to make people get interested? Maybe start with some questions examples:
 
+- What color do you see here?
+
+- and what is the color of blood?
+
+- what is the example of color red?
+
+- what do you feel when you see this?
+
+[reading: Interaction of colors, Albers]
+
+You may want to start with an object. The object has a special trait of the surface that reflects the certain type of wavelength. Then, your eyes catch the light, your brain process what that visual signal is about, and your brain match the name of the color you already know, and finally the meaning associated to that color (name) is recalled. So it is a combination of physics, physiology/ visual system, perception and cognition.  
+
+[image: color models]
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+![color of chocolate](https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp)
 
 [Science of color: physics](https://youtu.be/82ItpxqPP4I)
 [Science of color: physiology](https://youtu.be/V73k_0KuUJo)
