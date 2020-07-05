@@ -79,15 +79,26 @@ Well, up to here is about a simplified "do vs. don't do" guideline - but in the 
 
 ### Color theory
 
-First, let's think about what "color" is -- for example, how would you explain it if you were invited in 3rd grade classroom and need to make people get interested? Maybe start with some questions examples:
+First, let's think about what "color" is -- for example, how would you explain it if you were invited in 3rd grade classroom and need to make people get interested? 
 
 - What color do you see this picture?
 
 ![red car](https://images.unsplash.com/photo-1444012830796-83db7e1db0d3?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=60)
 
-- and what is the color of blood?
+- what do you feel about this red: attractive vs. danger?
 
-[reading: Interaction of colors, Albers](#)
+approach vs. avoidance behavior (Meier et. al., 2012)
+
+- what is the color of blood?
+
+- what do you mean by red, if you answered the previous so? 
+
+- how about stop sign?
+
+conclusion: color is in context. The color alone cannot guarantee the meaming of the colr.
+
+Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, Albers](#)
+
 
 
 You may want to start with an object. The object has a special trait of the surface that reflects the certain type of wavelength. Then, your eyes catch the light, your brain process what that visual signal is about, and your brain match the name of the color you already know, and finally the meaning associated to that color (name) is recalled. So it is a combination of physics, physiology/ visual system, perception and cognition.  
