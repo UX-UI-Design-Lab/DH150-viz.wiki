@@ -86,8 +86,9 @@ First, let's think about what "color" is. What is this color?
 We can say this car is in red - but we know that when we check the car in the garage (with less sunlight), it may not look this kind of red. 
 Also, if we see it at night, the color may not look red after all. As Monet captured, the perception of color depends on the light - time of the day or the weather. This is the color what we perceive.
 
-Second, there is an information about the color, though, we can communicate with. Snow is white, Strawberries are red. The car again is red - it is painted with -- for example Torch Red (C7) for Corvette, Victory Red from Chevrolet, Viper Red form Dodge. It has some specific substantial 
+Second, there is an information about the color, though, we can communicate with. Snow is white, Strawberries are red. The car again is red - it is painted with -- for example Torch Red (C7) for Corvette, Victory Red from Chevrolet, Viper Red form Dodge. It has some specific chemical/substance information (color code or name) with which you can get the paint/pigment. In this case, the material/surface characteristics matters -- so what you see in the paint container may look different when you paint on the car exterior. The color also will look different how you apply it with brush or spray; and how many layers either before or after completely dry. (or from my product design training, it also influenced by how much you sand the surface (and how much the material is absorbent), and the primer before the actual color painting and the finishing coat you put after the main color). This is a physics part of color.
 
+Third, there is some individual differences -- depending on something happens in vision system (including eyes). this is a physiological part of color. 
 
 
 
@@ -129,19 +130,23 @@ basics understanding of color: hue, value(lightness), saturation(intensity, chro
 
 interaction colors -- color illusions
 
+https://youtu.be/hOHmfuD58lM
+
+color practice
+- pick one color (by name, so the range of hue can be wider than the code)
+- collect colors - take as many pictures as you can whenever you spot the color, both from nature and from designed objects.
+- analyze the colors -- monochromatic/ analogous/ complementary
+
 ---
 
 Practice: (harmonious) color scheme
 
+Research the web/app user interface design of the children's learning. It is for preschooler under five, who cannot read by oneself, so the long instruction won't be helpful. It may teach color, shape, number, or alphabet. 
+
+Surprisingly, you can find a pretty good amount of high-saturate and over-colored screens - pick one bad screen design and criticize what can be done better for the harmonious color scheme and for information design (including pre-attentive attributes, accessibility, ...) - mainly for the kids.
+ 
 ---
 
-https://youtu.be/hOHmfuD58lM
-
-assignment03: color practice
-- pick one color (by name, so the range of hue can be wider than the code)
-- collect colors - take as many pictures as you can whenever you spot the color, both from nature and from designed objects.
-- analyze the colors -- monochromatic/ analogous/ complementary
-- two bipolar adjectives -- express the adjectives by four colors (must include the color of your choice and other three)
-
-
+assignment03: 
+You will redesign the screen of the children's learning web/app that you analyzed. You may simply the contents or add more relevant contents.
 
