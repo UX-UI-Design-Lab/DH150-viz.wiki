@@ -43,7 +43,7 @@ Think it in this way -- every color cost money -- it is a kind of a luxurious it
 Again, in the same logic, try to reuse the colors once you adopt -- and keep its usage consistent across the interface/design, then it will be perceived much comfortable (familiarity, mere exposure effect) and easier to use/learn (coded meaning, ex., exit sign is in always green light; danger is always in red) because you don't need to decode the meaning of the color. But if you use the different color for the same meaning (ex. exit sign in pink or yellow sometimes), or use the color for the different meaning (green for go, but sometimes green for stop) when people are really busy and no time to think, it will be very likely cause the error. The interesting cognitive delay has been experimented with [Stroop testing](https://faculty.washington.edu/chudler/words.html). When the color of the text doesn't fit to the name of the color, it will take longer to react. [test yourself here](https://faculty.washington.edu/chudler/java/ready.html)
 
 #### 3) consider someone who can't tell the colors (=accessibility)
-Well, it turns to be a common sense as a designer -- to be considerate for someone who don't see the colors as you do (or color accessibility). There are (surprisingly) many people who have issues on color processing, some people cannot see the difference between red and green, some people cannot bear with too bright background.
+Well, it is great to see more and more people understand the importance of inclusive design -- As a designer, be considerate for someone who don't see the colors as you do (or color accessibility). There are (surprisingly) many people who have issues on color processing, some people cannot see the difference between red and green, some people cannot bear with too bright background.
 
 The chrome extension will help you to check how some people with limited color vision would see your design:
 
@@ -79,11 +79,17 @@ Well, up to here is about a simplified "do vs. don't do" guideline - but in the 
 
 ### Color theory
 
-First, let's think about what "color" is -- for example, how would you explain it if you were invited in 3rd grade classroom and need to make people get interested? 
-
-- What color do you see this picture?
+First, let's think about what "color" is. What is this color? 
 
 ![red car](https://images.unsplash.com/photo-1444012830796-83db7e1db0d3?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=60)
+
+We can say this car is in red - but we know that when we check the car in the garage (with less sunlight), it may not look this kind of red. 
+Also, if we see it at night, the color may not look red after all. As Monet captured, the perception of color depends on the light - time of the day or the weather. This is the color what we perceive.
+
+Second, there is an information about the color, though, we can communicate with. Snow is white, Strawberries are red. The car again is red - it is painted with -- for example Torch Red (C7) for Corvette, Victory Red from Chevrolet, Viper Red form Dodge. It has some specific substantial 
+
+
+
 
 - what do you feel about this red: attractive vs. danger?
 
@@ -95,13 +101,12 @@ approach vs. avoidance behavior (Meier et. al., 2012)
 
 - how about stop sign?
 
-conclusion: color is in context. The color alone cannot guarantee the meaming of the colr.
+conclusion: color is in context. 
 
 Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, Albers](#)
 
 
 
-You may want to start with an object. The object has a special trait of the surface that reflects the certain type of wavelength. Then, your eyes catch the light, your brain process what that visual signal is about, and your brain match the name of the color you already know, and finally the meaning associated to that color (name) is recalled. So it is a combination of physics, physiology/ visual system, perception and cognition.  
 
 [image: color models]
 
