@@ -98,12 +98,60 @@ We will limit the study of color in this course about the colors on the computer
 
 -----
 
-So, let's talk about the color by name. Is it possible to communicate the color with a person from other culture?
+#### color as a language
+
+So, let's talk about the color by name. Is it possible to communicate the color with a person from another culture?
 That is the research question that the anthropologists want to answer -- or in other term, universality of color. 
 
-Please watch this video:
-![![, vox](https://youtu.be/img/vi/gMqZR3pqMjg/0.jpg)](https://youtu.be/gMqZR3pqMjg)
+![![Surprising pattern behind color names around the world, vox](http://img.youtube.com/vi/gMqZR3pqMjg/0.jpg)](https://youtu.be/gMqZR3pqMjg)
 
+According to this video, what is the third color you can communicate with other people except white/black?
+
+Do you agree that if people cannot communicate the colors if they don't have the language for that color?  
+Does it mean, people cannot perceive the color, if people cannot tell the color?
+
+Again, can the color be universal language? what do you think? (I will ask it again later)
+
+I would say that there is at least universal way of communication about day and night (light and darkness) -- or value of the color. 
+And then, we can talk about intensity (or saturation, chromatic) how much it can look differently from grays. (well, in the situation you don't have much light -- for example, look at something and then squint 
+
+----
+
+#### color as a code
+
+However, there are some colors that used globally to represent a certain meaning -- like traffic signal, airplane wing lamp, or electronics.
+
+https://www.dvidshub.net/image/1571571
+
+https://upload.wikimedia.org/wikipedia/commons/d/d9/2.26_kilo-ohm_precision_resistor.jpg
+
+http://www.railway-technical.com/_Media/japanese-signal-by-pekepon__med_hr.png
+
+People use the color for coded message -- In traffic signal, red means stop, and green go. In navigation system like airplane or ships, red light on left while green on right (for the observer, green on left and red on right) - so people can tell if the vehicle is coming toward to the observer or facing away. Electronics, black means usually ground and red is for power. 
+
+According [NASA's design guideline](https://www.fhwa.dot.gov/publications/research/safety/98057/ch03a.cfm), which is hugely based on human-factor/ergonomic research:
+
+- The number of colors used to code information should be kept to a minimum, not to exceed 4 colors for casual users and 7 colors for experienced, long term ATIS/CVO users.
+
+- Do not violate population expectations regarding use of color. Several examples of population stereotypes are:
+
+-- Red: indicates Stop, Warning, System Operating Out of Tolerance
+
+-- Yellow: indicates Caution
+
+-- Green: indicates Go Ahead, System Operating Within Tolerance
+
+- Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
+
+- As the number of colors used is increased, the size of color coded objects should be increased.
+
+- Use compatible color combinations when colors are presented simultaneously. Avoid red/green, blue/yellow, green/blue, and red/blue pairs unless an attempt is being made to make different parts of the screen appear in different planes.
+
+---
+
+
+
+NASA - https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf?_ga=2.118329103.744732946.1593936326-1864726571.1593301080
 
 
 
