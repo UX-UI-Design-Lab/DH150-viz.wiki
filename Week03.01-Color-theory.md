@@ -135,9 +135,9 @@ According [NASA's design guideline](https://www.fhwa.dot.gov/publications/resear
 
 - Do not violate population expectations regarding use of color. Several examples of population stereotypes are:
 
->> - Red: indicates Stop, Warning, System Operating Out of Tolerance
->> - Yellow: indicates Caution
->> - Green: indicates Go Ahead, System Operating Within Tolerance
+> - Red: indicates Stop, Warning, System Operating Out of Tolerance
+> - Yellow: indicates Caution
+> - Green: indicates Go Ahead, System Operating Within Tolerance
 
 - Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
 
@@ -147,38 +147,29 @@ According [NASA's design guideline](https://www.fhwa.dot.gov/publications/resear
 
 ---
 
+### Color Psychology
+
+But, this kind of code is arbitrary -- it is agree to use a certain color for such meaning. It should not be assumed that users would intuitively know such code (did you know that a red lamp on airplane indicates the direction of movement?). 
+
+For example, Red can be perceived as "attractive" in some cases that may encourage an approach behavior (ex. let's talk to that girl in red dress), but in some cases, Red can be perceived as "danger" and evoke as avoidance behavior (ex. oh, my it looks poisonous, let's not touch that mushroom, aposematism). It is all about the context, spatial context, temporal context, and cultural context around the color presented. [reference: approach vs. avoidance behavior (Meier et. al., 2012)](#)
+
+Experiencing colors are related with the sensory system -- vision. But the assessment of what has been sensed can be different -- like the same lukewarm water can be felt hot or cold depending on what was the previous context was. In the critical review of color studies, Wise (1988) reported that there is no evidence that specific color(hue) in the surroundings would cause special physiological reaction; but it influenced perceived temperature, weight and spaciousness. [reading: The Human Factors of Color in Environmental Design: A Critical Review, B. Wise & J. Wise (1988), p.53-80](https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf) The studies reviewed in this article give you idea why there are some myths around the color usage and some evidence in experimental setting. 
+
+When you look up some marketing/ consumer research, you can find many experiments in real marketing setting, still in debate. Many of the hypotheses are inspired by the work of Goethe's Theory of colors -- Please watch this short view: [physiology of colors](https://www.pbs.org/video/braincraft-colour/)  
 
 
-NASA - https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf?_ga=2.118329103.744732946.1593936326-1864726571.1593301080
+Review [Color Psychology](#).
 
+Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, J. Albers](http://www.g-e-s-t-a-l-t.org/MEDIA/PDF/Interaction-of-Color.pdf)
 
+---
 
-
-- what do you feel about this red: attractive vs. danger?
-
-approach vs. avoidance behavior (Meier et. al., 2012)
-
-- what is the color of blood?
-
-- what do you mean by red, if you answered the previous so? 
-
-- how about stop sign?
-
-conclusion: color is contextual. 
-
-Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, Albers](#)
-
-
-
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+"subjective visual sensation produced by light"
 
 ![color of chocolate](https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp)
 
 [Science of color: physics](https://youtu.be/82ItpxqPP4I)
 [Science of color: physiology](https://youtu.be/V73k_0KuUJo)
-
-physiology of colors
-[The Effect of Color](https://www.pbs.org/video/braincraft-colour/)
 
 color as a brand/identity/product
 https://youtu.be/1pKHfwC2btI
@@ -188,6 +179,8 @@ https://youtu.be/1pKHfwC2btI
 basics understanding of color: hue, value(lightness), saturation(intensity, chroma)
 
 interaction of colors -- color illusions
+
+---
 
 https://youtu.be/hOHmfuD58lM
 
