@@ -203,7 +203,7 @@ Basics understanding of color: hue, value(lightness), saturation(intensity, chro
 
 But the color is not effective alone - it always used with other colors and define itself by the interaction with other colors. Here are some color illusions the color can be perceived differently by the context. 
 
-[reference link here]
+[reference Images are here](https://docs.google.com/presentation/d/1mFThYHCCTxhVXPjGutl1-E5j4JLY3VIpXBbSAtHl1Bk/edit?usp=sharing)
 
 >> These examples demonstrate that how easily our eyes can be deceived -- the same color looks different by the surrounding color.
 
@@ -211,18 +211,18 @@ But the color is not effective alone - it always used with other colors and defi
 
 Whitest white [Art Assignment](https://youtu.be/hOHmfuD58lM)
 
-color practice
-- pick one color (by name, so the range of hue can be wider than the code)
-- collect colors - take as many pictures as you can whenever you spot the color, both from nature and from designed objects.
+Q: color practice
+- pick one color (by name, the range of hue can be broader than the code)[web_color by name](https://www.w3schools.com/colors/colors_names.asp)
+- collect colors - take as many pictures as you can, whenever you spot the color, both from nature and from designed objects/space.
 - analyze the colors
 -- group resemblance (how those can be called by the name of THE COLOR, ex YELLOW)
--- analyze the context: monochromatic/ analogous/ complementary
+-- analyze the colors in context: monochromatic/ analogous/ complementary
 
 ---
 
 Practice: (harmonious) color scheme
 
-Research the web/app user interface design of the children's learning. It is for preschooler under five, who cannot read by oneself, so the long instruction won't be helpful. It may teach color, shape, number, or alphabet. 
+Q: Research the web/app user interface design of the children's learning. It is for preschooler under five, who cannot read by oneself, so the long instruction won't be helpful. It may teach color, shape, number, or alphabet. 
 
 Surprisingly, you can find a pretty good amount of high-saturate and over-colored screens - pick one bad screen design and criticize what can be done better for the harmonious color scheme and for information design (including pre-attentive attributes, accessibility, ...) - mainly for the kids.
  
