@@ -14,7 +14,7 @@ Agenda:
 
 RBG code means how much light you will turn on for Red/Blue/Green -- because the LCD display most likely you have in front of you (of your computer) has a grid of LED lamps (each LED has three lights in it). 
 
-<img src="https://prometheus.med.utah.edu/~bwjones/wp-content/uploads/2010/06/Retina-Display-stack-Display.jpg" width="400"> 
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/Retina-Display-stack-Display.jpg" width="400"> 
 
 ###### image credit from [B.W. Jones' blog](https://prometheus.med.utah.edu/~bwjones/2010/06/apple-retina-display/comment-page-1/#comment-289)
 
