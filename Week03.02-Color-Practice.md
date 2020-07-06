@@ -32,7 +32,9 @@ HSV stands for Hue-Saturation-Value. The original color has Value 1 (or 100%) an
 
 I prefer HSL system, because I can manipulate saturation and lightness independently -- but Adobe system uses HSV. The difference between HSL and HSV is explained well [here](https://en.wikipedia.org/wiki/HSL_and_HSV) with a detailed converting formula. 
 
-Let's try the converter from google. You can pick any color you want on the color space. You can see the spectrum of hue (or flatten ring/ wheel of hue) and the point your choice of hue is. 
+Let's try the converter from google chrome. You can pick any color you want on the color space. You can see the spectrum of hue (or flatten ring/ wheel of hue) and the point your choice of hue is. 
+
+![Color picker in Chrome](https://ux-ui-design-lab.github.io/DH150-viz/images/Color-Picker-Chrome.png)
 
 When you move the hue slide thumb to red (left end), you can see hue number as 0. It is easy to remember if you recall that the third color people can tell other than white and black was "red" across the culture. Red should be a good point to be the origin of the hue wheel. 
 
