@@ -1,6 +1,6 @@
 Agenda:
 1. Designer's colors (Storytelling with data ch.5) 
-2. Color theories: in physics vs. in psychology
+2. Color theories: in culture, in physics, in psychology
 3. Harmony + interaction of colors
 4. Meaning of colors, color code / symbolism 
 ---
