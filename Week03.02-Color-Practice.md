@@ -60,7 +60,7 @@ This may be helpful: https://www.guru99.com/how-to-use-blending-mode-in-photosho
 
 ---
 
-### How to check color contrast
+### How to check color contrast (activity03)
 
 If you have the background color and text color ready, you can put that color code and check if it would comply the web-accessibility requirement (4.5: 1). It is different from the difference of lightness -- 1) because hue/saturation can contribute the overall contrast; 2) humans sensitivity of the color contrast is not linear (as you remember the weber-fechner law -- if not, let's read [this chapter XX from interaction of color] in CCLE
 
@@ -96,20 +96,33 @@ If you test with the same 65% vs. 20% contrast of lightness (control the saturat
 For the activity01, screencapture the outcome. 
 
 ---
+
+### color comparison (for activity02)
+
+1. While you have the color analysis screen, pick the color you want to put (copy the hex code)
+2. open another window/tab; goto https://color.adobe.com/create/color-wheel > choose "Custom" on the left.
+3. paste the color hex code in the color-wheel tab
+4. repeat to paste five color codes
+5. compare the colors -- how would decide they are different or same color?
+* it may be helpful to change the color mode in color-wheel as HSV (since RBG is not very easy to understand)
+
+![Color analysis](https://ux-ui-design-lab.github.io/DH150-viz/images/Adobe-color-custom-hsv.png")
+
+---
+
 ### How to experiment with harmonious color schemes
 
 color scheme: arrangement and combination of colors, color juxtaposition. 
 
-Visit https://color.adobe.com/create/color-wheel
-
-pick one color - and change the harmony rule (left side bar) to understand the possible color scheme
-
+1. Visit https://color.adobe.com/create/color-wheel
+2. pick one color - and change the harmony rule (left side bar) to understand the possible color scheme
 - monochromatic
 - analogous
 - complementary
 - shade
 
 * I would recommend you to refer the theme as a reference -- not as your final choice. 
+
 
 https://material.io/resources/color/#!/?view.left=0&view.right=0
 
@@ -129,3 +142,6 @@ How to master pen tool
 https://editor.method.ac/
 
 How to save as svg (scalable vector graphic format)
+
+---
+
