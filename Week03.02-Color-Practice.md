@@ -78,7 +78,7 @@ It is the adjusted function as you checked Weber-Fechner law, rather developed i
 
 If you test with the same 65% vs. 20% contrast of lightness (control the saturation 50%)- the result of contrast-ratio is different depending on the hue.
 
-![contrast-ratio-difference by hue](https://ux-ui-design-lab.github.io/DH150-viz/images/Contrast-ratio-difference.png")
+![contrast-ratio-difference by hue](https://ux-ui-design-lab.github.io/DH150-viz/images/Contrast-ratio-difference.png)
  
 ---
 ### How to analyze colors 
@@ -87,11 +87,11 @@ If you test with the same 65% vs. 20% contrast of lightness (control the saturat
 2. upload the photo you want to analyze the color -- please do NOT retouch/adjust color with other tool (I want you to experience how the color can be identical or different from what you expected)
 3. then, it will automatically suggest a set of colors. Move around the little dots on the picture to pick the color you want to collect.
 
-![Color analysis](https://ux-ui-design-lab.github.io/DH150-viz/images/Collect-Color-Adobe-example.png")
+![Color analysis by image](https://ux-ui-design-lab.github.io/DH150-viz/images/Collect-Color-Adobe-example.png)
 
 (optional) you may want to check the gradient
 
-![Color analysis](https://ux-ui-design-lab.github.io/DH150-viz/images/Collect-Color-Gradient.png")
+![Color analysis with gradient](https://ux-ui-design-lab.github.io/DH150-viz/images/Collect-Color-Gradient.png)
 
 For the activity01, screencapture the outcome. 
 
@@ -106,7 +106,7 @@ For the activity01, screencapture the outcome.
 5. compare the colors -- how would decide they are different or same color?
 * it may be helpful to change the color mode in color-wheel as HSV (since RBG is not very easy to understand)
 
-![Color analysis](https://ux-ui-design-lab.github.io/DH150-viz/images/Adobe-color-custom-hsv.png")
+![color analysis custom in HSV](https://ux-ui-design-lab.github.io/DH150-viz/images/Adobe-color-custom-hsv.png)
 
 ---
 
