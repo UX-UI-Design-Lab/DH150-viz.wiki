@@ -207,11 +207,28 @@ Though a color is uniquely defined by its hue, value, and saturation, the color 
 
 [reference Images are here](https://docs.google.com/presentation/d/1mFThYHCCTxhVXPjGutl1-E5j4JLY3VIpXBbSAtHl1Bk/edit?usp=sharing)
 
->> These examples demonstrate that how easily our eyes can be deceived -- the same color looks different by the surrounding color.
+These examples demonstrate that how easily our eyes can be deceived -- the same color looks different by the surrounding colors.
+
+Using the color in harmony, therefore, is a contrast/complement often considered as musical or mathematical proportion. We will revisit this link and experiment on Week5. [reading: Interaction of the Colors, Ch.XVI](#) in CCLE
+
+Some guideline how to juxtapose the colors for harmonious feeling is to reduce the contrast (monochromatic, analogous); or have a clear contrast (complementary). It is because our eyes scan the color linear way (one spot at one time) and that influence how we perceive the next color -- after-image. Many optical artworks utilize this effect to create an illusion as if the image is animated/ziggling/rotated...
+
+![op-art example](http://www.opticalillusionsportal.com/wp-content/uploads/2016/12/Amazing-Motion-Aftereffect-Illusion.gif)
+
+Read more about (negative) after-image effect here, when you stare one of the work and quickly move your eye foucus into white space, you can see the complementary colors of the image -- https://www.illusionsindex.org/ir/negative-afterimages
 
 ---
 
-Whitest white [Art Assignment](https://youtu.be/hOHmfuD58lM)
+Conclusion: Whitest white 
+
+[![Art Assignment](http://img.youtube.com/vi/hOHmfuD58lM/0.jpg)](https://youtu.be/hOHmfuD58lM)
+
+This video has wonderful summary of color theories -- from the linguistic perspective and a short animation of the book Interaction of Colors (ch. 1, visual memory). And brief introduction to the assignment I want you to practice in Activity01 -- this is how I was trained to analyze the colors.
+
+---
+
+Next step: Refer to Part2(color practice) demo and start the activities and share your output link in Forum, by Thursday midnight.
+I will provide a demo/ Q&A on Tuesday class time (and record). 
 
 Activity01: collecting colors
 - pick one color from [16 web_color by name](https://en.wikipedia.org/wiki/Web_colors), the range of hue can be broader than the code
@@ -228,14 +245,36 @@ Make a google slide (or similar) to show your collection
 
 ---
 
-Practice: (harmonious) color scheme
+Activity02: Color contrast
 
-Q: Research the web/app user interface design of the children's learning. It is for preschooler under five, who cannot read by oneself, so the long instruction won't be helpful. It may teach color, shape, number, or alphabet. 
+Pick two colors you abstract from color analysis; use one color as a background, the second color as a text color
 
-Surprisingly, you can find a pretty good amount of high-saturate and over-colored screens - pick one bad screen design and criticize what can be done better for the harmonious color scheme and for information design (including pre-attentive attributes, accessibility, ...) - mainly for the kids.
+- Use any web accessibility tool, check the color contrast between them. Screenshot the result (original).
+- If the pair of the colors doesn't pass, adjust the lightness and make them contrasted more than 4.5: 1 (adjusted)
+- Switch the background and foreground/text color, Screenshot the result (reversed) - Compare with the original, which one do you think better to read, or which version do you feel aesthetically pleasing? 
+- arranged all original, adjusted(if applicable), reversed versions in one page and add description about which one you would choose to adopt and why.
  
 ---
 
-assignment03: 
-You will redesign the screen of the children's learning web/app that you analyzed. You may simply the contents or add more relevant contents.
+Practice: (harmonious) color scheme
+
+Activity03: Research the web/app user interface design of the children's learning. It is for preschooler under five, who cannot read by oneself, so the long instruction won't be helpful. It may teach color, shape, number, or alphabet. 
+
+Surprisingly, you can find a pretty good amount of high-saturate and over-colored screens 
+- pick one bad screen design - provide the screenshot
+- and criticize what can be done better for the harmonious color scheme and for information design (you can talk about pre-attentive attributes, accessibility, ...).
+ 
+---
+
+Assignment03: 
+You will redesign the interface of the screen of the children's learning web/app that you analyzed. You may simply the contents or add more relevant contents.
+
+---
+
+What we learned today:
+1. different aspects of color -- interaction between objective traits and the subjective process.
+2. universality of color -- communicability in different level of color information (physical, physiological, psychological, cultural/semiotical)
+3. effect of color on our perception and evaluation
+4. interaction of the colors, how the same color can be perceived differently by the context (or neighboring colors)
+5. color scheme. 
 
