@@ -98,7 +98,7 @@ We will limit the study of color in this course about the colors on the computer
 
 -----
 
-#### color as a language
+#### Color as a language
 
 So, let's talk about the color by name. Is it possible to communicate the color with a person from another culture?
 That is the research question that the anthropologists want to answer -- or in other term, universality of color. 
@@ -113,11 +113,11 @@ Does it mean, people cannot perceive the color, if people cannot tell the color?
 Again, can the color be universal language? what do you think? (I will ask it again later)
 
 I would say that there is at least universal way of communication about day and night (light and darkness) -- or value of the color. 
-And then, we can talk about intensity (or saturation, chromatic) how much it can look differently from grays. (well, in the situation you don't have much light -- for example, look at something and then squint 
+And then, we can talk about intensity (or saturation, chromatic) how much it can look differently from grays. (well, in the situation you don't have much light -- for example, look at something and then squint your eyes and look it again.)  
 
 ----
 
-#### color as a code
+#### Color as a code
 
 However, there are some colors that used globally to represent a certain meaning -- like traffic signal, airplane wing lamp, or electronics.
 
@@ -141,13 +141,12 @@ According [NASA's design guideline](https://www.fhwa.dot.gov/publications/resear
 
 - Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
 
-- As the number of colors used is increased, the size of color coded objects should be increased.
 
-- Use compatible color combinations when colors are presented simultaneously. Avoid red/green, blue/yellow, green/blue, and red/blue pairs unless an attempt is being made to make different parts of the screen appear in different planes.
+Summary: __
 
 ---
 
-### Color Psychology
+#### Colors in Psychology
 
 But, this kind of code is arbitrary -- it is agree to use a certain color for such meaning. It should not be assumed that users would intuitively know such code (did you know that a red lamp on airplane indicates the direction of movement?). 
 
@@ -158,23 +157,33 @@ Experiencing colors are related with the sensory system -- vision. But the asses
 When you look up some marketing/ consumer research, you can find many experiments in real marketing setting, still in debate. Many of the hypotheses are inspired by the work of Goethe's Theory of colors -- Please watch this short view: [physiology of colors](https://www.pbs.org/video/braincraft-colour/)  
 
 
-Review [Color Psychology](#).
+Review [Color Psychology](#)
 
 Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, J. Albers](http://www.g-e-s-t-a-l-t.org/MEDIA/PDF/Interaction-of-Color.pdf)
 
+Summary: __
+
 ---
+
+#### Colors in Materiality 
 
 "subjective visual sensation produced by light"
 
 ![color of chocolate](https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp)
 
-[Science of color: physics](https://youtu.be/82ItpxqPP4I)
-[Science of color: physiology](https://youtu.be/V73k_0KuUJo)
-
 color as a brand/identity/product
 https://youtu.be/1pKHfwC2btI
 
 ---
+
+#### Colors in Nature // physics
+
+[Science of color: physics](https://youtu.be/82ItpxqPP4I)
+[Science of color: physiology](https://youtu.be/V73k_0KuUJo)
+
+---
+
+#### Colors in Design
 
 basics understanding of color: hue, value(lightness), saturation(intensity, chroma)
 
@@ -182,12 +191,14 @@ interaction of colors -- color illusions
 
 ---
 
-https://youtu.be/hOHmfuD58lM
+Whitest white [Art Assignment](https://youtu.be/hOHmfuD58lM)
 
 color practice
 - pick one color (by name, so the range of hue can be wider than the code)
 - collect colors - take as many pictures as you can whenever you spot the color, both from nature and from designed objects.
-- analyze the colors -- monochromatic/ analogous/ complementary
+- analyze the colors
+-- group resemblance (how those can be called by the name of THE COLOR, ex YELLOW)
+-- analyze the context: monochromatic/ analogous/ complementary
 
 ---
 
