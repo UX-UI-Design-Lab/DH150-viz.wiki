@@ -135,11 +135,9 @@ According [NASA's design guideline](https://www.fhwa.dot.gov/publications/resear
 
 - Do not violate population expectations regarding use of color. Several examples of population stereotypes are:
 
->> Red: indicates Stop, Warning, System Operating Out of Tolerance
-
->> Yellow: indicates Caution
-
->> Green: indicates Go Ahead, System Operating Within Tolerance
+>> - Red: indicates Stop, Warning, System Operating Out of Tolerance
+>> - Yellow: indicates Caution
+>> - Green: indicates Go Ahead, System Operating Within Tolerance
 
 - Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
 
