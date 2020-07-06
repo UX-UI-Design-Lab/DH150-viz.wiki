@@ -112,14 +112,14 @@ Does it mean, people cannot perceive the color, if people cannot tell the color?
 
 Again, can the color be universal language? what do you think? (I will ask it again later)
 
-I would say that there is at least universal way of communication about day and night (light and darkness) -- or value of the color. 
+I would say that there is at least a universal way of communication about day and night (light and darkness) -- or value of color. 
 And then, we can talk about intensity (or saturation, chromatic) how much it can look differently from grays. (well, in the situation you don't have much light -- for example, look at something and then squint your eyes and look it again.)  
 
 ----
 
 #### Color as a code
 
-However, there are some colors that used globally to represent a certain meaning -- like traffic signal, airplane wing lamp, or electronics.
+There are some colors that used globally to represent a certain meaning -- like traffic signals, airplane wing lamps, or electronics.
 
 https://www.dvidshub.net/image/1571571
 
@@ -127,11 +127,11 @@ https://upload.wikimedia.org/wikipedia/commons/d/d9/2.26_kilo-ohm_precision_resi
 
 http://www.railway-technical.com/_Media/japanese-signal-by-pekepon__med_hr.png
 
-People use the color for coded message -- In traffic signal, red means stop, and green go. In navigation system like airplane or ships, red light on left while green on right (for the observer, green on left and red on right) - so people can tell if the vehicle is coming toward to the observer or facing away. Electronics, black means usually ground and red is for power. 
+People use the color for coded message -- In traffic signal, red means stop, and green go. In navigation system like airplane or ships, the red light on left while green on right (for the observer, green on left and red on right) - so people can tell if the vehicle is coming toward to the observer or facing away. Electronics, black means usually ground and red is for power. 
 
 According [NASA's design guideline](https://www.fhwa.dot.gov/publications/research/safety/98057/ch03a.cfm), which is hugely based on human-factor/ergonomic research:
 
-- The number of colors used to code information should be kept to a minimum, not to exceed 4 colors for casual users and 7 colors for experienced, long term ATIS/CVO users.
+- The number of colors used to code information should be kept to a minimum, not to exceed 4 colors for casual users and 7 colors for experienced
 
 - Do not violate population expectations regarding use of color. Several examples of population stereotypes are:
 
@@ -141,42 +141,52 @@ According [NASA's design guideline](https://www.fhwa.dot.gov/publications/resear
 
 - Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
 
-
-Summary: __
+This color code can be used as the cultural context - so it is better to follow that expected meaning in the specific situation.
 
 ---
 
 #### Colors in Psychology
 
-But, this kind of code is arbitrary -- it is agree to use a certain color for such meaning. It should not be assumed that users would intuitively know such code (did you know that a red lamp on airplane indicates the direction of movement?). 
+But, this kind of code is arbitrary -- it is agreed to use a certain color for such a meaning. It should not be assumed that users would intuitively know such codes. (Did you know that a red lamp on airplane indicates the direction of movement?)
 
-For example, Red can be perceived as "attractive" in some cases that may encourage an approach behavior (ex. let's talk to that girl in red dress), but in some cases, Red can be perceived as "danger" and evoke as avoidance behavior (ex. oh, my it looks poisonous, let's not touch that mushroom, aposematism). It is all about the context, spatial context, temporal context, and cultural context around the color presented. [reference: approach vs. avoidance behavior (Meier et. al., 2012)](#)
+For example, Red can be perceived as "attractive" in some cases that may encourage an approach behavior (ex. let's talk to that girl in red dress), but in some cases, Red can be perceived as "danger" and evoke as avoidance behavior (ex. oh, my it looks poisonous, let's not touch that mushroom, i.e., aposematism). It is all about the context, spatial context, temporal context, and cultural context around the color presented. [reference: approach vs. avoidance behavior (Meier et. al., 2012)](#)
 
-Experiencing colors are related with the sensory system -- vision. But the assessment of what has been sensed can be different -- like the same lukewarm water can be felt hot or cold depending on what was the previous context was. In the critical review of color studies, Wise (1988) reported that there is no evidence that specific color(hue) in the surroundings would cause special physiological reaction; but it influenced perceived temperature, weight and spaciousness. [reading: The Human Factors of Color in Environmental Design: A Critical Review, B. Wise & J. Wise (1988), p.53-80](https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf) The studies reviewed in this article give you idea why there are some myths around the color usage and some evidence in experimental setting. 
+Experiencing colors are related with the sensory system -- vision. But the assessment of what has been sensed can be different -- like the same lukewarm water can be felt as hot or cold depending on context. In the critical review of color studies, Wise (1988) reported that there is no evidence that specific color(hue) in the surroundings would cause special physiological reaction; but it influenced perceived temperature, weight and spaciousness. [reading: The Human Factors of Color in Environmental Design: A Critical Review, B. Wise & J. Wise (1988), p.53-80](https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf) The studies reviewed in this article give you idea why there are some myths around the color usage and some evidence in experimental setting. More recent review in the psychology of color can be found in CCLE.
 
-When you look up some marketing/ consumer research, you can find many experiments in real marketing setting, still in debate. Many of the hypotheses are inspired by the work of Goethe's Theory of colors -- Please watch this short view: [physiology of colors](https://www.pbs.org/video/braincraft-colour/)  
+When you look up some marketing/ consumer research, you can find many experiments in a real marketing setting and the findings still in debate. Many of the hypotheses are inspired by the work of Goethe's Theory of colors -- Please watch this short video: [color and symbolism](https://www.pbs.org/video/braincraft-colour/)  
 
+This site has many good design examples by each color: https://www.canva.com/learn/color-meanings-symbolism/
 
-Review [Color Psychology](#)
+- Red – danger, passion, excitement, energy
+- Pink – feminine, sentimental, romantic, exciting
+- Orange – fresh, youthful, creative, adventurous
+- Yellow – optimistic, cheerful, playful, happy
+- Green – natural, vitality, prestige, wealth
+- Blue – communicative, trustworthy, calming, depressed
+- Purple – royalty, majesty, spiritual, mysterious
+- Brown – organic, wholesome, simple, honest
+- White – purity, simplicity, innocence, minimalism
+- Black – sophisticated, formal, luxurious, sorrowful
 
-Please read this one page introduction about color recollection and visual memory [reading: Interaction of colors, J. Albers](http://www.g-e-s-t-a-l-t.org/MEDIA/PDF/Interaction-of-Color.pdf)
-
-Summary: __
+The color symbolism/ theory may lack of scientific evidence -- but rather it is used as cultural code. It is hard to explain there is innate meaning of color -- Therefore, if someone believe that the color works in a certain meaning, the design with that code would work for those who believe so. But it is buyer be-aware -- [reference: Colour Psychology and Colour Therapy: Caveat Emptor by O’Connor (2011) in CCLE]
 
 ---
 
 #### Colors in Materiality 
 
-"subjective visual sensation produced by light"
+Would you buy this kind of chocolate with an interesting color? Do you think this new style of chocolate color add the value and people would be willing to pay a bit higher than normal chocolate?
 
 ![color of chocolate](https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp)
 
-color as a brand/identity/product
-https://youtu.be/1pKHfwC2btI
+Similar but more luxurious case in Art -- Do you agree or disagree whether the color can be owned by a certain person as a brand/identity?
+
+![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
 
 ---
 
-#### Colors in Nature // physics
+#### Colors in Nature // physics + vision system
+
+"subjective visual sensation produced by light"
 
 [Science of color: physics](https://youtu.be/82ItpxqPP4I)
 [Science of color: physiology](https://youtu.be/V73k_0KuUJo)
