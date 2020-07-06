@@ -56,15 +56,29 @@ Filter is how to calculate the edge -- if the edge gets softer, for example, it 
 
 Blending is how to calculate and mix the difference between the layers -- so the system will find the color information in the matching coordinate pixel, and for example, sum (linear dodge), multiply (multiply) , or choose whichever min(darken only). 
 
-https://youtu.be/L3Sr5qOG2IA
+This may be helpful: https://www.guru99.com/how-to-use-blending-mode-in-photoshop-cc.html
 
 ---
 
 ### How to check color contrast
 
-If you have the background color and text color ready, you can put that color code and check if it would comply the web-accessibility requirement (4.5: 1). It is different from the difference of lightness -- 1) because hue/saturation can contribute the overall contrast; 2) humans sensitivity of the color contrast is not linear (as you remember the weber-fechner law -- if not, let's read [this chapter XX from interaction of color](#)
+If you have the background color and text color ready, you can put that color code and check if it would comply the web-accessibility requirement (4.5: 1). It is different from the difference of lightness -- 1) because hue/saturation can contribute the overall contrast; 2) humans sensitivity of the color contrast is not linear (as you remember the weber-fechner law -- if not, let's read [this chapter XX from interaction of color] in CCLE
 
-images of example will be included.
+Therefore the calculation of the color-contrast is not just the difference in Lightness (value).
+
+Just for your curiosity, the formula is like this:
+
+Luminance = 0.2126*R +0.7152*G + 0.0722*B
+
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance
+
+It is the adjusted function as you checked the weber-fechner law.
+
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/PerceptualLaw_Design_for_Information_p129.jpg" width="400px">
+
+If you test with the same 65% vs. 20% contrast of lightness (control the saturation 50%)- the result of contrast-ratio is different depending on the hue.
+
+![contrast-ratio-difference by hue](https://ux-ui-design-lab.github.io/DH150-viz/images/Contrast-ratio-difference.png")
  
 ---
 ### How to analyze colors 
