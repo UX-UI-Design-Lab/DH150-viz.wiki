@@ -4,7 +4,7 @@ Agenda:
 3. How to check color contrast
 4. How to analyze colors 
 5. How to experiment with harmonious color schemes
-*. How to draw abstract forms (vector, pen tool)
+6. How to draw abstract forms (vector, pen tool)
 
 ----
 ### Color code
@@ -92,6 +92,8 @@ https://material.io/resources/color/#!/?view.left=0&view.right=0
 This is useful to check actual interface design in material design layout.
 
 ---
+
+(extra - may be skipped for the later week)
 
 ### How to draw abstract forms (vector, a pen tool)
 
