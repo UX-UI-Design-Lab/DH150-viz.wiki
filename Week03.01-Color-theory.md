@@ -91,7 +91,7 @@ Second, there is an information about the color, though, we can communicate with
 
 Third, there are some individual differences -- depending on something happens in vision system (including eyes). This is a physiological part of color. 
 
-Lastly, your previous experience and the culture you are educated/surrounded influence your understanding of the color. Psychology of colors - and meaning (semiotics). 
+Lastly, your previous experience and the culture you are educated/surrounded influence your understanding of the color. Psychology of colors - and meaning. 
 
 [image: color models]
 
@@ -104,14 +104,14 @@ We will limit the study of color in this course about the colors on the computer
 So, let's talk about the color by name. Is it possible to communicate the color with a person from another culture?
 That is the research question that the anthropologists want to answer -- or in other term, universality of color. 
 
-![![Surprising pattern behind color names around the world, vox](http://img.youtube.com/vi/gMqZR3pqMjg/0.jpg)](https://youtu.be/gMqZR3pqMjg)
+[![Surprising pattern behind color names around the world, vox](http://img.youtube.com/vi/gMqZR3pqMjg/0.jpg)](https://youtu.be/gMqZR3pqMjg)
 
 According to this video, what is the third color you can communicate with other people except white/black?
 
 Do you agree that if people cannot communicate the colors if they don't have the language for that color?  
 Does it mean, people cannot perceive the color, if people cannot tell the color?
 
-Again, can the color be universal language? what do you think? (I will ask it again later)
+Again, can the color be universal language? 
 
 I would say that there is at least a universal way of communication about day and night (light and darkness) -- or value of color. 
 And then, we can talk about intensity (or saturation, chromatic) how much it can look differently from grays. (well, in the situation you don't have much light -- for example, look at something and then squint your eyes and look it again.)  
@@ -183,6 +183,8 @@ A Similar but more luxurious case in Art -- Do you agree or disagree whether the
 
 [![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
 
+
+
 ---
 
 #### Colors in Nature // physics + vision system
@@ -199,9 +201,9 @@ This video (also 20min] will explain how eyes catch the visible spectrum.
 
 #### Colors in Design
 
-Basics understanding of color: hue, value(lightness), saturation(intensity, chroma) -- a color can be defined by these three.
+Basics understanding of color: hue, value(lightness), saturation(intensity, chroma).
 
-But the color is not effective alone - it always used with other colors and define itself by the interaction with other colors. Here are some color illusions the color can be perceived differently by the context. 
+Though a color is uniquely defined by its hue, value, and saturation, the color is not effective alone - it always used with other colors and define itself by the interaction with other colors. Here are some color illusions the color can be perceived differently by the context. 
 
 [reference Images are here](https://docs.google.com/presentation/d/1mFThYHCCTxhVXPjGutl1-E5j4JLY3VIpXBbSAtHl1Bk/edit?usp=sharing)
 
@@ -211,12 +213,18 @@ But the color is not effective alone - it always used with other colors and defi
 
 Whitest white [Art Assignment](https://youtu.be/hOHmfuD58lM)
 
-Q: color practice
-- pick one color (by name, the range of hue can be broader than the code)[web_color by name](https://www.w3schools.com/colors/colors_names.asp)
-- collect colors - take as many pictures as you can, whenever you spot the color, both from nature and from designed objects/space.
+Activity01: collecting colors
+- pick one color from [16 web_color by name](https://en.wikipedia.org/wiki/Web_colors), the range of hue can be broader than the code
+- collect colors search for the color around you -- take as many pictures as you can, whenever you spot the color, both from nature and from designed objects/space. -- Min 30 ~ Max 100 pictures. 
 - analyze the colors
--- group resemblance (how those can be called by the name of THE COLOR, ex YELLOW)
--- analyze the colors in context: monochromatic/ analogous/ complementary
+> - group resemblance (how those can be called by the name of THE COLOR, ex YELLOW)
+> - analyze the color scheme in context: monochromatic/ analogous/ complementary
+
+Make a google slide (or similar) to show your collection
+- first page with the color name (and color code)
+- analyze the colors using [Adobe Colors](https://color.adobe.com/create/image) > Extract Theme; you can also try the [mobile app, adobe capture](https://apps.apple.com/us/app/adobe-capture-creative-camera/id1040200189). Screenshot your analysis.
+- organize the analyzed color schemes; label if it were monochromatic, analogous, complementary. Put the same kind of color schemes in one page.
+- pick five colors from monochromatic color scheme; compare them in the color wheel > Custom -- what kind if difference can you see between the colors? why do think they can be called by that color name? Provide the screenshot of the color pallet and your explanation of the color name.
 
 ---
 
