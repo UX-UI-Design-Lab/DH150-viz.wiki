@@ -74,9 +74,12 @@ https://color.adobe.com/create/image
 ---
 ### How to experiment with harmonious color schemes
 
+color scheme: arrangement and combination of colors. Color juxtaposition. 
+
 https://color.adobe.com/create/color-wheel
 
-pick one color - and change the harmony rule
+pick one color - and change the harmony rule (left side bar) to understand the possible color scheme
+
 - monochromatic
 - analogous
 - complementary
