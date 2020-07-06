@@ -1,8 +1,9 @@
 Agenda:
 1. Designer's colors (Storytelling with data ch.5) 
-2. Color theories: in culture, in physics, in psychology
-3. Harmony + interaction of colors
-4. Meaning of colors, color code / symbolism 
+2. Meaning of colors, color code / symbolism 
+3. Color theories: in culture, in physics, in psychology
+4. Harmony + interaction of colors
+
 ---
 
 ### Reflection of the graph analysis assignment
@@ -14,7 +15,7 @@ You might have felt that this assignment was a click business (because you know 
 2) Do you think your information design can successfully communicate with the general public as the old design did? 
 3) What do you think you may want to do it differently if you can dedicate more time? 
 
-For me, I always feel grateful about the digital computational technology that helps me to plot the graphs so easily without errors - if I need to plot the data manually, well, I might have missed to check the possible design space with the data -- type of charts, variation of the scale, variables, and sometimes typos in numbers/data. 
+For me, I always feel grateful to use digital computational technology. It helps me plot the graphs so easily without errors - if I need to plot the data manually, well, I might have missed some possible design spaces with the data -- type of charts, variation of the scale, variables. Also, It prevents me mistakes in numbers/data input. Something I felt limited is about graphical representation, what might have done so simply by hand drawing but not so easy or not provided by a digital viz tool (or hidden, not easy to use). For example, in Google Sheet demo, I wanted to resort the data as in a different way but not easy to do so. Relocating the labels are not easy as well. I think as much as digital viz tools open the possibility, it also limits the some other possibility.
 
 ---
 
@@ -186,18 +187,25 @@ A Similar but more luxurious case in Art -- Do you agree or disagree whether the
 
 #### Colors in Nature // physics + vision system
 
-"subjective visual sensation produced by light"
+Color is a "subjective visual sensation produced by light" -- These videos can be helpful to understand the interaction between the Nature (physics) and the Body (eyes). [reading: The Eye and the Visual Brain (Ch.5, Functional Art, p.97-105) by A. Cairo] in CCLE
 
-[Science of color: physics](https://youtu.be/82ItpxqPP4I)
-[Science of color: physiology](https://youtu.be/V73k_0KuUJo)
+[![Science of color: physics](http://img.youtube.com/vi/82ItpxqPP4I/0.jpg](https://youtu.be/82ItpxqPP4I)
+This video (20 min] is so far the best I feel for the explanation of color space (CIE 1931)
+
+[![Science of color: physiology](http://img.youtube.com/vi/V73k_0KuUJo/0.jpg](https://youtu.be/V73k_0KuUJo)
+This video (also 20min] will explain how eyes catch the visible spectrum. 
 
 ---
 
 #### Colors in Design
 
-basics understanding of color: hue, value(lightness), saturation(intensity, chroma)
+Basics understanding of color: hue, value(lightness), saturation(intensity, chroma) -- a color can be defined by these three.
 
-interaction of colors -- color illusions
+But the color is not effective alone - it always used with other colors and define itself by the interaction with other colors. Here are some color illusions the color can be perceived differently by the context. 
+
+[reference link here]
+
+>> These examples demonstrate that how easily our eyes can be deceived -- the same color looks different by the surrounding color.
 
 ---
 
