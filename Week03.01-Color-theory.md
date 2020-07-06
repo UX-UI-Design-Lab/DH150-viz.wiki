@@ -111,7 +111,7 @@ According to this video, what is the third color you can communicate with other 
 Do you agree that if people cannot communicate the colors if they don't have the language for that color?  
 Does it mean, people cannot perceive the color, if people cannot tell the color?
 
-Again, can the color be universal language? 
+Again, can the color be a universal language? 
 
 I would say that there is at least a universal way of communication about day and night (light and darkness) -- or value of color. 
 And then, we can talk about intensity (or saturation, chromatic) how much it can look differently from grays. (well, in the situation you don't have much light -- for example, look at something and then squint your eyes and look it again.)  
@@ -191,10 +191,10 @@ A Similar but more luxurious case in Art -- Do you agree or disagree whether the
 
 Color is a "subjective visual sensation produced by light" -- These videos can be helpful to understand the interaction between the Nature (physics) and the Body (eyes). [reading: The Eye and the Visual Brain (Ch.5, Functional Art, p.97-105) by A. Cairo] in CCLE
 
-[![Science of color: physics](http://img.youtube.com/vi/82ItpxqPP4I/0.jpg](https://youtu.be/82ItpxqPP4I)
+[![Science of color: physics](http://img.youtube.com/vi/82ItpxqPP4I/0.jpg)](https://youtu.be/82ItpxqPP4I)
 This video (20 min] is so far the best I feel for the explanation of color space (CIE 1931)
 
-[![Science of color: physiology](http://img.youtube.com/vi/V73k_0KuUJo/0.jpg](https://youtu.be/V73k_0KuUJo)
+[![Science of color: physiology](http://img.youtube.com/vi/V73k_0KuUJo/0.jpg)](https://youtu.be/V73k_0KuUJo)
 This video (also 20min] will explain how eyes catch the visible spectrum. 
 
 ---
@@ -219,7 +219,7 @@ Read more about (negative) after-image effect here, when you stare one of the wo
 
 ---
 
-Conclusion: Whitest white 
+Conclusion: 
 
 [![Art Assignment](http://img.youtube.com/vi/hOHmfuD58lM/0.jpg)](https://youtu.be/hOHmfuD58lM)
 
@@ -229,6 +229,8 @@ This video has wonderful summary of color theories -- from the linguistic perspe
 
 Next step: Refer to Part2(color practice) demo and start the activities and share your output link in Forum, by Thursday midnight.
 I will provide a demo/ Q&A on Tuesday class time (and record). 
+
+![16-webcolors](https:/UX-UI-Design-Lab.github.io/DH150-viz/images/16-webcolors.png]
 
 Activity01: collecting colors
 - pick one color from [16 web_color by name](https://en.wikipedia.org/wiki/Web_colors), the range of hue can be broader than the code
