@@ -178,9 +178,9 @@ Would you buy this kind of chocolate with an interesting color? Do you think thi
 
 <img src="https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp" width="400">
 
-Similar but more luxurious case in Art -- Do you agree or disagree whether the color can be owned by a certain person as a brand/identity?
+A Similar but more luxurious case in Art -- Do you agree or disagree whether the color can be owned by a certain person as a brand/identity?
 
-![![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
+[![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)]https://youtu.be/1pKHfwC2btI
 
 ---
 
