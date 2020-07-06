@@ -131,14 +131,21 @@ People use the color for coded message -- In traffic signal, red means stop, and
 
 According [NASA's design guideline](https://www.fhwa.dot.gov/publications/research/safety/98057/ch03a.cfm), which is hugely based on human-factor/ergonomic research:
 
-> The number of colors used to code information should be kept to a minimum, not to exceed 4 colors for casual users and 7 colors for experienced, long term ATIS/CVO users.
-> Do not violate population expectations regarding use of color. Several examples of population stereotypes are:
+- The number of colors used to code information should be kept to a minimum, not to exceed 4 colors for casual users and 7 colors for experienced, long term ATIS/CVO users.
+
+- Do not violate population expectations regarding use of color. Several examples of population stereotypes are:
+
 >> Red: indicates Stop, Warning, System Operating Out of Tolerance
+
 >> Yellow: indicates Caution
+
 >> Green: indicates Go Ahead, System Operating Within Tolerance
-> Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
-> As the number of colors used is increased, the size of color coded objects should be increased.
-> Use compatible color combinations when colors are presented simultaneously. Avoid red/green, blue/yellow, green/blue, and red/blue pairs unless an attempt is being made to make different parts of the screen appear in different planes.
+
+- Color codes should be applied consistently throughout the system; colors should have the same meaning on each screen that the system can display.
+
+- As the number of colors used is increased, the size of color coded objects should be increased.
+
+- Use compatible color combinations when colors are presented simultaneously. Avoid red/green, blue/yellow, green/blue, and red/blue pairs unless an attempt is being made to make different parts of the screen appear in different planes.
 
 ---
 
