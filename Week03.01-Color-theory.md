@@ -93,8 +93,6 @@ Third, there are some individual differences -- depending on something happens i
 
 Lastly, your previous experience and the culture you are educated/surrounded influence your understanding of the color. Psychology of colors - and meaning. 
 
-[image: color models]
-
 We will limit the study of color in this course about the colors on the computer screen display (material/physics). 
 
 -----
@@ -122,11 +120,12 @@ And then, we can talk about intensity (or saturation, chromatic) how much it can
 
 There are some colors that used globally to represent a certain meaning -- like traffic signals, airplane wing lamps, or electronics.
 
-https://www.dvidshub.net/image/1571571
-
-https://upload.wikimedia.org/wikipedia/commons/d/d9/2.26_kilo-ohm_precision_resistor.jpg
-
-http://www.railway-technical.com/_Media/japanese-signal-by-pekepon__med_hr.png
+<table>
+<tr>
+<td> <img src="https://www.dvidshub.net/image/1571571" width="200px"> <td>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/2.26_kilo-ohm_precision_resistor.jpg" width="200px"><td>
+<td> <img src="http://www.railway-technical.com/_Media/japanese-signal-by-pekepon__med_hr.png" width="200px"><td>
+</table>
 
 People use the color for coded message -- In traffic signal, red means stop, and green go. In navigation system like airplane or ships, the red light on left while green on right (for the observer, green on left and red on right) - so people can tell if the vehicle is coming toward to the observer or facing away. Electronics, black means usually ground and red is for power. 
 
@@ -150,9 +149,9 @@ This color code can be used as the cultural context - so it is better to follow 
 
 But, this kind of code is arbitrary -- it is agreed to use a certain color for such a meaning. It should not be assumed that users would intuitively know such codes. (Did you know that a red lamp on airplane indicates the direction of movement?)
 
-For example, Red can be perceived as "attractive" in some cases that may encourage an approach behavior (ex. let's talk to that girl in red dress), but in some cases, Red can be perceived as "danger" and evoke as avoidance behavior (ex. oh, my it looks poisonous, let's not touch that mushroom, i.e., aposematism). It is all about the context, spatial context, temporal context, and cultural context around the color presented. [reference: approach vs. avoidance behavior (Meier et. al., 2012)](#)
+For example, Red can be perceived as "attractive" in some cases that may encourage an approach behavior (ex. let's talk to that girl in red dress), but in some cases, Red can be perceived as "danger" and evoke as avoidance behavior (ex. oh, my it looks poisonous, let's not touch that mushroom, i.e., aposematism). It is all about the context, spatial context, temporal context, and cultural context around the color presented. [reference01: approach vs. avoidance behavior (Meier et. al., 2012)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040333)
 
-Experiencing colors are related with the sensory system -- vision. But the assessment of what has been sensed can be different -- like the same lukewarm water can be felt as hot or cold depending on context. In the critical review of color studies, Wise (1988) reported that there is no evidence that specific color(hue) in the surroundings would cause special physiological reaction; but it influenced perceived temperature, weight and spaciousness. [reading: The Human Factors of Color in Environmental Design: A Critical Review, B. Wise & J. Wise (1988), p.53-80](https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf) The studies reviewed in this article give you idea why there are some myths around the color usage and some evidence in experimental setting. More recent review in the psychology of color can be found in CCLE.
+Experiencing colors are related with the sensory system -- vision. But the assessment of what has been sensed can be different -- like the same lukewarm water can be felt as hot or cold depending on context. In the critical review of color studies, Wise (1988) reported that there is no evidence that specific color(hue) in the surroundings would cause special physiological reaction; but it influenced perceived temperature, weight and spaciousness. [reading01: The Human Factors of Color in Environmental Design: A Critical Review, B. Wise & J. Wise (1988), p.53-80](https://pdfs.semanticscholar.org/f8f4/a2dbfb9f71336414766698af54f9ace48839.pdf) The studies reviewed in this article give you idea why there are some myths around the color usage and some evidence in experimental setting. More recent review [reference02] in the psychology of color can be found in CCLE.
 
 When you look up some marketing/ consumer research, you can find many experiments in a real marketing setting and the findings still in debate. Many of the hypotheses are inspired by the work of Goethe's Theory of colors -- Please watch this short video: [color and symbolism](https://www.pbs.org/video/braincraft-colour/)  
 
@@ -184,12 +183,11 @@ A Similar but more luxurious case in Art -- Do you agree or disagree whether the
 [![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
 
 
-
 ---
 
 #### Colors in Nature // physics + vision system
 
-Color is a "subjective visual sensation produced by light" -- These videos can be helpful to understand the interaction between the Nature (physics) and the Body (eyes). [reading: The Eye and the Visual Brain (Ch.5, Functional Art, p.97-105) by A. Cairo] in CCLE
+Color is a "subjective visual sensation produced by light" -- These videos can be helpful to understand the interaction between the Nature (physics) and the Body (eyes). [reading02: The Eye and the Visual Brain (Ch.5, Functional Art, p.97-105) by A. Cairo] in CCLE
 
 [![Science of color: physics](http://img.youtube.com/vi/82ItpxqPP4I/0.jpg)](https://youtu.be/82ItpxqPP4I)
 
@@ -211,13 +209,13 @@ Though a color is uniquely defined by its hue, value, and saturation, the color 
 
 These examples demonstrate that how easily our eyes can be deceived -- the same color looks different by the surrounding colors.
 
-Using the color in harmony, therefore, is a contrast/complement often considered as musical or mathematical proportion. We will revisit this link and experiment on Week5. [reading: Interaction of the Colors, Ch.XVI](#) in CCLE
+Using the color in harmony, therefore, is a contrast/complement often considered as musical or mathematical proportion. We will revisit this link and experiment on Week5. [reading03: Interaction of the Colors, Ch.XVI](#) in CCLE
 
-Some guideline how to juxtapose the colors for harmonious feeling is to reduce the contrast (monochromatic, analogous); or have a clear contrast (complementary). It is because our eyes scan the color linear way (one spot at one time) and that influence how we perceive the next color -- after-image. Many optical artworks utilize this effect to create an illusion as if the image is animated/ziggling/rotated...
+Some guideline how to juxtapose the colors for harmonious feeling is to reduce the contrast (monochromatic, analogous); or have a clear contrast (complementary). It is because our eyes scan the color linear way (one spot at one time) and that influence how we perceive the next color -- after-image. Many optical artworks utilize this effect to create an illusion as if the image is animated/jiggling/rotated...
 
 ![op-art example](http://www.opticalillusionsportal.com/wp-content/uploads/2016/12/Amazing-Motion-Aftereffect-Illusion.gif)
 
-Read more about (negative) after-image effect here, when you stare one of the work and quickly move your eye foucus into white space, you can see the complementary colors of the image -- https://www.illusionsindex.org/ir/negative-afterimages
+Read more about (negative) after-image effect here, when you stare one of the work and quickly move your eye focus into white space, you can see the complementary colors of the image -- https://www.illusionsindex.org/ir/negative-afterimages
 
 ---
 
