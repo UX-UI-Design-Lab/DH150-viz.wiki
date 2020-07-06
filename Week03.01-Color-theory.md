@@ -176,11 +176,11 @@ The color symbolism/ theory may lack of scientific evidence -- but rather it is 
 
 Would you buy this kind of chocolate with an interesting color? Do you think this new style of chocolate color add the value and people would be willing to pay a bit higher than normal chocolate?
 
-![color of chocolate](https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp)
+<img src="https://static01.nyt.com/images/2020/05/26/science/20OBS-CHOCOLATE/20TB-CHOCOLATE-jumbo.jpg?quality=90&auto=webp" width="400">
 
 Similar but more luxurious case in Art -- Do you agree or disagree whether the color can be owned by a certain person as a brand/identity?
 
-![[Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
+![![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
 
 ---
 
