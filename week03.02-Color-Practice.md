@@ -1,8 +1,8 @@
 Agenda:
-1. Understanding Color in computational system (= find the color code for web programming)
+1. Understanding Color in computational system (= find the color code for web programming, color picker)
 2. How to optimize the number of the colors (change the tone, filter and blending)
 3. How to check color contrast
-4. How to analyze colors (picker)
+4. How to analyze colors 
 5. How to experiment with harmonious color schemes
 *. How to draw abstract forms (vector, pen tool)
 
@@ -26,7 +26,7 @@ These are quite developer/engineer's code -- they didn't seem to mind how the co
 
 (oh, CMYK is another code for the printing technician, it gives the printer the information how much ink they need to spray -- Cyan Magenta Yellow and blacK >> we are not interested in this -- but just keep in mind that the color you see on the screen and the color you printed out can be quite different.)
 
-So.. people try to convert the color code more understandable way -- by the color theory. We see colors by three dimensions, hue, saturation, and lightness == HSL, which is quite intuitive. 
+So.. people try to convert the color code more understandable way -- by the color theory. We see colors by three dimensions, Hue, Saturation, and Lightness == HSL, which is quite intuitive. 
 
 HSV stands for Hue-Saturation-Value. The original color has Value 1 (or 100%) and value 0 is for black. (while in HSL, Lightness 0 shows white, 50% shows the original color, and 0 is for black) 
 
@@ -38,6 +38,65 @@ When you move the hue slide thumb to red (left end), you can see hue number as 0
 
 ![color wheel](https://www.w3schools.com/colors/pic_rgb_wheel.gif)
 
+12 O'clock of the wheel is 0, Red. It is 360 deg system, so if you have three primary colors (red, green, blue), you can guess 120 degree for each color -- 120 for green, 240 for blue. Then, you can guess easily from 0 to 120, the hue will turn from red, orange, yellow(60), yellow_green, and Green (120). From Green(120), the hue will turn to cyan(180, the complementary of Red), to blue (240). Again, from blue(240) to purple and hot_pink(330), and turn to red (360 or 0). Once you remember this direction of hue changes, it is easier to guess the number for the hue you want to use.
 
+If you move the color-eye in the plane upward(Y-axis), it will get brighter (lightness). If you move the color-eye in the X-axis (horizontal), it will get more or less color intensity (high-saturated when the color-eye moves rightward).
 
+If you use W3School color picker, use the HTML5 color picker (and change the color code into HSL) -- (screen shot will be here)
 
+This is how you can get the code for the color.
+
+---
+
+### change color tone, by filter or by blending option
+
+(optional demo -- you will apply sepia to make monochromatic. Be cautious about using grayscale, it will eliminate the hue information, so you may not apply the hue later)
+
+Filter is how to calculate the edge -- if the edge gets softer, for example, it turns blurred -- that means the colors around the differentiated pixels gets averaged. the feather in blur option you might be familiar with is about the size of block of pixels the system will calculate and replace the average color value. 
+
+Blending is how to calculate and mix the difference between the layers -- so the system will find the color information in the matching coordinate pixel, and for example, sum (linear dodge), multiply (multiply) , or choose whichever min(darken only). 
+
+https://youtu.be/L3Sr5qOG2IA
+
+---
+
+### How to check color contrast
+
+If you have the background color and text color ready, you can put that color code and check if it would comply the web-accessibility requirement (4.5: 1). It is different from the difference of lightness -- 1) because hue/saturation can contribute the overall contrast; 2) humans sensitivity of the color contrast is not linear (as you remember the weber-fechner law -- if not, let's read [this chapter XX from interaction of color](#)
+
+images of example will be included.
+ 
+---
+### How to analyze colors 
+
+https://color.adobe.com/create/image
+
+---
+### How to experiment with harmonious color schemes
+
+https://color.adobe.com/create/color-wheel
+
+pick one color - and change the harmony rule
+- monochromatic
+- analogous
+- complementary
+- shade
+
+* I would recommend you to refer the theme as a reference -- not as your final choice. 
+
+https://material.io/resources/color/#!/?view.left=0&view.right=0
+
+This is useful to check actual interface design in material design layout.
+
+---
+
+### How to draw abstract forms (vector, a pen tool)
+
+https://bezier.method.ac/
+
+How to master pen tool
+ 
+
+https://editor.method.ac/
+
+How to save as svg (scalable vector graphic format)
