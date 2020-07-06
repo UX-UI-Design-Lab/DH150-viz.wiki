@@ -159,14 +159,14 @@ This site has many good design examples by each color: https://www.canva.com/lea
 
 > - Red – danger, passion, excitement, energy
 > - Pink – feminine, sentimental, romantic, exciting
-> Orange – fresh, youthful, creative, adventurous
-> Yellow – optimistic, cheerful, playful, happy
-> Green – natural, vitality, prestige, wealth
-> Blue – communicative, trustworthy, calming, depressed
-> Purple – royalty, majesty, spiritual, mysterious
-> Brown – organic, wholesome, simple, honest
-> White – purity, simplicity, innocence, minimalism
-> Black – sophisticated, formal, luxurious, sorrowful
+> - Orange – fresh, youthful, creative, adventurous
+> - Yellow – optimistic, cheerful, playful, happy
+> - Green – natural, vitality, prestige, wealth
+> - Blue – communicative, trustworthy, calming, depressed
+> - Purple – royalty, majesty, spiritual, mysterious
+> - Brown – organic, wholesome, simple, honest
+> - White – purity, simplicity, innocence, minimalism
+> - Black – sophisticated, formal, luxurious, sorrowful
 
 The color symbolism/ theory may lack of scientific evidence -- but rather it is used as cultural code. It is hard to explain there is innate meaning of color -- Therefore, if someone believe that the color works in a certain meaning, the design with that code would work for those who believe so. But it is buyer be-aware -- [reference: Colour Psychology and Colour Therapy: Caveat Emptor by O’Connor (2011) in CCLE]
 
@@ -180,7 +180,7 @@ Would you buy this kind of chocolate with an interesting color? Do you think thi
 
 A Similar but more luxurious case in Art -- Do you agree or disagree whether the color can be owned by a certain person as a brand/identity?
 
-[![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)]https://youtu.be/1pKHfwC2btI
+[![Can you own a color?](http://img.youtube.com/vi/1pKHfwC2btI/0.jpg)](https://youtu.be/1pKHfwC2btI)
 
 ---
 
