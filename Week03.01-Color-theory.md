@@ -265,7 +265,7 @@ Practice: (harmonious) color scheme
 Activity03: Research the web/app user interface design of the children's learning. It is for preschooler under five, who cannot read by oneself, so the long instruction won't be helpful. It may teach color, shape, number, or alphabet. 
 
 Surprisingly, you can find a pretty good amount of high-saturate and over-colored screens 
-- pick one bad screen design - provide the screenshot
+- pick one bad screen design of that app you analyze - provide the screenshot
 - and criticize what can be done better for the harmonious color scheme and for information design (you can talk about pre-attentive attributes, accessibility, ...).
  
 ---
