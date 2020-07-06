@@ -192,9 +192,11 @@ A Similar but more luxurious case in Art -- Do you agree or disagree whether the
 Color is a "subjective visual sensation produced by light" -- These videos can be helpful to understand the interaction between the Nature (physics) and the Body (eyes). [reading: The Eye and the Visual Brain (Ch.5, Functional Art, p.97-105) by A. Cairo] in CCLE
 
 [![Science of color: physics](http://img.youtube.com/vi/82ItpxqPP4I/0.jpg)](https://youtu.be/82ItpxqPP4I)
+
 This video (20 min] is so far the best I feel for the explanation of color space (CIE 1931)
 
 [![Science of color: physiology](http://img.youtube.com/vi/V73k_0KuUJo/0.jpg)](https://youtu.be/V73k_0KuUJo)
+
 This video (also 20min] will explain how eyes catch the visible spectrum. 
 
 ---
