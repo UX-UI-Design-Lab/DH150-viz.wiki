@@ -72,7 +72,7 @@ Luminance = 0.2126*R +0.7152*G + 0.0722*B
 
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/Understanding_Colors_and_Luminance
 
-It is the adjusted function as you checked the weber-fechner law.
+It is the adjusted function as you checked Weber-Fechner law, rather developed into [Steven's power law](https://en.wikipedia.org/wiki/Stevens%27s_power_law).
 
 <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/PerceptualLaw_Design_for_Information_p129.jpg" width="400px">
 
@@ -83,14 +83,24 @@ If you test with the same 65% vs. 20% contrast of lightness (control the saturat
 ---
 ### How to analyze colors 
 
-https://color.adobe.com/create/image
+1. goto https://color.adobe.com/create/image
+2. upload the photo you want to analyze the color -- please do NOT retouch/adjust color with other tool (I want you to experience how the color can be identical or different from what you expected)
+3. then, it will automatically suggest a set of colors. Move around the little dots on the picture to pick the color you want to collect.
+
+![Color analysis](https://ux-ui-design-lab.github.io/DH150-viz/images/Collect-Color-Adobe-example.png")
+
+(optional) you may want to check the gradient
+
+![Color analysis](https://ux-ui-design-lab.github.io/DH150-viz/images/Collect-Color-Gradient.png")
+
+For the activity01, screencapture the outcome. 
 
 ---
 ### How to experiment with harmonious color schemes
 
-color scheme: arrangement and combination of colors. Color juxtaposition. 
+color scheme: arrangement and combination of colors, color juxtaposition. 
 
-https://color.adobe.com/create/color-wheel
+Visit https://color.adobe.com/create/color-wheel
 
 pick one color - and change the harmony rule (left side bar) to understand the possible color scheme
 
