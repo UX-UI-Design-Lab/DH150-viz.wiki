@@ -122,9 +122,10 @@ There are some colors that used globally to represent a certain meaning -- like 
 
 <table>
 <tr>
-<td> <img src="https://www.dvidshub.net/image/1571571" width="200px"> <td>
-<td> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/2.26_kilo-ohm_precision_resistor.jpg" width="200px"><td>
-<td> <img src="http://www.railway-technical.com/_Media/japanese-signal-by-pekepon__med_hr.png" width="200px"><td>
+<td> <img src="https://cdn.dvidshub.net/media/thumbs/photos/1409/1571571/1000w_q95.jpg" width="200px"> </td>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/2.26_kilo-ohm_precision_resistor.jpg" width="200px"></td>
+<td> <img src="http://www.railway-technical.com/_Media/japanese-signal-by-pekepon__med_hr.png" width="200px"></td>
+</tr>
 </table>
 
 People use the color for coded message -- In traffic signal, red means stop, and green go. In navigation system like airplane or ships, the red light on left while green on right (for the observer, green on left and red on right) - so people can tell if the vehicle is coming toward to the observer or facing away. Electronics, black means usually ground and red is for power. 
