@@ -231,7 +231,7 @@ This video has wonderful summary of color theories -- from the linguistic perspe
 Next step: Refer to Part2(color practice) demo and start the activities and share your output link in Forum, by Thursday midnight.
 I will provide a demo/ Q&A on Tuesday class time (and record). 
 
-![16-webcolors](https:/UX-UI-Design-Lab.github.io/DH150-viz/images/16-webcolors.png]
+![16-webcolors](https://ux-ui-design-lab.github.io/DH150-viz/images/16-webcolors.png)
 
 Activity01: collecting colors
 - pick one color from [16 web_color by name](https://en.wikipedia.org/wiki/Web_colors), the range of hue can be broader than the code
