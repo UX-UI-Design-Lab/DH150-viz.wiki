@@ -258,6 +258,8 @@ Pick two colors you abstract from color analysis; use one color as a background,
 - If the pair of the colors doesn't pass, adjust the lightness and make them contrasted more than 4.5: 1 (adjusted)
 - Switch the background and foreground/text color, Screenshot the result (reversed) - Compare with the original, which one do you think better to read, or which version do you feel aesthetically pleasing? 
 - arranged all original, adjusted(if applicable), reversed versions and add a description about which one you would choose to adopt and why.
+
+The example of the work (activity02: color contrast) can be found [here](https://docs.google.com/presentation/d/1m8CgSNeQZICxnY4WPGtA71T8rfHtEnrcWLaOQosHmOU/edit?usp=sharing)
  
 ---
 
