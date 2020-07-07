@@ -244,7 +244,7 @@ Make a google slide (or similar) to show your collection
 - first page with the color name (and color code)
 - analyze the colors using [Adobe Colors](https://color.adobe.com/create/image) > Extract Theme; you can also try the [mobile app, adobe capture](https://apps.apple.com/us/app/adobe-capture-creative-camera/id1040200189). Screenshot your analysis.
 - organize the analyzed color schemes; label if it were monochromatic, analogous, complementary. Put the same kind of color schemes in one page.
-- pick five colors from the analysis that you feel that you can make monochromatic color scheme; compare the five ones how they would be similar or different. In the color wheel > Custom, and put the five color code. What kind of difference can you see between the chosen five colors? why do think they can be called as the color name? Provide the screenshot of the color strip and your explanation.
+- pick five colors from the analysis that you feel that you can make a monochromatic color scheme; compare the five ones (In the color wheel > Custom, and put the five color codes). How do they look similar or different?  What kind of difference can you see between the chosen five colors? why do think they can be called as the color name? Provide the screenshot of the color strip and your explanation.
 
 ---
 
