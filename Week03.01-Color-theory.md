@@ -246,6 +246,8 @@ Make a google slide (or similar) to show your collection
 - organize the analyzed color schemes; label if it were monochromatic, analogous, complementary. Put the same kind of color schemes in one page.
 - pick five colors from the analysis that you feel that you can make a monochromatic color scheme; compare the five ones (In the color wheel > Custom, and put the five color codes). How do they look similar or different?  What kind of difference can you see between the chosen five colors? why do think they can be called as the color name? Provide the screenshot of the color strip and your explanation.
 
+The example of work (activity01: color analysis) can be found [here](https://docs.google.com/presentation/d/13Typc8JjRnujdlYAoWqk57wJWBugp-664dnXeTrjQfg/edit?usp=sharing).
+
 ---
 
 Activity02: Color contrast
