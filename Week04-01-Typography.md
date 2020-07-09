@@ -16,6 +16,8 @@ activity: typography quiz or create a typography
 activity: discussion - the crystal goblet (after watching Helvetica)
 
 references:
+
 [Times New Roman](https://vimeo.com/203283832)
+
 [history of typography](https://www.youtube.com/watch?v=wOgIkxAfJsk)
 
