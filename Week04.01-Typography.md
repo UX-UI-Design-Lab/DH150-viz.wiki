@@ -84,30 +84,14 @@ alignment (left, center, right, justified)
 ### Design principle: dynamics/ counterpoint/ contrast
 Harmony and counterpoint (ch.3)
 Choosing & combining type (Ch.6)
-
-
----
-
-typographic influence in interface design (or news design)
-
 visual dynamics
 
-activity: hunting types
-
-activity: typography quiz or create a typography (bitmap font or vector, or calligraphy?)
-
-activity: discussion - the crystal goblet (after watching Helvetica)
-
-[TED talk, Matthew Carter](https://youtu.be/xjxyEwjG2Es)
-
-
-
-bitmap font creator: https://fontstruct.com/
-
-Calligraphic font: https://www.calligraphr.com/en/webapp/app_home/?/templates
-
-
 ---
+### typography in interface design
+
+https://material.io/design/typography/the-type-system.html
+
+https://material.io/design/layout/applying-density.html
 
 
 ---
