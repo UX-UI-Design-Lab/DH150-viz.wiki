@@ -166,11 +166,9 @@ Activity02: Create your own font -- This is just for fun to understand the eleme
 
 1) create your own digital font; download the font (ttf/otf)
 
-Here are some font-generating tools you may want to try.
-
-https://www.calligraphr.com/ (this one is easy to convert your handwriting, but the server doesn't seem to work very smoothly, just retry if it shows error)
-
-https://fontstruct.com/private/fontstructions/create  (this is how you created the bitmap font in the early days with computer -- you may feel it tedious to put dots one by one, but you can start from other people's font file and modify the design)
+- Here are some font-generating tools you may want to try.
+- https://www.calligraphr.com/ (this one is easy to convert your handwriting, but the server doesn't seem to work very smoothly, just retry if it shows error)
+- https://fontstruct.com/private/fontstructions/create  (this is how you created the bitmap font in the early days with computer -- you may feel it tedious to put dots one by one, but you can start from other people's font file and modify the design)
 
 2) Install the font in your system and use the font in MS word
 - in Mac system, open the font file with Font Book and click "install"
@@ -196,7 +194,7 @@ The unit of font-size comes from the physical size of the letter printed on the 
 What you may want to remember is 72 point(pts) = 1 inch -- it includes the space for the buffer, so actual printed 72 point letter will look smaller than 1 inch. 
 
 There are some other (old) names for each type sizes (just for your curiosity). 
-![names for the type sizes](#)
+![names for the type sizes](https://ux-ui-design-lab.github.io/DH150-viz/images/typesize_name.png)
 
 On screen, the unit of font is presented as pixels -- the ratio how to convert the pixels to inch (when it is printed out) is by dpi (dot per inch) or ppi (pixel per inch). You may have seen this setting like 300ppi when you start Photoshop to set up the resolution or 150dpi when you setup the printing. In short, a higher number is for the finer resolution. 
 
