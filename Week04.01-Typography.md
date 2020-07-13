@@ -154,8 +154,7 @@ Well, you may have a question like "do I need to know all this historical terms?
 
 The development/ design of typeface has been changed as the technology. 
 
-[watch Matthew Carter's TED talk]
-
+[![watch Matthew Carter's TED talk](https://img.youtube.com/vi/xjxyEwjG2Es/0.jpg)](https://youtu.be/xjxyEwjG2Es)
 
 
 Activity02: Create your own font -- This is just for fun to understand the elements of typography.
@@ -178,6 +177,8 @@ https://fontstruct.com/private/fontstructions/create  (this is how you created t
 - Refer the css file in the package how to use the font; when you publish your html, place the webfont file in the same directory as your working html/ CSS
 
 [detailed instruction + demonstration will be added here]
+
+For more information about typeface design process: https://www.digitalartsonline.co.uk/features/typography/how-design-typeface-step-by-step-guide/
 
 ---
 
@@ -226,32 +227,32 @@ The distance between the line (or more exactly speaking the distance from the ba
 
 It influence the density of the information, it can be helpful to offer large amount of information to scan, but it may not be helpful to make the information more accessible or readable. For more information: https://material.io/design/layout/applying-density.html#accessibility
 
+![line spacing variation](http://thinkingwithtype.com/images/Thinking_with_Type_Text_12.gif)
+
 So, in sum:
 - leading: line-spacing 
 - tracking: letter-spacing
 - kerning: space between a specific two letters
 
 ---
-#### science of reading: Legibility vs. readability
+### Alignment
 
-alignment (left, center, right, justified)
+![text alignment](http://thinkingwithtype.com/images/Thinking_with_Type_Text_13.gif)
 
----
+In sum, the center alignment is for title, not for the paragraph (it will look like a tombstone). The right alignment is only for caption. For the main text, justified would be the best (but be cautious of the word-spacing) - Left alignment is okay but sometimes the ragging can make the whole paragraph look less professional. 
 
-### Design principle: dynamics/ counterpoint/ contrast
-Harmony and counterpoint (ch.3)
+### Science of reading: Legibility vs. Readability
 
-Choosing & combining type (Ch.6)
+The readability is a fluency of perceiving the word -- so the spacing matters like line spacing, tracking, and alignment. 
 
-Visual thinking (ch3, ch5) - depth perception
+Legibility means how easily each letter form is recognizable -- in handwriting, if someone write "d" with a short ascender, it will look like "a" and very confusing. Same for v and u, if someone like me have a tendency to write v a bit rounder at the bottom, which look very similar to u. So, this legibility is an issue of the typeface design. Like old Black letter in the below, it is very hard to recognize the shape of the letter.
 
-visual dynamics
+![black letter](https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Calligraphy.malmesbury.bible.arp.jpg/1200px-Calligraphy.malmesbury.bible.arp.jpg)
 
----
 
 ---
-references:
 
-[Times New Roman](https://vimeo.com/203283832)
+Reference:
+
 
 
