@@ -1,7 +1,12 @@
-Agenda:
-1. Design Element: Typography (Theory)
-2. Design Principle: Dynamics/ Contrast
-3. Visualization: Interface
+Agenda: Design Element: Typography (Theory)
+1) history of typography + printing industry to digital publication
+2) anatomy of type
+3) measurement/unit, spacing, alignment
+4) legibility vs. readability
+
+Activity01: How to use font-identifier
+Activity02: Create a typeface of your own
+Activity03: Evaluate the typeface of your own
 
 ---
 
@@ -205,7 +210,7 @@ em is a unit for the horizontal spacing in the traditional printing system. for 
 
 ---
 
-### spacing
+### Spacing
 
 When you arrange letters into a word, each letter will have some buffer space from the other letters. but some letters has space that may influence the overall distance between the letters to make them perceived as a word. For example V and A, space from the bottom V and upper space of A will create blank space. So, the designers want to adjust that space between two particular letters in context. This is what Kerning is about. Look at the space after the letter "T" and "W" in the following example.
 
@@ -261,5 +266,18 @@ Legibility refers how easily each letter form is recognizable -- in handwriting,
 
 ---
 
+Activity03: 
 
+Evaluate your typeface design about the legibility and readability.
 
+1) visit this Project Gutenberg site and find a book you want to use as your contents. 
+- if you want, you can use this book: Fundamental Principles of the Metaphysic of Morals by Immanuel Kant http://www.gutenberg.org/files/5682/5682-h/5682-h.htm
+2) copy and paste one short paragraph to your Microsoft word file (or webpage) that you can use the font you designed in Activity02
+3) screen capture the paragraph
+4) Check legibility of the font design: analyze how the letters are easy to understand 
+5) Check readability of the font design: analyze how the overall text is easy to read through.
+6) Make one google slide to organize your font test screen and evaluation/ analysis of the legibility & readability of the font design
+
+[I will show the demonstration and example of work here]
+
+---
