@@ -245,14 +245,21 @@ In sum, the center alignment is for title, not for the paragraph (it will look l
 
 The readability is a fluency of perceiving the word -- so the spacing matters like line spacing, tracking, and alignment. 
 
-Legibility means how easily each letter form is recognizable -- in handwriting, if someone write "d" with a short ascender, it will look like "a" and very confusing. Same for v and u, if someone like me have a tendency to write v a bit rounder at the bottom, which look very similar to u. So, this legibility is an issue of the typeface design. Like old Black letter in the below, it is very hard to recognize the shape of the letter.
+Interesting finding from the reading psychology is that your eyes don't not move to perceive the shape of the letters individually but skip through the overall shapes of the word. (reference: https://docs.microsoft.com/en-us/typography/develop/word-recognition) We spot the shape of the top part of the word and jump to the next (and between that movement, there is a pause - processing time). This explains why all capital letters are hard to read comparing to the lowercase text, because the top shape of the word is not so easily distinguished comparing to the lowercase text. -- so, do NOT make all paragraph as all capital.
+
+![Saccadic eye movement](https://media.24ways.org/2012/tan/fig1.jpg)
+##### image from: https://24ways.org/2012/science/
+
+![all capital vs. lowercase](https://images.squarespace-cdn.com/content/v1/577811363e00be9cc0da688a/1467500366455-6FLKRUA80UP9TOXHORLQ/ke17ZwdGBToddI8pDm48kCcZD4rEGjs789GqtZbX62pZw-zPPgdn4jUwVcJE1ZvWMv8jMPmozsPbkt2JQVr8L3VwxMIOEK7mu3DMnwqv-Nsp2ryTI0HqTOaaUohrI8PIsvI7vmf6K9_F9dSsMjIY2MoNLec9GSNd9PAPJavQ2YM/content_wordshape.png?format=1500w)
+##### image from: https://type-ed.com/resources/rag-right/2016/01/05/how-to-encourage-people-to-read
+
+
+Legibility refers how easily each letter form is recognizable -- in handwriting, if someone write "d" with a short ascender, it will look like "a" and very confusing. Same for v and u, if someone like me have a tendency to write v a bit rounder at the bottom, which look very similar to u. So, this legibility is an issue of the typeface design. Like old Black letter in the below, it is very hard to recognize the shape of the letter.
 
 ![black letter](https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Calligraphy.malmesbury.bible.arp.jpg/1200px-Calligraphy.malmesbury.bible.arp.jpg)
 
 
 ---
-
-Reference:
 
 
 
