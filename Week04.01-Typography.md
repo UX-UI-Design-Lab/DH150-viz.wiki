@@ -192,12 +192,13 @@ What you may want to remember is 72 point(pts) = 1 inch -- it includes the space
 
 There are some other (old) names for each type sizes (just for your curiosity). 
 ![names for the type sizes](https://ux-ui-design-lab.github.io/DH150-viz/images/typesize_name.jpeg)
+##### The Elements of Typographic Style by R. Bringhurst, p.45
 
 On screen, the unit of font is presented as pixels -- the ratio how to convert the pixels to inch (when it is printed out) is by dpi (dot per inch) or ppi (pixel per inch). You may have seen this setting like 300ppi when you start Photoshop to set up the resolution or 150dpi when you setup the printing. In short, a higher number is for the finer resolution. 
 
 "em" in web-coding is for the 1-unit size of the current default font size of the browser. You can check in the browser setting - for example in chrome, File > Preference, then in the preference page on the left side menu click appearance > custom font size:
 
-[image of the chrome preference setting here]
+![image of the chrome preference setting here](#)
 
 You can see that the size of the font is "16" -- it is okay to consider it as 16 pxls (https://material.io/design/layout/pixel-density.html#pixel-density-on-ios), so 1 em = 16pxls in this case. 
 
