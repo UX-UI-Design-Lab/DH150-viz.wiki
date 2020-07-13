@@ -42,7 +42,6 @@ https://www.fastcompany.com/3028971/whats-the-difference-between-a-font-and-a-ty
 In digital environment, many people use the terms interchangeably. So, using "font" is generally safe to communicate which typeface you use in your design, except you are talking with the old-generation type experts.
 
 
-
 ---
 
 ### Anatomy of type (the shape)
@@ -70,7 +69,7 @@ The most different thing you can notice is about the serif.
 3. Libre Bodoni, didone / neoclassical serif
 4. Bitter, slab serif
 
-If you don't see the decorative tick at the beginning or the end of the shape, it is sans-serif (sans = without)
+If you don't see the decorative tick at the beginning or the end of the shape, it is sans-serif ("sans" = without)
 ![sans-serif fonts](https://lh3.googleusercontent.com/dCLLu5A55iMK1nf8Hy-IFCbLNN-R0ZJn9YMucGnmrU1OOtZ7QQvrR-jwLEjZ_5gRFGQwYPKOpqw4dbbcVtpG2urz0magQfQnaylF=w1064-v0)
 1. Work Sans, grotesque sans serif
 2. Alegreya Sans, humanist sans serif
@@ -110,10 +109,23 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
 
 ---
 
-Activity01: Collecting Typefaces
+Activity01: Identify Typefaces
 
-1) 
+1) Collect the typefaces; Take picture of any logotype, text of "physical object" not from the screen capture. At least 20 fonts, as much as you can. You will be surprised how easily you can find various fonts around you.
 
+2) analyze the typeface you collected -- is it serif? or sans-serif? (advanced: monospace? script?)
+
+3) Find the name of the typefaces
+
+These are the site you can use:
+
+https://www.myfonts.com/WhatTheFont/
+
+https://www.fontsquirrel.com/matcherator
+
+upload the picture on the website of the font-identification and crop accordingly to assign the are you want to find the name of the font (of the text, label, or logo).
+
+4) Organize one google slide to present your research
 
 
 ---
@@ -146,11 +158,9 @@ The development/ design of typeface has been changed as the technology.
 
 
 
-Activity02: Create your own font
+Activity02: Create your own font -- This is just for fun to understand the elements of typography.
 
-1) create your own digital font
-2) use the font in MS word
-3) (optional) convert it as web-font and use it in your webproject
+1) create your own digital font; download the font (ttf/otf)
 
 Here are some font-generating tools you may want to try.
 
@@ -158,7 +168,16 @@ https://www.calligraphr.com/ (this one is easy to convert your handwriting, but 
 
 https://fontstruct.com/private/fontstructions/create  (this is how you created the bitmap font in the early days with computer -- you may feel it tedious to put dots one by one, but you can start from other people's font file and modify the design)
 
-[detailed instruction + demonstration will be here]
+2) Install the font in your system and use the font in MS word
+- in Mac system, open the font file with Font Book and click "install"
+- open MS word and find your font name
+
+3) (optional) convert the font as web-font and use it in your web_project
+- Use any web-font converter you feel like to try, for example https://www.fontsquirrel.com/tools/webfont-generator
+- Then, upload your ttf file, download the package (that has the converted webfont file such as .woff)
+- Refer the css file in the package how to use the font; when you publish your html, place the webfont file in the same directory as your working html/ CSS
+
+[detailed instruction + demonstration will be added here]
 
 ---
 
@@ -187,12 +206,11 @@ em is a unit for the horizontal spacing in the traditional printing system. for 
 
 ### spacing
 
-When you arrange letters into a word, each letter will have some buffer space from the other letters. but some letters has space that may influence the overall distance between the letters to make them perceived as a word. For example V and A, space from the bottom V and upper space of A will create blank space. So, the designers want to adjust that space between two particular letters in context. This is what Kerning is about.
+When you arrange letters into a word, each letter will have some buffer space from the other letters. but some letters has space that may influence the overall distance between the letters to make them perceived as a word. For example V and A, space from the bottom V and upper space of A will create blank space. So, the designers want to adjust that space between two particular letters in context. This is what Kerning is about. Look at the space after the letter "T" and "W" in the following example.
 
-![kerning](http://thinkingwithtype.com/images/Thinking_with_Type_Text_7.gif)
+![kerning](http://thinkingwithtype.com/images/Thinking_with_Type_Text_1.gif)
 
-
-While, you may want to adjust the overall word width to create a solid look&feel (what you probably did for the assignment01). This is tracking.
+While, you may want to adjust the overall word width to create a solid look&feel (what you probably did for the assignment01). This is tracking. 
 
 ![tracking](http://thinkingwithtype.com/images/Thinking_with_Type_Text_6.gif)
 
@@ -201,11 +219,17 @@ The designers use this trick to create a logotype -
 
 but, it is not recommended to apply tracking to lowercase letters. Do it with ONLY with Uppercase letters (and for heading, not body text).
 
- 
 
-leading: line-spacing 
-tracking: letter-spacing
-kerning: space between a specific two letters
+The distance between the line (or more exactly speaking the distance from the baseline to the next baseline) is called Leading -- because in the old times, the technician added between metal types with the strips of lead to make the lines more spaced. The default setting of leading is 1.2 (or 120%) of the type size. 
+
+![line spacing](http://thinkingwithtype.com/images/Thinking_with_Type_Text_11.gif)
+
+It influence the density of the information, it can be helpful to offer large amount of information to scan, but it may not be helpful to make the information more accessible or readable. For more information: https://material.io/design/layout/applying-density.html#accessibility
+
+So, in sum:
+- leading: line-spacing 
+- tracking: letter-spacing
+- kerning: space between a specific two letters
 
 ---
 #### science of reading: Legibility vs. readability
