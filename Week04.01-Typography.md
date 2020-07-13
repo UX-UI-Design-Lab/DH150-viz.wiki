@@ -69,7 +69,6 @@ The most different thing you can notice is about the serif.
 2. Libre Baskerville, transitional serif
 3. Libre Bodoni, didone / neoclassical serif
 4. Bitter, slab serif
-https://material.io/design/typography/understanding-typography.html#type-classification
 
 If you don't see the decorative tick at the beginning or the end of the shape, it is sans-serif (sans = without)
 ![sans-serif fonts](https://lh3.googleusercontent.com/dCLLu5A55iMK1nf8Hy-IFCbLNN-R0ZJn9YMucGnmrU1OOtZ7QQvrR-jwLEjZ_5gRFGQwYPKOpqw4dbbcVtpG2urz0magQfQnaylF=w1064-v0)
@@ -81,7 +80,9 @@ If you don't see the decorative tick at the beginning or the end of the shape, i
 - Humanist: Medium contrast between thick and thin strokes, slanted stress
 - Geometric: Low contrast between thick and thin strokes, with vertical stress, and circular round forms
 
-If you can tell the different between serif vs. sans-serif, it should be good. 
+
+You don't need to remember all the details, it is for your curiosity -- If you can tell the different between serif vs. sans-serif, it should be good. 
+
 
 The other families are about the mimicking of the tool of writing -- if you want to show the type-writer style, it is monospace; if you want to show the calligraphy (ex. using rotring pen), you can use Black letter(chisel tip), script(sharp pen), or handwriting(brush).
 
@@ -93,9 +94,14 @@ The other families are about the mimicking of the tool of writing -- if you want
 
 ##### All examples from https://material.io/design/typography/understanding-typography.html#type-classification
 
-It is helpful to see the historical style of typography [reference01: the elements of typographic style, R. Bringhurst, p.12-15]
+[advanced]
+It is helpful to see the historical style of typography [reference01: the elements of typographic style, R. Bringhurst, p.12-15] It is about the stroke style and the stress: old_style, traditional, modern. 
 
-stress: old_style, traditional, modern
+This video would be helpful to explore the history of typeface styles:
+[![history of typography](https://img.youtube.com/vi/wOgIkxAfJsk/0.jpg)](https://youtu.be/wOgIkxAfJsk)
+
+
+
 Ligature: ff , fl, fi
 
 #### measurement and unit
@@ -159,5 +165,4 @@ references:
 
 [Times New Roman](https://vimeo.com/203283832)
 
-[history of typography](https://www.youtube.com/watch?v=wOgIkxAfJsk)
 
