@@ -96,6 +96,8 @@ The other families are about the mimicking of the tool of writing -- if you want
 
 #### (web-)font-family
 
+Here you can find the fonts you can use in your css (web-design).
+
 https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
 
 - serif/
@@ -104,7 +106,28 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
 - cursive/ script
 - fantasy/ blackletter, display
 - emoji/ symbol
-- and by css @font-face rule, you can add your own font design
+- and by @font-face rule of CSS, you can add your own font.
+
+---
+
+Activity01: Collecting Typefaces
+
+1) 
+
+
+
+---
+
+#### type-family
+
+In each typeface, there are many variations of styles that serve a different function in context.
+
+- romanic: the style that we call regular, used for the main text
+- italic: usually used into emphasize individual words and mark specific classes of information, in old times, it is used for preface, notes, or block quotations. (cf. there are fake italic, just sloped romans (= oblique))
+- small caps: used to emphasize with capitals - the full capitals are too big and destroy the balance 
+- bold: to emphasize. Depending on the weights, it can look thicker/heavier. 
+
+http://thinkingwithtype.com/misc/Type_Family_Demo.pdf
 
 
 [advanced]
@@ -112,6 +135,30 @@ It is helpful to see the historical style of typography [reference01: the elemen
 
 This video would be helpful to explore the history of typeface styles:
 [![history of typography](https://img.youtube.com/vi/wOgIkxAfJsk/0.jpg)](https://youtu.be/wOgIkxAfJsk)
+
+Well, you may have a question like "do I need to know all this historical terms?" -- of course the answer is no. It is helpful when you choose your typography for your project in the future, because such historical aspects can give you hint that which typefaces do not go along with which. 
+
+---
+
+The development/ design of typeface has been changed as the technology. 
+
+[watch Matthew Carter's TED talk]
+
+
+
+Activity02: Create your own font
+
+1) create your own digital font
+2) use the font in MS word
+3) (optional) convert it as web-font and use it in your webproject
+
+Here are some font-generating tools you may want to try.
+
+https://www.calligraphr.com/ (this one is easy to convert your handwriting, but the server doesn't seem to work very smoothly, just retry if it shows error)
+
+https://fontstruct.com/private/fontstructions/create  (this is how you created the bitmap font in the early days with computer -- you may feel it tedious to put dots one by one, but you can start from other people's font file and modify the design)
+
+[detailed instruction + demonstration will be here]
 
 ---
 
@@ -142,7 +189,7 @@ em is a unit for the horizontal spacing in the traditional printing system. for 
 
 When you arrange letters into a word, each letter will have some buffer space from the other letters. but some letters has space that may influence the overall distance between the letters to make them perceived as a word. For example V and A, space from the bottom V and upper space of A will create blank space. So, the designers want to adjust that space between two particular letters in context. This is what Kerning is about.
 
-![kerming](http://thinkingwithtype.com/images/Thinking_with_Type_Text_7.gif)
+![kerning](http://thinkingwithtype.com/images/Thinking_with_Type_Text_7.gif)
 
 
 While, you may want to adjust the overall word width to create a solid look&feel (what you probably did for the assignment01). This is tracking.
@@ -160,8 +207,7 @@ leading: line-spacing
 tracking: letter-spacing
 kerning: space between a specific two letters
 
-
-
+---
 #### science of reading: Legibility vs. readability
 
 alignment (left, center, right, justified)
@@ -178,12 +224,6 @@ Visual thinking (ch3, ch5) - depth perception
 visual dynamics
 
 ---
-### typography in interface design
-
-https://material.io/design/typography/the-type-system.html
-
-https://material.io/design/layout/applying-density.html
-
 
 ---
 references:
