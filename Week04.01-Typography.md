@@ -17,7 +17,7 @@ The original purpose of type was simply copying. The job of the typographer was 
 
 So, this is the context of learning typography as the design element in this week. We will learn the design principles from the history, so some are foundational but some are not effective any more (but remains as unspoken custom) because the technological context has been changed (that was linked to the constraint of the design). For the further understanding of the history of printing in industry and technology, refer those two videos in the below. 
 
-##### The Machine That Made Us: Gutenberg Printing Press, 1 hour
+##### The Machine That Made Us: Gutenberg Printing Press, 1 hour, check around 30min and 45min for metal types 
 [![The Machine That Made Us: Gutenberg Printing Press, 1 hour](https://img.youtube.com/vi/uQ88yC35NjI/0.jpg)](https://youtu.be/uQ88yC35NjI)
 
 ##### Secret life of machine: Word processor, 20 min
