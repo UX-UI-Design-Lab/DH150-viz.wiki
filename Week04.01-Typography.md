@@ -81,7 +81,7 @@ If you don't see the decorative tick at the beginning or the end of the shape, i
 - Geometric: Low contrast between thick and thin strokes, with vertical stress, and circular round forms
 
 
-You don't need to remember all the details, it is for your curiosity -- If you can tell the different between serif vs. sans-serif, it should be good. 
+> You don't need to remember all the details, it is for your curiosity -- If you can tell the different between serif vs. sans-serif, it should be good. 
 
 
 The other families are about the mimicking of the tool of writing -- if you want to show the type-writer style, it is monospace; if you want to show the calligraphy (ex. using rotring pen), you can use Black letter(chisel tip), script(sharp pen), or handwriting(brush).
@@ -94,26 +94,6 @@ The other families are about the mimicking of the tool of writing -- if you want
 
 ##### All examples from https://material.io/design/typography/understanding-typography.html#type-classification
 
-[advanced]
-It is helpful to see the historical style of typography [reference01: the elements of typographic style, R. Bringhurst, p.12-15] It is about the stroke style and the stress: old_style, traditional, modern. 
-
-This video would be helpful to explore the history of typeface styles:
-[![history of typography](https://img.youtube.com/vi/wOgIkxAfJsk/0.jpg)](https://youtu.be/wOgIkxAfJsk)
-
-
-
-Ligature: ff , fl, fi
-
-#### measurement and unit
-
-1 point = 1/72 inch | 72 point = 1 inch
-
-pica 
-pixels (pxl)
-em or rem
-
-
-
 #### (web-)font-family
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
@@ -124,12 +104,57 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/font-family
 - cursive/ script
 - fantasy/ blackletter, display
 - emoji/ symbol
-
-- css @font-face rule
-
+- and by css @font-face rule, you can add your own font design
 
 
-#### spacing
+[advanced]
+It is helpful to see the historical style of typography [reference01: the elements of typographic style, R. Bringhurst, p.12-15] It is about the stroke style and the stress: old_style, traditional, modern. 
+
+This video would be helpful to explore the history of typeface styles:
+[![history of typography](https://img.youtube.com/vi/wOgIkxAfJsk/0.jpg)](https://youtu.be/wOgIkxAfJsk)
+
+---
+
+### measurement and unit
+
+![unit of font](http://thinkingwithtype.com/images/Thinking_with_Type_Letter_3.gif)
+
+The unit of font-size comes from the physical size of the letter printed on the paper. But it is measured from the top of the uppercase to the bottom of the descender (ex. the bottom of lower case y) -- so the size you feel on print is smaller than actual size of the font. 
+
+What you may want to remember is 72 point(pts) = 1 inch -- it includes the space for the buffer, so actual printed 72 point letter will look smaller than 1 inch. 
+
+There are some other (old) names for each type sizes (just for your curiosity). 
+![names for the type sizes](#)
+
+On screen, the unit of font is presented as pixels -- the ratio how to convert the pixels to inch (when it is printed out) is by dpi (dot per inch) or ppi (pixel per inch). You may have seen this setting like 300ppi when you start Photoshop to set up the resolution or 150dpi when you setup the printing. In short, a higher number is for the finer resolution. 
+
+"em" in web-coding is for the 1-unit size of the current default font size of the browser. You can check in the browser setting - for example in chrome, File > Preference, then in the preference page on the left side menu click appearance > custom font size:
+
+[image of the chrome preference setting here]
+
+You can see that the size of the font is "16" -- it is okay to consider it as 16 pxls (https://material.io/design/layout/pixel-density.html#pixel-density-on-ios), so 1 em = 16pxls in this case. 
+
+em is a unit for the horizontal spacing in the traditional printing system. for example 12 pt em means a distance equal to the type size 12point. 
+
+---
+
+### spacing
+
+When you arrange letters into a word, each letter will have some buffer space from the other letters. but some letters has space that may influence the overall distance between the letters to make them perceived as a word. For example V and A, space from the bottom V and upper space of A will create blank space. So, the designers want to adjust that space between two particular letters in context. This is what Kerning is about.
+
+![kerming](http://thinkingwithtype.com/images/Thinking_with_Type_Text_7.gif)
+
+
+While, you may want to adjust the overall word width to create a solid look&feel (what you probably did for the assignment01). This is tracking.
+
+![tracking](http://thinkingwithtype.com/images/Thinking_with_Type_Text_6.gif)
+
+The designers use this trick to create a logotype - 
+![tracking logo eros](http://thinkingwithtype.com/images/Thinking_with_Type_Text_7.gif)
+
+but, it is not recommended to apply tracking to lowercase letters. Do it with ONLY with Uppercase letters (and for heading, not body text).
+
+ 
 
 leading: line-spacing 
 tracking: letter-spacing
