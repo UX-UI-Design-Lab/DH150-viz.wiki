@@ -37,10 +37,11 @@ Here are some definitions or the origin of the words.
 For example, Times New Roman is a family of fonts that is derived from one look&feel of type design, therefore typeface. The font of Times New Roman Bold 12pt is what you had to purchase to use it for your newspaper printing - imagine this metal type. (in old graphic design schools have a big room with the shelves/draws with those metal types)
 
 ![image of metal type font](https://images.fastcompany.net/image/upload/w_1153,ar_16:9,c_fill,g_auto,f_auto,q_auto,fl_lossy/wp-cms/uploads/2014/05/3028971-poster-p-metaltype.jpg)
+https://www.fastcompany.com/3028971/whats-the-difference-between-a-font-and-a-typeface
 
 In digital environment, many people use the terms interchangeably. So, using "font" is generally safe to communicate which typeface you use in your design, except you are talking with the old-generation type experts.
 
-https://www.fastcompany.com/3028971/whats-the-difference-between-a-font-and-a-typeface
+
 
 ---
 
@@ -57,12 +58,40 @@ Pick two fonts you like - and see what are the differences you can spot - how wo
 
 In a human figure, there is upper part and bottom part. The line between upper and lower part is waist. But in type, it is easier to remember if you think a font as a tree. It stands on the ground (=baseline) with a stem. The middle line between upper/lower part is called "x-height" because literally it is a height of lower-case x. 
 
-#### Understanding type by Google Material Design https://material.io/design/typography/understanding-typography.html#type-properties
+#### [Understanding type by Google Material Design](https://material.io/design/typography/understanding-typography.html#type-properties)
 ![anatomy of type](https://lh3.googleusercontent.com/XN6ATtQ7Q_NxH5Eb_ZMiAZI6Wh61nClqWKHyx10vhIly8lzEOKmswVEAxjQOzldyCJ_q5W6dTznM0fn5wS8ArPzhpDq4vfhUxnOz=w1064-v0)
 
-This image will explain you how you can easily remember the parts of type [here](https://visme.co/blog/type-anatomy/)
+If you want to learn more of the part name: https://visme.co/blog/type-anatomy/
 
+The most different thing you can notice is about the serif.
+![serif fonts](https://lh3.googleusercontent.com/7OsusjLHev_e97SIHwDkrgfetHKLlHBTRmmKCEFKhWXuMb7lF0ngb-S_GBHl8hQfeAEh26PYFmUb7cs1QGOi4UjwY5z7RSc77esPcA=w1064-v0)
+1. EB Garamond, old-style serif
+2. Libre Baskerville, transitional serif
+3. Libre Bodoni, didone / neoclassical serif
+4. Bitter, slab serif
+https://material.io/design/typography/understanding-typography.html#type-classification
 
+If you don't see the decorative tick at the beginning or the end of the shape, it is sans-serif (sans = without)
+![sans-serif fonts](https://lh3.googleusercontent.com/dCLLu5A55iMK1nf8Hy-IFCbLNN-R0ZJn9YMucGnmrU1OOtZ7QQvrR-jwLEjZ_5gRFGQwYPKOpqw4dbbcVtpG2urz0magQfQnaylF=w1064-v0)
+1. Work Sans, grotesque sans serif
+2. Alegreya Sans, humanist sans serif
+3. Quicksand, geometric sans serif
+
+- Grotesque: Low contrast between thick and thin strokes, vertical or no observable stress
+- Humanist: Medium contrast between thick and thin strokes, slanted stress
+- Geometric: Low contrast between thick and thin strokes, with vertical stress, and circular round forms
+
+If you can tell the different between serif vs. sans-serif, it should be good. 
+
+The other families are about the mimicking of the tool of writing -- if you want to show the type-writer style, it is monospace; if you want to show the calligraphy (ex. using rotring pen), you can use Black letter(chisel tip), script(sharp pen), or handwriting(brush).
+
+![Handwriting typefaces](https://lh3.googleusercontent.com/L8fhNY-Hd6c-zvfiOhUvbhwiSPyTbP5DEPW5G8FzRcOFDX2rEGlcVjneOFhsFmI2wIC-tfsN5A_42aeJT_r_cDoTbNI1UV7bS-p5=w1064-v0)
+
+- Black letter: High contrast, narrow, with straight lines and angular curves
+- Script: Replication of calligraphic styles of writing (more formal)
+- Handwriting: Replication of handwriting (less formal)
+
+##### All examples from https://material.io/design/typography/understanding-typography.html#type-classification
 
 It is helpful to see the historical style of typography [reference01: the elements of typographic style, R. Bringhurst, p.12-15]
 
