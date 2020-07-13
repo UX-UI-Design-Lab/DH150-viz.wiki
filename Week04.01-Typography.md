@@ -57,7 +57,8 @@ Pick two fonts you like - and see what are the differences you can spot - how wo
 
 In a human figure, there is upper part and bottom part. The line between upper and lower part is waist. But in type, it is easier to remember if you think a font as a tree. It stands on the ground (=baseline) with a stem. The middle line between upper/lower part is called "x-height" because literally it is a height of lower-case x. 
 
-The details of the terminology of type can be found in this image [image here].
+#### Understanding type by Google Material Design https://material.io/design/typography/understanding-typography.html#type-properties
+![anatomy of type](https://lh3.googleusercontent.com/XN6ATtQ7Q_NxH5Eb_ZMiAZI6Wh61nClqWKHyx10vhIly8lzEOKmswVEAxjQOzldyCJ_q5W6dTznM0fn5wS8ArPzhpDq4vfhUxnOz=w1064-v0)
 
 This image will explain you how you can easily remember the parts of type [here](https://visme.co/blog/type-anatomy/)
 
