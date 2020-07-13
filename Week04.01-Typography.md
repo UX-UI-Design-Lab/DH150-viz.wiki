@@ -4,9 +4,9 @@ Agenda: Design Element: Typography (Theory)
 3) measurement/unit, spacing, alignment
 4) legibility vs. readability
 
-- Activity01: How to use font-identifier
-- Activity02: Create a typeface of your own
-- Activity03: Evaluate the typeface of your own
+- Activity01: How to use font-identifier [example here](https://docs.google.com/presentation/d/1BPIecME54wLhk1lAX-LEvf6H7-ARgwZhqWzQCjtCPVw/edit?usp=sharing)
+- Activity02: Create a typeface of your own [example+instruction here](https://docs.google.com/presentation/d/1q81_yso2Kr4GCE5UwdCpqwo5SsJ1Jd7eYQ5XMarD8pw/edit?usp=sharing)
+- Activity03: Evaluate the typeface of your own [example here](#)
 
 ---
 
@@ -176,7 +176,7 @@ Activity02: Create your own font -- This is just for fun to understand the eleme
 - Then, upload your ttf file, download the package (that has the converted webfont file such as .woff)
 - Refer the css file in the package how to use the font; when you publish your html, place the webfont file in the same directory as your working html/ CSS
 
-[detailed instruction + demonstration will be added here]
+[detailed instruction + demonstration will be added here](https://docs.google.com/presentation/d/1q81_yso2Kr4GCE5UwdCpqwo5SsJ1Jd7eYQ5XMarD8pw/edit?usp=sharing)
 
 For more information about typeface design process: https://www.digitalartsonline.co.uk/features/typography/how-design-typeface-step-by-step-guide/
 
