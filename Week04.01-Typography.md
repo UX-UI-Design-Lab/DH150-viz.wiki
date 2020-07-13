@@ -6,7 +6,7 @@ Agenda: Design Element: Typography (Theory)
 
 - Activity01: How to use font-identifier [example here](https://docs.google.com/presentation/d/1BPIecME54wLhk1lAX-LEvf6H7-ARgwZhqWzQCjtCPVw/edit?usp=sharing)
 - Activity02: Create a typeface of your own [example+instruction here](https://docs.google.com/presentation/d/1q81_yso2Kr4GCE5UwdCpqwo5SsJ1Jd7eYQ5XMarD8pw/edit?usp=sharing)
-- Activity03: Evaluate the typeface of your own [example here](#)
+- Activity03: Evaluate the typeface of your own [example here](https://docs.google.com/presentation/d/15fePNwslqLKVcYfWtlwRo9BTDvCkBOZA6s3obRl1e2U/edit?usp=sharing)
 
 ---
 
@@ -278,6 +278,6 @@ Evaluate your typeface design about the legibility and readability.
 5) Check readability of the font design: analyze how the overall text is easy to read through.
 6) Make one google slide to organize your font test screen and evaluation/ analysis of the legibility & readability of the font design
 
-[I will show the demonstration and example of work here]
+[the example of the work here](https://docs.google.com/presentation/d/15fePNwslqLKVcYfWtlwRo9BTDvCkBOZA6s3obRl1e2U/edit?usp=sharing)
 
 ---
