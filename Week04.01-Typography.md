@@ -12,9 +12,14 @@ The original purpose of type was simply copying. The job of the typographer was 
 
 So, this is the context of learning typography as the design element in this week. We will learn the design principles from the history, so some are foundational but some are not effective any more (but remains as unspoken custom) because the technological context has been changed (that was linked to the constraint of the design). For the further understanding of the history of printing in industry and technology, refer those two videos in the below. 
 
-[The Machine That Made Us: Gutenberg Printing Press, 1 hour](https://youtu.be/uQ88yC35NjI)
+[![The Machine That Made Us: Gutenberg Printing Press, 1 hour](https://img.youtube.com/vi/uQ88yC35NjI/0.jpg)](https://youtu.be/uQ88yC35NjI)
 
-[secret life of machine: Word processor, 20 min](https://youtu.be/nN9wNvEnn-Q)
+##### The Machine That Made Us: Gutenberg Printing Press, 1 hour
+
+
+[![Secret life of machine: Word processor, 20 min](https://img.youtube.com/vi/nN9wNvEnn-Q/0.jpg)](https://youtu.be/nN9wNvEnn-Q)
+
+##### Secret life of machine: Word processor, 20 min
 
 ---
 
@@ -47,6 +52,8 @@ https://www.fastcompany.com/3028971/whats-the-difference-between-a-font-and-a-ty
 Pick two fonts you like - and see what are the differences you can spot - how would you describe such differences?
 
 ![Compare the fonts](http://thinkingwithtype.com/images/Thinking_with_Type_Letter_12.gif)
+
+###### from http://thinkingwithtype.com/letter/
 
 
 #### body parts: 
