@@ -31,7 +31,7 @@ What is the difference?
 
 Here are some definitions or the origin of the words.
 
-- Type: late 15th century (in the sense ‘symbol, emblem’): from French, or from Latin typus, from Greek tupos ‘impression, figure, type’, from tuptein ‘to strike’. The use in printing dates from the early 18th century; the general sense ‘category with common characteristics’ arose in the mid 19th century.
+- Type: late 15th century (in the sense ‘symbol, emblem’), from French, or from Latin typus, from Greek tupos ‘impression, figure, type’, from tuptein ‘to strike’. The use in printing dates from the early 18th century; the general sense ‘category with common characteristics’ arose in the mid 19th century.
 - Typography: the style and appearance of printed matter. The rule.
 - Typeface: a particular design of type. The overall design of lettering. (ex. Times New Roman). 
 - Font: Each of these variations of the typeface. (ex. Times New Roman Bold 12pt)
@@ -122,13 +122,10 @@ Activity01: Identify Typefaces
 
 3) Find the name of the typefaces
 
-These are the site you can use:
-
-https://www.myfonts.com/WhatTheFont/
-
-https://www.fontsquirrel.com/matcherator
-
-upload the picture on the website of the font-identification and crop accordingly to assign the are you want to find the name of the font (of the text, label, or logo).
+- These are the site you can use:
+-- https://www.myfonts.com/WhatTheFont/
+-- https://www.fontsquirrel.com/matcherator
+- upload the picture on the website of the font-identification and crop accordingly to assign the are you want to find the name of the font (of the text, label, or logo).
 
 4) Organize one google slide to present your research
 
@@ -194,7 +191,7 @@ The unit of font-size comes from the physical size of the letter printed on the 
 What you may want to remember is 72 point(pts) = 1 inch -- it includes the space for the buffer, so actual printed 72 point letter will look smaller than 1 inch. 
 
 There are some other (old) names for each type sizes (just for your curiosity). 
-![names for the type sizes](https://ux-ui-design-lab.github.io/DH150-viz/images/typesize_name.png)
+![names for the type sizes](https://ux-ui-design-lab.github.io/DH150-viz/images/typesize_name.jpeg)
 
 On screen, the unit of font is presented as pixels -- the ratio how to convert the pixels to inch (when it is printed out) is by dpi (dot per inch) or ppi (pixel per inch). You may have seen this setting like 300ppi when you start Photoshop to set up the resolution or 150dpi when you setup the printing. In short, a higher number is for the finer resolution. 
 
