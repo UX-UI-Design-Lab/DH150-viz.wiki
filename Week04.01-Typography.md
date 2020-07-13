@@ -4,9 +4,9 @@ Agenda: Design Element: Typography (Theory)
 3) measurement/unit, spacing, alignment
 4) legibility vs. readability
 
-Activity01: How to use font-identifier
-Activity02: Create a typeface of your own
-Activity03: Evaluate the typeface of your own
+- Activity01: How to use font-identifier
+- Activity02: Create a typeface of your own
+- Activity03: Evaluate the typeface of your own
 
 ---
 
