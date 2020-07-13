@@ -240,6 +240,10 @@ So, in sum:
 
 ![text alignment](http://thinkingwithtype.com/images/Thinking_with_Type_Text_13.gif)
 
+![test alignment02](http://thinkingwithtype.com/images/Thinking_with_Type_Text_14.gif)
+###### images from: Thinking with Type, by Ellen Lupton
+
+
 In sum, the center alignment is for title, not for the paragraph (it will look like a tombstone). The right alignment is only for caption. For the main text, justified would be the best (but be cautious of the word-spacing) - Left alignment is okay but sometimes the ragging can make the whole paragraph look less professional. 
 
 ### Science of reading: Legibility vs. Readability
