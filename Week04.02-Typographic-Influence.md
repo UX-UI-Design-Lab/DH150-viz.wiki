@@ -3,8 +3,6 @@ Agenda: Typographic influence
 1. Font in digital age
 2. Psychological studies
 3. Depth perception
-4. (optional) Vector graphics, shape operation
-5. Toward a grid system
 
 ---
 
@@ -66,8 +64,10 @@ When we talk about the type design and typography, people often refer to [Crysta
 
 Now your question would be, what are the basic fonts I need to know to good to use. Introducing typefaces is literally a history -- so my introduction would be limited (so I won't do it). But to help you to start your exploration, here are some fonts many (graphic) designers can recognize. These are the fonts appearing on the inner cover of the book "Thinking with type" by Ellen Lupton. 
 
-[image of fonts -1]
-[image of fonts -2]
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/Thinking-Type-font01.jpg" width="400px">
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/Thinking-Type-font02.jpg" width="400px">
+
+<img src="https://raw.githubusercontent.com/UX-UI-Design-Lab/DH150-viz/master/images/Thinking-Type-font01.jpg" width="400px">
 
 But these are once-yale-graphic-design-professor Ellen Lupton's collection. Here is a reading from ["Just my type" by Simon Garfield](#) that introduce you the survey in 2007 by Cahalan about 1) the the most used fonts, 2) the fonts that are believed to be most visible, and 3) the least liked fonts. So you can see the tastes/evaluation of some of the graphic designers at that time. 
 
