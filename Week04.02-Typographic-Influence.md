@@ -1,8 +1,7 @@
 Agenda: Typographic influence
 
-(tentative)
 1. Font in digital age
-2. credibility cases
+2. Psychological studies
 3. Depth perception
 4. Vector graphics, shape operation
 5. Toward a grid system
@@ -50,8 +49,19 @@ Therefore, the typographic influence on the adherence to a message reveals that 
 
 This typographic influence on message judgment involves the interaction between the appearance of typefaces and the meaning of the message. People may judge the message if the visual cues of typefaces fit the meaning of the message, if the typefaces are congruent with the meaning of the message. Congruence heuristics refers to a way of thinking in which people favor information that matches their assumptive frame of reference. The result is congruence bias [Baron, Beattie, & Hershey (1988)]. People deem something pleasant when it satisfies their congruence bias; the new information can be processed more fluently or efficiently [Reber, Schwarz, & Winkielman(2004)]. The congruence bias will strengthen the confidence of an individual’s judgment. 
 
+In sum, it is a matter of distinction or contrast - people wanted to express something with typography itself, even if it doesn't match with the contents. Again, it is an interaction between form vs. function or style vs. meaning.
 
---
+---
+
+Ironically, when we design something, we want to do our best to apply the elements to deliver what we mean -- This is a quote from R. Bringhurst in The elements of Typographic style:
+
+> You are designing, let us say, a book about bicycle racing. You have found  a typeface called bicycle, which has spokes in the O, an A in the shape of a racing seat, a T that resembles a set of racing handlebars, and tiny cleated shoes perched on the long, one-sided serifs of ascenders and descenders, like pumping feet on the pedals, Surely this is the perfect face for your book?
+
+> The best type for a book about bicycle racing will be, first of all, an inherently good type. Second, it will be a good type or books, which means a good type for comfortable long-distance reading. Third, it will be a type sympathetic to the theme. It will probably be lean, strong and swift; perhaps it will also be Italian. But it is unlikely to be carrying excess ornament or freight, and unlikely to be indulging in a masquerade. 
+
+When we talk about the type design and typography, people often refer to ["Crystal Goblet" by Beatrice Warde] (https://static1.squarespace.com/static/50765d99e4b0de5e53f56de4/t/5ea224024eb337223920d72f/1587684354371/the-crystal-goblet.pdf). Please read this short chapter.
+
+---
 Demo:
 
 - How to find the proper font style
