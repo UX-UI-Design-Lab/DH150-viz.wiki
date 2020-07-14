@@ -76,13 +76,31 @@ The best practical guide how to choose typography sets, which I found so far, fr
 
 Eventually, you will have your own collection of typefaces. That selection and how you utilize and modify the typefaces will define your design style (so eventually, I will be able to see you in your work). It is not by the expressive display fonts, but the plain texts for the contents and how you arrange the main information accordingly. 
 
-I may stop here; but there is one more thing I would like to explain -- it is not purely about typography but the general rule how we perceive the background -- or depth out of 2-dim surface. It is a technique you can make your shape visually come front or push the background back. That means, even without the splendid decoration subtle cues can make your main information more easily noticeable. 
+I may stop here; but there is one more thing I would like to explain -- it is not purely about typography but the general rule how we perceive the background -- or perceive the depth out of the 2-dim surface. It is a technique you can make your shape visually come front or you can push the background back. That means, even without the splendid decoration, subtle cues can make your main information more easily noticeable. 
 
 ----
 
 ### Depth perception
 
+In the topic of pre-attentive attribute, we learned how something can be distinguished (or pop out) from the others by color, shape, and orientation. [for a recap, optional reading, ch. 3 visual thinking for design by C. Ware](CCLE). 
 
+The depth cues are the environmental information that helps us use to judge distances (towards-away) from our particular viewpoint. [reading: ch. 5 visual thinking for design] 
+
+There are several depth cues we refer to:
+
+- Occlusion: when Object_A is covering a part of Object_B, we think Object_A is closer to us.
+- Size/texture gradients: the distanced object looks smaller than the nearby objects when they are assumed to be a similar size. 
+- Linear perspective: parallel lines from the nearest point to the farthest look converging into a vanishing point
+- Shadow/shading: the shadow creates an illusion that there is a light-source (ex. sun) and make us feel the 3D space (height)
+- aerial perspective/ depth of focus: Because the human eye focuses only a. specific distance, objects farther or nearer are blurred. So, the sharp image is more readily attract the eye.
+- Relative size/ reference object: if we know the size of the object, we will use that object as a reference to judge the other object size/distance. If there were two building of which height we know as same, we understand quickly the smaller one is farther than the other.
+- another aerial perspective/ degree of contrast: some small particles in the air/water disturb the travel of lights, so the distanced object would look less saturated than the close one.
+
+In short, if you can apply your background with these cues, less saturated and blurred, your main information gets closer to the eyes. If you have multiple blocks of information, you can apply any of the cue to make the something look more close to (like a bigger size without cover up). 
+
+Very thin inner shadow, or drop shadow effect also works very well to make the type outstanding -- but make the shadow subtle, small distance (ex. 1px) a little blurred (ex. 2px). If we can notice the shadow a too visible, our eyes notice that the effect is fake -- so will cause some backfire. But if you use that effect very smartly, it works wonderfully to make the main information (text) very clear to read. 
+
+---
 
 Demo:
 
@@ -106,6 +124,7 @@ d) inauguration (or grand opening)
 - dimensions of the invitation = 4:6 (inch), your choice of direction either vertical or horizontal (but keep the direction same across your variations)
 
 ---
-references:
+
+References will be offered here.
 
 
