@@ -59,7 +59,7 @@ Ironically, when we design something, we want to do our best to apply the elemen
 
 > The best type for a book about bicycle racing will be, first of all, an inherently good type. Second, it will be a good type or books, which means a good type for comfortable long-distance reading. Third, it will be a type sympathetic to the theme. It will probably be lean, strong and swift; perhaps it will also be Italian. But it is unlikely to be carrying excess ornament or freight, and unlikely to be indulging in a masquerade. 
 
-When we talk about the type design and typography, people often refer to ["Crystal Goblet" by Beatrice Warde] (https://static1.squarespace.com/static/50765d99e4b0de5e53f56de4/t/5ea224024eb337223920d72f/1587684354371/the-crystal-goblet.pdf). Please read this short chapter.
+When we talk about the type design and typography, people often refer to [Crystal Goblet by Beatrice Warde](https://static1.squarespace.com/static/50765d99e4b0de5e53f56de4/t/5ea224024eb337223920d72f/1587684354371/the-crystal-goblet.pdf). Please read this short chapter.
 
 ---
 Demo:
