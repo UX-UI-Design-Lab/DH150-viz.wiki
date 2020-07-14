@@ -18,6 +18,11 @@ The cost of industrial/professional fonts were pretty expensive -- as you probab
 
 [list of web-safe fonts]
 
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/web-safe01.png" width="400px">
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/web-safe02.png" width="400px">
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/web-safe03.png" width="400px">
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/web-safe04.png" width="400px">
+
 The web-technology has been fast evolving and now people developed the technique to reduce the font size dramatically so the font design can be offered as a part of style sheet (CSS) or downloaded ahead to be used to display the web contents. Quite amazing job has been done in terms of web font styling through Google fonts. If you visit fonts.google.com you can find various good quality fonts that can be used for the web design as well as the fonts for your system. It is a very well-designed and easy-to use font tool -- you can test your word or paragraph to check the overall look&feel and legibility/readability. 
 
 [image of http://fonts.google.com ]
@@ -89,9 +94,9 @@ There are several depth cues we refer to:
 - Size/texture gradients: the distanced object looks smaller than the nearby objects when they are assumed to be a similar size. 
 - Linear perspective: parallel lines from the nearest point to the farthest look converging into a vanishing point
 - Shadow/shading: the shadow creates an illusion that there is a light-source (ex. sun) and make us feel the 3D space (height)
-- aerial perspective/ depth of focus: Because the human eye focuses only a. specific distance, objects farther or nearer are blurred. So, the sharp image is more readily attract the eye.
+- Aerial perspective/ depth of focus: Because the human eye focuses only a. specific distance, objects farther or nearer are blurred. So, the sharp image is more readily attract the eye.
 - Relative size/ reference object: if we know the size of the object, we will use that object as a reference to judge the other object size/distance. If there were two building of which height we know as same, we understand quickly the smaller one is farther than the other.
-- another aerial perspective/ degree of contrast: some small particles in the air/water disturb the travel of lights, so the distanced object would look less saturated than the close one.
+- another Aerial perspective/ degree of contrast: some small particles in the air/water disturb the travel of lights, so the distanced object would look less saturated than the close one.
 
 In short, if you can apply your background with these cues, less saturated and blurred, your main information gets closer to the eyes. If you have multiple blocks of information, you can apply any of the cue to make the something look more close to (like a bigger size without cover up). 
 
