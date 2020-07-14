@@ -119,11 +119,12 @@ Demo:
 
 ---
 
-Assignment04: Design invitations
-a) 10 year old birthday party 
-b) wedding ceremony
-c) funeral ceremony
-d) inauguration (or grand opening)
+Assignment04: Design invitations for
+
+1. 10 year old birthday party 
+2. wedding ceremony
+3. funeral ceremony
+4. inauguration ceremony (or grand opening)
 
 - Suppose that you host the event listed above. Design an invitation for your guest. 
 - Choose the message (ex. "happy birthday") and information (ex. where/when)
