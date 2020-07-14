@@ -12,21 +12,21 @@ Agenda: Typographic influence
 
 ### Font in digital age
 
-What was your reflection about the typography design? 
+What is your reflection of the part1 activities about the typography design like? 
 
 My first font design was in 1995, my 2D graphic design class - we drew the outline of the typefaces on the A2 size grid paper and filled in with Gouache paint by very thin brush. We used a 1mm Rotring pen and mechanical drawing equipment -- there were a digital tool (Corel draw) but it was nothing but manual vector drawing so there was a technician to convert the drawing into a file - then, we had to decide the spacing like proofreading (with a red pen marking). It took a long time to finish the draft design roughly a semester. But it is still doable by comparing with the situation that testing type/typeface in a (metal) type. It would have taken a year to just make the typeset as you could watch in the Gutenberg project video. We can do it now, from draft sketch to print it out for testing about an hour (if we have the solid idea of the look&feel of typeface). It is really amazing how technology supports the publication processing and encourage individuals to dream of a personal publication. Only the idea of design matter. 
 
-The cost of industrial/professional fonts were pretty expensive -- as you probably check with some fonts with a full license when you searched for the name of the font. But luckily now, plenty of digital fonts come with the graphic authoring tool (thank you adobe!). Also, it was a bit of issue that internet browser, which supposed to show the contents as the designer planned -- because the fonts are heavy in terms of memory size, the design with the typefaces was not be able to transferred through the webpage. Therefore, the old version of browser used the system fonts (the fonts provided by the OS) by replacing the fonts with the font-family (in your browser setting you can still see that if there is no font found as the name described in css, it will look for the font family, like serif and show the default serif font of your browser). It was the concept behind of web-safe font -- people wanted to make sure that several specific fonts were offered across the OS system. The list you could see here https://web.mit.edu/jmorzins/www/fonts.html has the 16 fonts you can safely assume that any computer would show as you intended. 
+The cost of industrial/professional fonts were pretty expensive -- as you probably check with some fonts with a full license when you searched for the name of the font. But luckily now, plenty of digital fonts come with the graphic authoring tool (thank you, Adobe!). Also, it was a bit of issue that internet browser, which supposed to show the contents as the designer planned -- because the fonts are heavy in terms of memory size, the design with the typefaces was not be able to transferred through the webpage. Therefore, the old version of browser used the system fonts (the fonts provided by the OS) by replacing the fonts with the font-family (in your browser setting you can still see that if there is no font found as the name described in css, it will look for the font family, like serif and show the default serif font of your browser). It was the concept behind of web-safe font -- people wanted to make sure that several specific fonts were offered across the OS system. The list you could see here https://web.mit.edu/jmorzins/www/fonts.html has the 16 fonts you can safely assume that any computer would show as you intended. 
 
 [list of web-safe fonts]
 
 The web-technology has been fast evolving and now people developed the technique to reduce the font size dramatically so the font design can be offered as a part of style sheet (CSS) or downloaded ahead to be used to display the web contents. Quite amazing job has been done in terms of web font styling through Google fonts. If you visit fonts.google.com you can find various good quality fonts that can be used for the web design as well as the fonts for your system. It is a very well-designed and easy-to use font tool -- you can test your word or paragraph to check the overall look&feel and legibility/readability. 
 
-[image of http://fonts.google.com]
+[image of http://fonts.google.com ]
 
 If you want to try a free (amateur work) fonts - you may want to lookup this site for inspiration. dafont.com -- You can find fancy Christmas fonts. Most of the fonts are free in personal use (and works great as far as I experience) but it is your risk if the fonts have some deficits. 
 
-[image of http://dafont.com]
+[image of http://dafont.com ]
 
 And if you have your own font design, you can convert it to web font and use in your web project. (refer to the part1: activity02)
 
@@ -69,7 +69,7 @@ Now your question would be, what are the basic fonts I need to know to good to u
 [image of fonts -1]
 [image of fonts -2]
 
-But these are once-yale-graphic-professor Ellen Lupton's collection. Here is a reading from ["Just my type" by Simon Garfield](#) that introduce you the survey in 2007 by Cahalan about 1) the the most used fonts, 2) the fonts that are believed to be most visible, and 3) the least liked fonts. So you can see the tastes/evaluation of some of the graphic designers at that time. 
+But these are once-yale-graphic-design-professor Ellen Lupton's collection. Here is a reading from ["Just my type" by Simon Garfield](#) that introduce you the survey in 2007 by Cahalan about 1) the the most used fonts, 2) the fonts that are believed to be most visible, and 3) the least liked fonts. So you can see the tastes/evaluation of some of the graphic designers at that time. 
 
 The best practical guide how to choose typography sets, which I found so far, from this reading from ["The elements of typographic style" by Robert Bringhurst](#) -- it is good to consider the historical background of the typefaces. For example, according to Bringhurst, the most widely available typefaces like Baskerville, Helvetica, Palatino, or Times New Roman, they have their own strong personality and history, so they won't go with each other. So, you would better choose only one out of them. 
 
