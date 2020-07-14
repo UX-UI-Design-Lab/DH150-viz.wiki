@@ -38,14 +38,13 @@ In sum, it seems that we have plenty option of fonts. Then, should we be happy?
 
 Unfortunately, typeface you choose does influence the reader's perception and understanding of the meaning. 
 
-In visual communication, typography is considered an influential design element in how people perceive a message [Swan, C. (1991). Language and Typography]. For example, identical messaged can be perceived as exhibiting more dominance and confidence when it presented in a large size, bold font and with narrow space between letters (i.e., kerning); 
-the identical words in different typefaces can be interpreted as having different meanings [Alter & Oppenhinger(2008). Effects of fluency on psychological distance and mental construal. Psychological Science, 19(2), p.161-167]. 
+In visual communication, typography is considered an influential design element in how people perceive a message [Swan, C. (1991)]. For example, identical messaged can be perceived as exhibiting more dominance and confidence when it presented in a large size, bold font and with narrow space between letters (i.e., kerning); the identical words in different typefaces can be interpreted as having different meanings [Alter & Oppenhinger(2008)]. 
 
 When the messages look less professional but deliver the professional messages, it confuses readers – for example, when scientists used Comic Sans for the announcement about the new particle which was related with the Nobel Prize in Physics, people felt that the choice of typeface was impropriate comparing to the importance of the scientific finding - [Higgs Boson discovery presentation by CERN](http://www.theverge.com/2012/7/4/3136652/cern-scientists-comic-sans-higgs-boson). 
 
-Typographic choice can influence the perceived meaning of a message. Researchers found that the typeface contributes to a better impression of job applicant’s resume [Henderson, Giese, & Cote,(2004). Impression management using typeface design. Journal of Marketing, 68(4), 60-72] & [Penrose (1984). A discrepancy analysis of the job-getting process and a study of résumé techniques. Journal of Business Communication, 21(3), 5-15]. 
+Typographic choice can influence the perceived meaning of a message. Researchers found that the typeface contributes to a better impression of job applicant’s resume [Henderson, Giese, & Cote,(2004)] & [Penrose (1984)]. 
 
-Also, typography influences the perception of a brand and memorability of an advertisement [Childers & Jass (2002), Doyle & Bottomley (2006)]. Identical city names(ex. New York) were perceived differently when they were presented in different(legible vs. illegible) typefaces, while identical sentences were rated more believable than others were when there were typographic changes [Alter & Oppenhinger]. 
+Also, typography influences the perception of a brand and memorability of an advertisement [Childers & Jass (2002), Doyle & Bottomley (2006)]. Identical city names(ex. New York) were perceived differently when they were presented in different(legible vs. illegible) typefaces, while identical sentences were rated more believable than others were when there were typographic changes [Alter & Oppenhinger(2008)]. 
 
 Therefore, the typographic influence on the adherence to a message reveals that our visual perception can serve in a more fundamental level of information processing than has been thus far understood. Typography can serve as the initial constructor of meaning, rather than merely the surface level (“window dressing”) of presentation. Since the visual element is easily accessible before we scrutinize the source quality, our best heuristics for deciding if the message on a website is trustworthy seems to rely on the typography on the screen.  When the typeface looks less trustworthy, the message could be evaluated as less trustworthy, as if the source was lacking in credibility[Wathern & Burkell (2002)]. 
 
@@ -131,5 +130,9 @@ The example of invitation card with only typographic variation:
 ---
 
 References will be offered here.
+
+- Alter & Oppenhinger(2008). Effects of fluency on psychological distance and mental construal. Psychological Science, 19(2), p.161-167
+- Henderson, Giese, & Cote,(2004). Impression management using typeface design. Journal of Marketing, 68(4), 60-72
+- Penrose (1984). A discrepancy analysis of the job-getting process and a study of résumé techniques. Journal of Business Communication, 21(3), 5-15
 
 
