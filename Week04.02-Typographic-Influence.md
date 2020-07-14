@@ -26,10 +26,12 @@ The cost of industrial/professional fonts were pretty expensive -- as you probab
 The web-technology has been fast evolving and now people developed the technique to reduce the font size dramatically so the font design can be offered as a part of style sheet (CSS) or downloaded ahead to be used to display the web contents. Quite amazing job has been done in terms of web font styling through Google fonts. If you visit fonts.google.com you can find various good quality fonts that can be used for the web design as well as the fonts for your system. It is a very well-designed and easy-to use font tool -- you can test your word or paragraph to check the overall look&feel and legibility/readability. 
 
 [image of http://fonts.google.com ]
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/GoogleFonts.png" width="500px">
 
 If you want to try a free (amateur work) fonts - you may want to lookup this site for inspiration. dafont.com -- You can find fancy Christmas fonts. Most of the fonts are free in personal use (and works great as far as I experience) but it is your risk if the fonts have some deficits. 
 
 [image of http://dafont.com ]
+<img src="https://ux-ui-design-lab.github.io/DH150-viz/images/dafont.png" width="500px">
 
 And if you have your own font design, you can convert it to web font and use in your web project. (refer to the part1: activity02)
 
@@ -44,6 +46,8 @@ Unfortunately, typeface you choose does influence the reader's perception and un
 In visual communication, typography is considered an influential design element in how people perceive a message [Swan, C. (1991)]. For example, identical messaged can be perceived as exhibiting more dominance and confidence when it presented in a large size, bold font and with narrow space between letters (i.e., kerning); the identical words in different typefaces can be interpreted as having different meanings [Alter & Oppenhinger(2008)]. 
 
 When the messages look less professional but deliver the professional messages, it confuses readers – for example, when scientists used Comic Sans for the announcement about the new particle which was related with the Nobel Prize in Physics, people felt that the choice of typeface was impropriate comparing to the importance of the scientific finding - [Higgs Boson discovery presentation by CERN](http://www.theverge.com/2012/7/4/3136652/cern-scientists-comic-sans-higgs-boson). 
+
+![CERN presentation in comic sans](https://cdn.vox-cdn.com/thumbor/0M3uhMEn3qHh0YTSeOs3OM7OgLs=/0x33:640x460/1820x1213/filters:focal(0x33:640x460):format(webp)/cdn.vox-cdn.com/assets/1221311/CERN_comic_sans_higgs.jpg)
 
 Typographic choice can influence the perceived meaning of a message. Researchers found that the typeface contributes to a better impression of job applicant’s resume [Henderson, Giese, & Cote,(2004)] & [Penrose (1984)]. 
 
@@ -63,7 +67,7 @@ Ironically, when we design something, we want to do our best to apply the elemen
 
 > The best type for a book about bicycle racing will be, first of all, an inherently good type. Second, it will be a good type or books, which means a good type for comfortable long-distance reading. Third, it will be a type sympathetic to the theme. It will probably be lean, strong and swift; perhaps it will also be Italian. But it is unlikely to be carrying excess ornament or freight, and unlikely to be indulging in a masquerade. 
 
-When we talk about the type design and typography, people often refer to [Crystal Goblet by Beatrice Warde](https://static1.squarespace.com/static/50765d99e4b0de5e53f56de4/t/5ea224024eb337223920d72f/1587684354371/the-crystal-goblet.pdf). Please read this short chapter.
+When we talk about the type design and typography, people often refer to [reading02-01: Crystal Goblet by Beatrice Warde](https://static1.squarespace.com/static/50765d99e4b0de5e53f56de4/t/5ea224024eb337223920d72f/1587684354371/the-crystal-goblet.pdf). Please read this short chapter.
 
 ---
 
@@ -72,9 +76,9 @@ Now your question would be, what are the basic fonts I need to know to good to u
 <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/Thinking-Type-font01.jpg" height="500px">
 <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/Thinking-Type-font02.jpg" height="500px">
 
-But these are once-yale-graphic-design-professor Ellen Lupton's collection. Here is a reading from ["Just my type" by Simon Garfield](#) that introduce you the survey in 2007 by Cahalan about 1) the the most used fonts, 2) the fonts that are believed to be most visible, and 3) the least liked fonts. So you can see the tastes/evaluation of some of the graphic designers at that time. 
+But these are once-yale-graphic-design-professor Ellen Lupton's collection. Here is a reading02-02 from ["Just my type" by Simon Garfield] (CCLE) that introduce you the survey in 2007 by Cahalan about 1) the the most used fonts, 2) the fonts that are believed to be most visible, and 3) the least liked fonts. So you can see the tastes/evaluation of some of the graphic designers at that time. 
 
-The best practical guide how to choose typography sets, which I found so far, from this reading from ["The elements of typographic style" by Robert Bringhurst](#) -- it is good to consider the historical background of the typefaces. For example, according to Bringhurst, the most widely available typefaces like Baskerville, Helvetica, Palatino, or Times New Roman, they have their own strong personality and history, so they won't go with each other. So, you would better choose only one out of them. 
+The best practical guide how to choose typography sets, which I found so far, from this reading02-03 from ["The elements of typographic style" by Robert Bringhurst] (CCLE) -- it is good to consider the historical background of the typefaces. For example, according to Bringhurst, the most widely available typefaces like Baskerville, Helvetica, Palatino, or Times New Roman, they have their own strong personality and history, so they won't go with each other. So, you would better choose only one out of them. 
 
 Eventually, you will have your own collection of typefaces. That selection and how you utilize and modify the typefaces will define your design style (so eventually, I will be able to see you in your work). It is not by the expressive display fonts, but the plain texts for the contents and how you arrange the main information accordingly. 
 
@@ -84,9 +88,9 @@ I may stop here; but there is one more thing I would like to explain -- it is no
 
 ### Depth perception
 
-In the topic of pre-attentive attribute, we learned how something can be distinguished (or pop out) from the others by color, shape, and orientation. [for a recap, optional reading, ch. 3 visual thinking for design by C. Ware](CCLE). 
+In the topic of pre-attentive attribute, we learned how something can be distinguished (or pop out) from the others by color, shape, and orientation. [for a recap, optional reading02-04, ch. 3 visual thinking for design by C. Ware] (CCLE). 
 
-The depth cues are the environmental information that helps us use to judge distances (towards-away) from our particular viewpoint. [reading: ch. 5 visual thinking for design] 
+The depth cues are the environmental information that helps us use to judge distances (towards-away) from our particular viewpoint. [reading02-05: ch. 5 visual thinking for design] 
 
 There are several depth cues we refer to:
 
