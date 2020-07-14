@@ -4,6 +4,8 @@ Agenda: Typographic influence
 2. Psychological studies
 3. Depth perception
 
+assignment04
+
 ---
 
 ## Design guideline for typography
@@ -139,7 +141,7 @@ The example of invitation card with only typographic variations:
 
 ---
 
-References will be offered here.
+References will be listed here.
 
 - Alter & Oppenhinger(2008). Effects of fluency on psychological distance and mental construal. Psychological Science, 19(2), p.161-167
 - Henderson, Giese, & Cote,(2004). Impression management using typeface design. Journal of Marketing, 68(4), 60-72
