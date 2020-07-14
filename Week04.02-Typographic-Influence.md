@@ -15,7 +15,7 @@ What was your reflection about the typography design?
 
 My first font design was in 1995, my 2D graphic design class - we drew the outline of the typefaces on the A2 size grid paper and filled in with Gouache paint by very thin brush. We used a 1mm Rotring pen and mechanical drawing equipment -- there were a digital tool (Corel draw) but it was nothing but manual vector drawing so there was a technician to convert the drawing into a file - then, we had to decide the spacing like proofreading (with a red pen marking). It took a long time to finish the draft design roughly a semester. But it is still doable by comparing with the situation that testing type/typeface in a (metal) type. It would have taken a year to just make the typeset as you could watch in the Gutenberg project video. We can do it now, from draft sketch to print it out for testing about an hour (if we have the solid idea of the look&feel of typeface). It is really amazing how technology supports the publication processing and encourage individuals to dream of a personal publication. Only the idea of design matter. 
 
-The cost of industrial/professional fonts were pretty expensive -- as you probably check with some fonts with a full license when you searched for the name of the font. But luckily now, plenty of digital fonts come with the graphic authoring tool (ex. thank you adobe). Also, it was a bit of issue that internet browser, which supposed to show the contents as the designer planned -- because the fonts are heavy in terms of memory size, the design with the typefaces was not be able to transferred through the webpage. Therefore, the old version of browser used the system fonts (the fonts provided by the OS) by replacing the fonts with the font-family (in your browser setting you can still see that if there is no font found as the name described in css, it will look for the font family, like serif and show the default serif font of your browser). It was the concept behind of web-safe font -- people wanted to make sure that several specific fonts were offered across the OS system. The list you could see here https://web.mit.edu/jmorzins/www/fonts.html has the 16 fonts you can safely assume that any computer would show as you intended.
+The cost of industrial/professional fonts were pretty expensive -- as you probably check with some fonts with a full license when you searched for the name of the font. But luckily now, plenty of digital fonts come with the graphic authoring tool (thank you adobe!). Also, it was a bit of issue that internet browser, which supposed to show the contents as the designer planned -- because the fonts are heavy in terms of memory size, the design with the typefaces was not be able to transferred through the webpage. Therefore, the old version of browser used the system fonts (the fonts provided by the OS) by replacing the fonts with the font-family (in your browser setting you can still see that if there is no font found as the name described in css, it will look for the font family, like serif and show the default serif font of your browser). It was the concept behind of web-safe font -- people wanted to make sure that several specific fonts were offered across the OS system. The list you could see here https://web.mit.edu/jmorzins/www/fonts.html has the 16 fonts you can safely assume that any computer would show as you intended. 
 
 [list of web-safe fonts]
 
@@ -27,7 +27,7 @@ If you want to try a free (amateur work) fonts - you may want to lookup this sit
 
 [image of dafont.com]
 
-And if you have your own font design, you can convert it to web font and use in your web project. (refer to the part1, activity02)
+And if you have your own font design, you can convert it to web font and use in your web project. (refer to the part1: activity02)
 
 In sum, it seems that we have plenty option of fonts. Then, should we be happy?
 
@@ -37,13 +37,21 @@ In sum, it seems that we have plenty option of fonts. Then, should we be happy?
 
 Unfortunately, typeface you choose does influence the reader's perception and understanding of the meaning. 
 
-In visual communication, typography is considered an influential design element in how people perceive a message [Swan, C. (1991). Language and Typography]. For example, identical messaged can be perceived as exhibiting more dominance and confidence when it presented in a large size, bold font and with narrow space between letters (i.e., kerning); the identical words in different typefaces can be interpreted as having different meanings [1]. More often than not, however, the typographic look and feel of messages doesn’t seem to support meaning. When the messages look less professional but deliver the professional messages, it confuses readers – for example, when scientists used Comic Sans in the Microsoft PowerPointTM presentation for the announcement about the new particle which was related with the Nobel Prize in Physics, people felt that the choice of typeface was impropriate comparing to the importance of the scientific finding (i.e., Higgs Boson discovery presentation by CERN [55]). 
+In visual communication, typography is considered an influential design element in how people perceive a message [Swan, C. (1991). Language and Typography]. For example, identical messaged can be perceived as exhibiting more dominance and confidence when it presented in a large size, bold font and with narrow space between letters (i.e., kerning); 
+the identical words in different typefaces can be interpreted as having different meanings [Alter & Oppenhinger(2008). Effects of fluency on psychological distance and mental construal. Psychological Science, 19(2), p.161-167]. 
 
-Previous research (e.g., [13, 27]) reported the positive effect of the perceived cuteness on perceived trustworthiness, but the findings reveal several limitations. 1) Most cuteness studies are specified with human (or anthropomorphic) faces and a few explore the cuteness of objects; 2) The typeface studies provide little empirical evidence. Few communication studies have examined the interaction between the meaning and the appearance of a message in typography with neotenic cues (i.e., cute typefaces). Thus, the current study investigates an attitude change when the cute typefaces are congruent or incongruent with the meaning of message.
+When the messages look less professional but deliver the professional messages, it confuses readers – for example, when scientists used Comic Sans for the announcement about the new particle which was related with the Nobel Prize in Physics, people felt that the choice of typeface was impropriate comparing to the importance of the scientific finding - [Higgs Boson discovery presentation by CERN](http://www.theverge.com/2012/7/4/3136652/cern-scientists-comic-sans-higgs-boson). 
+
+Typographic choice can influence the perceived meaning of a message. Researchers found that the typeface contributes to a better impression of job applicant’s resume [Henderson, Giese, & Cote,(2004). Impression management using typeface design. Journal of Marketing, 68(4), 60-72] & [Penrose (1984). A discrepancy analysis of the job-getting process and a study of résumé techniques. Journal of Business Communication, 21(3), 5-15]. 
+
+Also, typography influences the perception of a brand and memorability of an advertisement [Childers & Jass (2002), Doyle & Bottomley (2006)]. Identical city names(ex. New York) were perceived differently when they were presented in different(legible vs. illegible) typefaces, while identical sentences were rated more believable than others were when there were typographic changes [Alter & Oppenhinger]. 
+
+Therefore, the typographic influence on the adherence to a message reveals that our visual perception can serve in a more fundamental level of information processing than has been thus far understood. Typography can serve as the initial constructor of meaning, rather than merely the surface level (“window dressing”) of presentation. Since the visual element is easily accessible before we scrutinize the source quality, our best heuristics for deciding if the message on a website is trustworthy seems to rely on the typography on the screen.  When the typeface looks less trustworthy, the message could be evaluated as less trustworthy, as if the source was lacking in credibility[Wathern & Burkell (2002)]. 
+
+This typographic influence on message judgment involves the interaction between the appearance of typefaces and the meaning of the message. People may judge the message if the visual cues of typefaces fit the meaning of the message, if the typefaces are congruent with the meaning of the message. Congruence heuristics refers to a way of thinking in which people favor information that matches their assumptive frame of reference. The result is congruence bias [Baron, Beattie, & Hershey (1988)]. People deem something pleasant when it satisfies their congruence bias; the new information can be processed more fluently or efficiently [Reber, Schwarz, & Winkielman(2004)]. The congruence bias will strengthen the confidence of an individual’s judgment. 
 
 
----
-
+--
 Demo:
 
 - How to find the proper font style
@@ -66,3 +74,6 @@ d) inauguration (or grand opening)
 - dimensions of the invitation = 4:6 (inch), your choice of direction either vertical or horizontal (but keep the direction same across your variations)
 
 ---
+references:
+
+
