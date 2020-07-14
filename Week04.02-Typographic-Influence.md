@@ -3,12 +3,14 @@ Agenda: Typographic influence
 1. Font in digital age
 2. Psychological studies
 3. Depth perception
-4. Vector graphics, shape operation
+4. (optional) Vector graphics, shape operation
 5. Toward a grid system
 
 ---
 
-### Design guideline for typography
+## Design guideline for typography
+
+### Font in digital age
 
 What was your reflection about the typography design? 
 
@@ -20,11 +22,11 @@ The cost of industrial/professional fonts were pretty expensive -- as you probab
 
 The web-technology has been fast evolving and now people developed the technique to reduce the font size dramatically so the font design can be offered as a part of style sheet (CSS) or downloaded ahead to be used to display the web contents. Quite amazing job has been done in terms of web font styling through Google fonts. If you visit fonts.google.com you can find various good quality fonts that can be used for the web design as well as the fonts for your system. It is a very well-designed and easy-to use font tool -- you can test your word or paragraph to check the overall look&feel and legibility/readability. 
 
-[image of fonts.google.com]
+[image of http://fonts.google.com]
 
 If you want to try a free (amateur work) fonts - you may want to lookup this site for inspiration. dafont.com -- You can find fancy Christmas fonts. Most of the fonts are free in personal use (and works great as far as I experience) but it is your risk if the fonts have some deficits. 
 
-[image of dafont.com]
+[image of http://dafont.com]
 
 And if you have your own font design, you can convert it to web font and use in your web project. (refer to the part1: activity02)
 
@@ -62,6 +64,23 @@ Ironically, when we design something, we want to do our best to apply the elemen
 When we talk about the type design and typography, people often refer to [Crystal Goblet by Beatrice Warde](https://static1.squarespace.com/static/50765d99e4b0de5e53f56de4/t/5ea224024eb337223920d72f/1587684354371/the-crystal-goblet.pdf). Please read this short chapter.
 
 ---
+
+Now your question would be, what are the basic fonts I need to know to good to use. Introducing typefaces is literally a history -- so my introduction would be limited (so I won't do it). But to help you to start your exploration, here are some fonts many (graphic) designers can recognize. These are the fonts appearing on the inner cover of the book "Thinking with type" by Ellen Lupton. 
+
+[image of fonts -1]
+[image of fonts -2]
+
+But these are once-yale-graphic-professor Ellen Lupton's collection. Here is a reading from ["Just my type" by Simon Garfield](#) that introduce you the survey in 2007 by Cahalan about 1) the the most used fonts, 2) the fonts that are believed to be most visible, and 3) the least liked fonts. So you can see the tastes/evaluation of some of the graphic designers at that time. 
+
+The best practical guide how to choose typography sets, which I found so far, from this reading from ["The elements of typographic style" by Robert Bringhurst](#) -- it is good to consider the historical background of the typefaces. For example, according to Bringhurst, the most widely available typefaces like Baskerville, Helvetica, Palatino, or Times New Roman, they have their own strong personality and history, so they won't go with each other. So, you would better choose only one out of them. 
+
+Eventually, you will have your own collection of typefaces. That selection and how you utilize and modify the typefaces will define your design style (so eventually, I will be able to see you in your work). It is not by the expressive display fonts, but the plain texts for the contents and how you arrange the main information accordingly. 
+
+
+### Depth perception
+
+
+
 Demo:
 
 - How to find the proper font style
