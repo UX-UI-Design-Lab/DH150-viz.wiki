@@ -120,8 +120,13 @@ d) inauguration (or grand opening)
 - Suppose that you host the event listed above. Design an invitation for your guest. 
 - Choose the message (ex. "happy birthday") and information (ex. where/when)
 - No representative images should be used but only typographic variation / Use at least two styles of typefaces in one invitation - one for the main message (heading, title) and the other for the detailed information (when/where and details of the event). 
-- per each event invitation, show four variations with Sans-serif, Serif, cursive/script/display. (4x4 = 16 invitation cards)
-- dimensions of the invitation = 4:6 (inch), your choice of direction either vertical or horizontal (but keep the direction same across your variations)
+- Show four variations with Sans-serif, Serif, Cursive/script/display. (4x4 = 16 invitation cards -- if you want you can mix, but in total of four variation of birthday card for example, I would like to see at least one sans-serif, one serif, one cursive or similar)
+- The dimensions of the invitation = 4:6 (ex. inch, but your choice -- make it big enough to support the high-resolution printing), your choice of direction either vertical or horizontal (but keep the direction same across your variations)
+
+The example of invitation card with only typographic variation:
+
+[image- 10th birthday card design]
+[image- graduation party card design]
 
 ---
 
