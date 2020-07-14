@@ -76,6 +76,9 @@ The best practical guide how to choose typography sets, which I found so far, fr
 
 Eventually, you will have your own collection of typefaces. That selection and how you utilize and modify the typefaces will define your design style (so eventually, I will be able to see you in your work). It is not by the expressive display fonts, but the plain texts for the contents and how you arrange the main information accordingly. 
 
+I may stop here; but there is one more thing I would like to explain -- it is not purely about typography but the general rule how we perceive the background -- or depth out of 2-dim surface. It is a technique you can make your shape visually come front or push the background back. That means, even without the splendid decoration subtle cues can make your main information more easily noticeable. 
+
+----
 
 ### Depth perception
 
