@@ -25,12 +25,14 @@ The cost of industrial/professional fonts were pretty expensive -- as you probab
 
 The web-technology has been fast evolving and now people developed the technique to reduce the font size dramatically so the font design can be offered as a part of style sheet (CSS) or downloaded ahead to be used to display the web contents. Quite amazing job has been done in terms of web font styling through Google fonts. If you visit fonts.google.com you can find various good quality fonts that can be used for the web design as well as the fonts for your system. It is a very well-designed and easy-to use font tool -- you can test your word or paragraph to check the overall look&feel and legibility/readability. 
 
-[image of http://fonts.google.com ]
+###### [image of http://fonts.google.com ]
+
 <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/GoogleFonts.png" width="500px">
 
 If you want to try a free (amateur work) fonts - you may want to lookup this site for inspiration. dafont.com -- You can find fancy Christmas fonts. Most of the fonts are free in personal use (and works great as far as I experience) but it is your risk if the fonts have some deficits. 
 
-[image of http://dafont.com ]
+###### [image of http://dafont.com ]
+
 <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/dafont.png" width="500px">
 
 And if you have your own font design, you can convert it to web font and use in your web project. (refer to the part1: activity02)
@@ -129,7 +131,7 @@ d) inauguration (or grand opening)
 - Show four variations with Sans-serif, Serif, Cursive/script/display. (4x4 = 16 invitation cards -- if you want you can mix, but in total of four variation of birthday card for example, I would like to see at least one sans-serif, one serif, one cursive or similar)
 - The dimensions of the invitation = 4:6 (ex. inch, but your choice -- make it big enough to support the high-resolution printing), your choice of direction either vertical or horizontal (but keep the direction same across your variations)
 
-The example of invitation card with only typographic variation:
+The example of invitation card with only typographic variations:
 
 [image- 10th birthday card design]
 [image- graduation party card design]
