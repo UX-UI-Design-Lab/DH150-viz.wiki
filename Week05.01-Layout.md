@@ -151,11 +151,15 @@ Interesting rule most frequently used in art and photography is the rule of the 
 <td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex01.jpg" width="400px"> </td>
 <td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex01-grid.jpg" width="400px"> </td>
 </tr>
+<tr>
+<td> <img src="https://1.api.artsmia.org/800/99534.jpg" width="400px"> </td>
+<td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex02-grid.jpg" width="400px"> </td>
+</tr>
+</table>
+
+###### Image from [James Dean in New York, LIFE magazine, March 7, 1955](https://time.com/3490132/beautiful-enigma-life-with-james-dean/), [The Mahatma, 1946, in LIFE magazine, by Margaret Bourke-White 1946](http://content.time.com/time/photogallery/0,29307,1858220_1796775,00.html)
 
 
-###### Image from [LIFE magazine, March 7, 1955](https://time.com/3490132/beautiful-enigma-life-with-james-dean/)
-
-https://api.time.com/wp-content/uploads/2011/11/life_75_ike_fenton.jpg
 
 
 
