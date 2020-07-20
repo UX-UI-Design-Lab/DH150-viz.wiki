@@ -62,7 +62,7 @@ We intuitively know/see that  the circle is off the center and close to the wall
 
 The modern design history usually starts from Art and Crafts Movement - a reaction to the industrial revolution, mass production of "overly decorative and often poorly designed" products in the Victorian era. William Morris who led the movement was a socialist/Marxist who supported the idea that "the separation of the intellectual act of design from the manual act of physical creation was both socially and aesthetically damaging" (John Ruskin). William Morris's workshop showed that mass production can be beautiful -- well-crafted forms of simplicity and a new use of asymmetrical design. (further reading: https://www.theguardian.com/artanddesign/jonathanjonesblog/2016/mar/24/william-morris-google-doodle-socialist)
 
-In layout and typography, the examples includes Aubrey Beardsley's yellow book (https://www.tate.org.uk/art/artworks/beardsley-cover-design-for-the-yellow-book-vol-i-n04171) and typefaces like Copperplate Gothic and Franklin Gothic. 
+In layout and typography, the examples includes Aubrey Beardsley's yellow book (https://www.tate.org.uk/art/artworks/beardsley-cover-design-for-the-yellow-book-vol-i-n04171) and typefaces like Copperplate Gothic and Franklin Gothic. (more than 100 years old but still in use)
 
 <table>
 <tr>
@@ -72,27 +72,28 @@ In layout and typography, the examples includes Aubrey Beardsley's yellow book (
 </table>
 
 
-Another influencer of the modern layout comes form visual expression in "concrete" poetry -- such as Apollinaire's calligram and Cummings'. 
+Another influencer of the modern layout comes form visual expression in "concrete" poetry -- such as [Apollinaire's calligram](http://writing.upenn.edu/library/Apollinaire_Calligrammes.html) and Cummings'. 
 
-http://writing.upenn.edu/library/Apollinaire_Calligrammes.html
-
-https://qwiklit.files.wordpress.com/2014/05/f33b2-grasshopper255b1255d.png?w=550&zoom=2
+<table>
+<tr>
+<td> <img src="https://qwiklit.files.wordpress.com/2014/05/f33b2-grasshopper255b1255d.png?w=550&zoom=2" width="300px"></td>
+<td> <img src="https://miro.medium.com/max/696/1*KByGbQ7C7XwUr7e-KxothQ.png" width="300px"></td>
+</tr>
+</table>
 
 During the First World War, the graphic design reflects a desire for political and social changes -- used bold composition of color, shape, and typography. The examples include De Stijl, Russian Constructivism and Dada.
 
-https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg
+<table>
+<tr>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg" width="300px"></td>
+</tr>
+</table>
 
 https://youtu.be/-MMwGkUioFQ
 
 https://www.artsy.net/artwork/alexander-rodchenko-books-please-in-all-branches-of-knowledge
 
 https://www.artsy.net/article/artsy-editorial-100-years-on-why-dada-still-matters
-
-
-
-
-
- 
 
 
 
