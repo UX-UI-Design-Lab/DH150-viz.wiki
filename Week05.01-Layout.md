@@ -221,7 +221,9 @@ step04: repeat step01-03 with another type of grid system than you found.
 
 ---
 
-Next, we will practice more of the proportional experiment in PartII.
+Next, we will practice more of the proportional experiment on layout in PartII.
+
+---
 
 Reference/ Image credits:
 
