@@ -2,7 +2,7 @@ Agenda [practice]
 
 6. proportion, chromatic scale, golden ratio/ Fibonacci numbers, activity04: chromatic scale
 7. web design layout: Z and F
-8. 3x4 grid, 960 gs, and Designing Programmes by Karl Gerstner
+8. 3x4 grid, 960 gs 
 9. [advanced] responsive design, understanding of viewports and @media rule, flex
 10. [advanced] cultural factors - horizontal line
 
@@ -16,3 +16,31 @@ assignment04: It's all news to me
 - the texts should be legible/readable with proper font-sizes and spacing
 - margin and gutter should be clear
 - utilize negative spaces (= don't need to fill out all modules)
+
+---
+
+### proportion: chromatic scale, 
+
+activity04: chromatic scale
+
+---
+### web design layout: Z and F
+
+---
+
+### 3x4 grid, 960 gs 
+
+
+---
+Activity05: clean up your layout of assignment01-04, Have a clear grid system 
+
+---
+
+### [advanced] responsive design, understanding of viewports and @media rule, flex
+
+---
+
+### [advanced] cultural factors - horizontal line
+
+
+---
