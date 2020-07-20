@@ -30,8 +30,13 @@ Music is also bout the proportions -- the musical interval (below) is about the 
 
 ![music interval](https://cdn.britannica.com/s:700x500/22/99122-004-6D950368/intervals-C.jpg)
 
+You can listen how each interval sounds like (click the speaker icon): https://en.wikipedia.org/wiki/Interval_(music) -- some interval you may feel comfortable, some interval you feel it a bit jazzy (feeling like in need of moving toward something, like diminish_7th or augmented_6th). In the visual system, you would feel that way.
+
 So, you can easily match the musical harmony into the visual proportion, such that 1:1 is square and unison. The fifth (the perfect interval) for the page proportion 2:3 (== remember the rule of thirds? :) which has been the favorite page shape of the European Middle Ages, for example. 
 
+Therefore, some artists and musicians and mathematicians, have been shared a common interest in proportion -- some combination sounds/looks harmonious (at the moment) or create a tension for dynamics. It can be the relationship between multiple components (notes) or shape/sound vs. empty_space (silence). Some people see the colors in that way -- old philosophers see the geometric shapes in that way. So, the chromatic scale means colors and also musical scale. 
+
+If you feel it intriguing, and haven't check the PBS video (the great math mystery), please check it out. 
 
 
 
