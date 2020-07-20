@@ -85,11 +85,14 @@ During the First World War, the graphic design reflects a desire for political a
 
 <table>
 <tr>
-<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg" width="300px"></td>
-<td> <img src="http://cdn2.all-art.org/art_20th_century/cubism/rodchenko/16.jpg" width="300px"></td>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg" height="400px"></td>
+<td> <img src="http://cdn2.all-art.org/art_20th_century/cubism/rodchenko/16.jpg" height="400px"></td>
 </tr>
+</table>
+
+<table>
 <tr>
-<td> <img src="https://d7hftxdivxxvm.cloudfront.net/?resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FDcM9Ss5OjaLHk7EsN_LTVw%252Fdada.jpg&width=1200&quality=80" width="600px"></td>
+<td> <img src="https://d7hftxdivxxvm.cloudfront.net/?resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FDcM9Ss5OjaLHk7EsN_LTVw%252Fdada.jpg&width=1200&quality=80" height="400px"></td>
 </tr>
 </table>
 
