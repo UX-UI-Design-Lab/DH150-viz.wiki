@@ -96,13 +96,27 @@ During the First World War, the graphic design reflects a desire for political a
 </tr>
 </table>
 
+Under such a historical background, Bauhaus in Weimar Germany (1919) was formed based on the value of the liberal and modernist perspective. Constructivist Moholy-Nagy and De Stijl's founder Theo van Doesburg were joined the school to teach an experimental approach to asymmetrical compositions and photomontage. 
 
+[images of Bauhaus work]
 
+The Bauhaus's exhibition influenced Jan Tschichold to setup his minimal aesthetic for typography and grid layout (New typography, 1928) -- and Beatrice Ward's essay on typography ("Crystal Goblet", 1930). When the Bauhaus in Germany was forced to close, the teachers moved to Switzerland, Britain, and the USA and spread the Bauhaus's modernist approach. Known as the "International typographic style" -- Otl Aicher, Josef Muller-Brockmann, Massimo Vignelli and Paul Rand. 
 
+<table>
+<tr>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Otl-aicher-severin-siedler.jpg"></td>
+</tr>
+<tr>
+<td> <img src="https://i1.wp.com/www.grapheine.com/wp-content/uploads/2013/03/brockamnn-beethoven-brahms-strauss-poster.jpg"> </td>
+</tr>
+<tr>
+<td> <img src="https://www.knoll.com/nkdc/images/inspiration/INSP-Louve-by-Vignelli.jpg"> </td>
+<tr>
+<td> <img src="https://i0.wp.com/www.grapheine.com/wp-content/uploads/paul-rand-carte-visite-ibm.jpg" height="400px"></td>
+</tr>
+</table>
 
-There are some rules of finding the balancing point in Art -- learning from the experience of many artists and designers' trial and errors. 
-
-
+I will stop here for the historical review before we get to post-modern and deconstruction (rule breaker), because I think one needs to master the rule first to break. 
 
 ### principles of composition
 
