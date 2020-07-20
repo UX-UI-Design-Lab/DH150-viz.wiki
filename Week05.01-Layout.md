@@ -223,3 +223,28 @@ step04: repeat step01-03 with another type of grid system than you found.
 
 Next, we will practice more of the proportional experiment in PartII.
 
+Reference/ Image credits:
+
+https://en.wikipedia.org/wiki/Grotesque
+
+https://en.wikipedia.org/wiki/Arts_and_Crafts_movement#William_Morris
+
+https://medium.com/@lauriehilger/words-as-art-520c4abc4380
+
+http://writing.upenn.edu/library/Apollinaire_Calligrammes.html
+
+https://qwiklit.com/2014/05/27/10-poems-that-look-like-what-they-mean/comment-page-1/
+
+http://www.all-art.org/art_20th_century/rodchenko1.html
+
+https://www.moma.org/artists/4975#works
+
+[Graphic Design Pioneer—Alexander Rodchenko Russian Constructivist, YouTube video 18 min](https://www.youtube.com/watch?v=-MMwGkUioFQ)
+
+https://www.artsy.net/article/artsy-editorial-100-years-on-why-dada-still-matters
+
+https://www.grapheine.com/en/history-of-graphic-design/paul-rand-everything-is-design
+
+https://www.paulrand.design/work/
+
+
