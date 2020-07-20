@@ -165,16 +165,37 @@ Activity02: Practice the rule of thirds
 
 Could you make your photo look good in layout?
 
-step1: take a picture of something/someone - asymmetrically
-step2: examine the layout -- do you place the significant visuals in the third grid line?
-step3: could you crop the picture to satisfy the rule of thirds? describe what you find different when you apply the rule of thrids.
-step4: Try with at least three pictures -- share that before and after photos via google slide
+- step1: take a picture of something/someone - asymmetrically
+- step2: examine the layout -- do you place the significant visuals in the third grid line?
+- step3: could you crop the picture to satisfy the rule of thirds? describe what you find different when you apply the rule of thirds.
+- step4: Try with at least three pictures -- share that before and after photos via google slide
+
+I don't think you will need another example for this activity. *The photo should your own work, not from internet.* 
+
+When you get accustomed to that rule, you will naturally/ (un)continuously apply that layout whenever you take a picture.
+
+>> Note: In Photoshop crop feature, there is a grid option for the rule of thirds (and other golden ratio as well). 
+
+The secret of this rule of thirds is nothing but the proportion -- we like 2:3 ratio. It is a ratio we are exposed frequently in the nature, about every organism that grows -- the numbers called Fibonacci sequence. 
+
+https://cosmolearning.org/documentaries/great-math-mystery/1/
+
+For example, this "golden canon" by J. Tischichold shows how you can divide the space into 2:3 and place the text (in red). The width of one page is equal to the height of the red textbox. 
+
+![page construction by J. Tschichold](http://www.artsandjustice.org/wp-content/uploads/van_der_graff.png)
+
 
 
 ---
+
 ### anatomy of a grid // modular system 
 
-- basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
+
+
+- basic terms of margin, column, module, flowline, gutter, 
+
+
+activity03: collect grid examples
 
 
 ---
