@@ -178,7 +178,7 @@ When you get accustomed to that rule, you will naturally/ (un)continuously apply
 
 The secret of this rule of thirds is nothing but the proportion -- we like 2:3 ratio. It is a ratio we are exposed frequently in the nature, about every organism that grows -- the numbers called Fibonacci sequence. 
 
-To learn more about Fibonacci sequence, check this video: https://cosmolearning.org/documentaries/great-math-mystery/1/
+To learn more about Fibonacci sequence, check this video (The great math mystery, by PBS): https://cosmolearning.org/documentaries/great-math-mystery/1/
 
 For example, this "golden canon" by J. Tischichold shows how you can divide the space into 2:3 and place the text (in red). The width of one page is equal to the height of the red textbox. 
 
@@ -202,9 +202,23 @@ If you have one column, you need can put the contents in the one text box -- and
 
 ![1-column](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_2.gif)
 
+You can divide the space into 2, 3, 4, 5, or 6 columns. you can also combine columns like 2:3 in 5 columns.
+
+![multi-column](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_5.gif)
+
+In 1950-60, swiss graphic designers like Gerstner, Ruder, and Müller-Brockmann, developed and used the grid system by adding horizontal divisions. (If you remember the interview with David Carson about breaking the system -- he meant this modular system)
+
+![modular design](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_8.gif)
+
+This is Karl Gerstner's modular system -- it may look complicated but nothing but an overlapped 1-6 module system:
+
+![Gerstner's module](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_7.gif)
 
 
-- basic terms of margin, column, module, flowline, gutter, 
+
+#### basic terms of Grid: margin, column, module, flowline, gutter.
+
+ 
 
 
 activity03: collect grid examples
