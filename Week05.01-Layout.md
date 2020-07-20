@@ -214,7 +214,9 @@ This is Karl Gerstner's modular system -- it may look complicated but nothing bu
 
 ![Gerstner's module](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_7.gif)
 
-##### image from Gerstner's Designing Programmes, this blog explains well https://medium.com/svilenk/what-i-learned-from-the-2-000-elusive-design-book-designing-programmes-f518faefcf4b
+##### image from Gerstner's Designing Programmes
+
+Can you see the modular system, like how to arrange 6 modules, 5-, 4-, 3-, 2-, 1- module with this system? If not, please check this blog [What I learned from the $2,000 elusive design book “Designing Programmes”](https://medium.com/svilenk/what-i-learned-from-the-2-000-elusive-design-book-designing-programmes-f518faefcf4b)
 
 
 #### basic terms of Grid
