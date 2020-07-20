@@ -142,9 +142,9 @@ Layout is the relationship between the foreground and background. We call the fo
 
 ---
 
-### Rule of the third
+### Rule of thirds
 
-Interesting rule most frequently used in art and photography is the rule of the third. When you place the element of focus in the place of the third, overall layout looks good. Here are [some examples](https://drive.google.com/file/d/1THXxUhLpVSqLT2o7Uec72etFxEwD1UOG/view?usp=sharing):
+Interesting rule most frequently used in art and photography is the rule of the third (or the rule of thirds). When you place the element of focus in the place of the third, overall layout looks good. Here are [some examples](https://drive.google.com/file/d/1THXxUhLpVSqLT2o7Uec72etFxEwD1UOG/view?usp=sharing):
 
 <table>
 <tr>
@@ -152,18 +152,24 @@ Interesting rule most frequently used in art and photography is the rule of the 
 <td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex01-grid.jpg" width="400px"> </td>
 </tr>
 <tr>
-<td> <img src="https://1.api.artsmia.org/800/99534.jpg" width="400px"> </td>
+<td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex02.jpg" width="400px"> </td>
 <td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex02-grid.jpg" width="400px"> </td>
 </tr>
 </table>
 
-###### Image from [James Dean in New York, LIFE magazine, March 7, 1955](https://time.com/3490132/beautiful-enigma-life-with-james-dean/), [The Mahatma, 1946, in LIFE magazine, by Margaret Bourke-White 1946](http://content.time.com/time/photogallery/0,29307,1858220_1796775,00.html)
+###### Image from [James Dean in New York, 1955, LIFE magazine](https://time.com/3490132/beautiful-enigma-life-with-james-dean/) + [The Mahatma, 1946, LIFE magazine, by Margaret Bourke-White](http://content.time.com/time/photogallery/0,29307,1858220_1796775,00.html)
 
+---
 
+Activity02: Practice the rule of thirds
 
+Could you make your photo look good in layout?
 
+step1: take a picture of something/someone - asymmetrically
+step2: examine the layout -- do you place the significant visuals in the third grid line?
+step3: could you crop the picture to satisfy the rule of thirds? describe what you find different when you apply the rule of thrids.
+step4: Try with at least three pictures -- share that before and after photos via google slide
 
-activity02: analyze the photos, cropping the photo
 
 ---
 ### anatomy of a grid // modular system 
