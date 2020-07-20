@@ -178,17 +178,29 @@ When you get accustomed to that rule, you will naturally/ (un)continuously apply
 
 The secret of this rule of thirds is nothing but the proportion -- we like 2:3 ratio. It is a ratio we are exposed frequently in the nature, about every organism that grows -- the numbers called Fibonacci sequence. 
 
-https://cosmolearning.org/documentaries/great-math-mystery/1/
+To learn more about Fibonacci sequence, check this video: https://cosmolearning.org/documentaries/great-math-mystery/1/
 
 For example, this "golden canon" by J. Tischichold shows how you can divide the space into 2:3 and place the text (in red). The width of one page is equal to the height of the red textbox. 
 
 ![page construction by J. Tschichold](http://www.artsandjustice.org/wp-content/uploads/van_der_graff.png)
+
+###### Image from http://www.artsandjustice.org/wp-content/uploads/van_der_graff.png
+
+And the ratio you can find in the neighboring Fibonacci sequence (when the numbers get big) is approaching 1:1.618 == which what people call "Golden ratio." Especially the paper production, the ratio between width and height in ISO system is following this golden ratio. 
+
+![paper size, ISO](https://imgs.xkcd.com/comics/iso_paper_size_golden_spiral_2x.png)
+
+###### Image from https://imgs.xkcd.com/comics/iso_paper_size_golden_spiral_2x.png
 
 
 
 ---
 
 ### anatomy of a grid // modular system 
+
+If you have one column, you need can put the contents in the one text box -- and apply proper margin (space from the edge). Here is recommended margin size:
+
+![1-column](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_2.gif)
 
 
 
