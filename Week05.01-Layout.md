@@ -219,7 +219,7 @@ This is Karl Gerstner's modular system -- it may look complicated but nothing bu
 
 #### basic terms of Grid
 
-![anatomy of grid](https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex02.jpg)
+![anatomy of grid](https://ux-ui-design-lab.github.io/DH150-viz/images/Modular-grid.jpg)
  
 Please get familiar with the term of each part of grid system: margin, column, module, flowline, and gutter.
 
