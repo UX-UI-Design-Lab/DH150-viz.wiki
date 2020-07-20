@@ -6,28 +6,8 @@ Agenda [theory]
 5. anatomy of a grid // modular system - basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
 
 ---
-Agenda [practice]
 
-6. proportion, chromatic scale, golden ratio/ Fibonacci numbers, activity04: chromatic scale
-7. web design layout: Z and F
-8. 3x4 grid, 960 gs, and Designing Programmes by Karl Gerstner
-9. [advanced] responsive design, understanding of viewports and @media rule, flex
-10. [advanced] cultural factors - horizontal line
-
-Activity05: clean up your layout of assignment01-04, Have a clear grid system 
-
----
-assignment04: It's all news to me
-- arrange your current life with the relevant text/audio/video news or medias into one page layout
-- keep basic 3x4 grid system, pick one layout you want to test for desktop out of 892 variations (http://www.dubberly.com/wp-content/uploads/2011/03/3x4variations-poster.pdf)
-- wireframe, put link/put contents, show the partition when mouse hovered
-- the texts should be legible/readable with proper font-sizes and spacing
-- margin and gutter should be clear
-- utilize negative spaces (= don't need to fill out all modules)
-
----
-
-Reflection: typographic variation
+Activity01 - Reflection: typographic variation
 What did you learn the process of invitation design, I would like to pick "funeral" invitation and have your thoughts. It is an event you may not have experienced for the design topic - what was your approach like, how did you start sketch? How did you get an idea and decide the message and the tone of message, color scheme, and most importantly how did you decide typography (typeface, size, alignment, spacing, etc)?
  
 I recall that during the process of funeral invitation and handout, it was challenging not to be too emotional, but showing positive sides. What people may know or didn't know about the person in memory and help them to say goodbye to someone. It is also not easy to communicate with the family who want something more or less (like dealing with mother-in-law in wedding invitation design - do you remember that interview in Helvetica?). I want to hear from you how you dealt with your choice of typography to neutralize/ control/ or express the specific event. 
