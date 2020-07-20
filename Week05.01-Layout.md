@@ -214,11 +214,14 @@ This is Karl Gerstner's modular system -- it may look complicated but nothing bu
 
 ![Gerstner's module](http://thinkingwithtype.com/images/Thinking_with_Type_Grid_7.gif)
 
+##### image from Gerstner's Designing Programmes, this blog explains well https://medium.com/svilenk/what-i-learned-from-the-2-000-elusive-design-book-designing-programmes-f518faefcf4b
 
 
-#### basic terms of Grid: margin, column, module, flowline, gutter.
+#### basic terms of Grid
 
+![anatomy of grid](https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex02.jpg)
  
+Please get familiar with the term of each part of grid system: margin, column, module, flowline, and gutter.
 
 
 activity03: collect grid examples
