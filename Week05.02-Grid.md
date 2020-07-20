@@ -1,6 +1,6 @@
 Agenda [practice]
 
-6. proportion, chromatic scale, golden ratio/ Fibonacci numbers, activity04: chromatic scale
+6. Proportion: chromatic scale, golden ratio/ Fibonacci numbers, activity04: chromatic scale
 7. web design layout: Z and F
 8. 3x4 grid, 960 gs 
 9. [advanced] responsive design, understanding of viewports and @media rule, flex
@@ -19,12 +19,36 @@ assignment04: It's all news to me
 
 ---
 
-### proportion: chromatic scale, 
+### Proportion: Chromatic scale
+ 
+> The Grid breaks space or time into regular units. ... Typographic grids are all about control. ... Designed ini response to the internal pressures of content (text image, data) and the outer edge or frame (page, screen, window), an effective grid is not a rigid formula but a flexible and resilient structure, a skeleton that moves in concert with the muscular mass of information. 
+> Until the twentieth century, grids served as frames for fields of text. The margins of a classical book page create a pristine barrier around a flush, solid block of text. ... Typography is, by and large, an art of framing, ... Designers focus much of their energy on margins, edges, and empty spaces, elements that oscillate between present and absent, visible and invisible. (Grid from Thinking with Type, p. 112, 115)
 
-activity04: chromatic scale
+> Scribes and typographers, like architects, have been shaping visual spaces for thousands of years. Certain proportions keep recurring in their work because they please the eye and the mind, just as certain sizes keep recurring because they are comfortable to the hand. Many of these proportions are inherent in simple geometric figures - equilateral triangle, square, regular pentagon, hexagon and octagon. And these proportions not only seem to please human beings in many different centuries and countries, they are also prominent in nature far beyond the human realm. They occur in the structure of molecules, mineral crystals, soap bubbles, flowers, as well as books and temples, manuscripts and mosques.  (Shaping the page from The Elements of Typographic Style, p. 145)
+
+Music is also bout the proportions -- the musical interval (below) is about the proportion. When you play string music, the same length of the string will have unison (1:1), the half length will make the sound one octave up (1: 1/2 = 2:1). 
+
+![music interval](https://cdn.britannica.com/s:700x500/22/99122-004-6D950368/intervals-C.jpg)
+
+So, you can easily match the musical harmony into the visual proportion, such that 1:1 is square and unison. The fifth (the perfect interval) for the page proportion 2:3 (== remember the rule of thirds? :) which has been the favorite page shape of the European Middle Ages, for example. 
+
+
+
+
+reading01: the typographic grid (Typography Workbook, by T. Samara, p.66-79)
+
+
+reference01: Grid (Thinking with Type, by E. Lupin, p. 113, 115, 121, 123, 125, 128-9)
+
+
+Activity04: chromatic scale
 
 ---
 ### web design layout: Z and F
+
+The reading pattern (from the eye tracking study) reveals, people would scan the information in Z (from the top-left to top-right, bottom-left, and then bottom right corner). So, it is important to place the important message on top, and the call-to-action (such as sign-up, or purchase button) at the bottom right. 
+
+When there is dense information presented, people would scan that Z pattern several times and scan the left column -- so reading pattern would look like F (
 
 ---
 
