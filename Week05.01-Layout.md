@@ -144,8 +144,18 @@ Layout is the relationship between the foreground and background. We call the fo
 
 ### Rule of the third
 
-Interesting rule most frequently used in art and photography is the rule of the third. When you place the element of focus in the place of the third, overall layout looks good. Here are some examples:
+Interesting rule most frequently used in art and photography is the rule of the third. When you place the element of focus in the place of the third, overall layout looks good. Here are [some examples](https://drive.google.com/file/d/1THXxUhLpVSqLT2o7Uec72etFxEwD1UOG/view?usp=sharing):
 
+<table>
+<tr>
+<td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex01.jpg" width="400px"> </td>
+<td> <img src="https://ux-ui-design-lab.github.io/DH150-viz/images/layout-ex01-grid.jpg" width="400px"> </td>
+</tr>
+
+
+###### Image from [LIFE magazine, March 7, 1955](https://time.com/3490132/beautiful-enigma-life-with-james-dean/)
+
+https://api.time.com/wp-content/uploads/2011/11/life_75_ike_fenton.jpg
 
 
 
