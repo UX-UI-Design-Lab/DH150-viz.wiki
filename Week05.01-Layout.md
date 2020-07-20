@@ -89,7 +89,7 @@ During the First World War, the graphic design reflects a desire for political a
 <td> <img src="http://cdn2.all-art.org/art_20th_century/cubism/rodchenko/16.jpg" width="300px"></td>
 </tr>
 <tr>
-<td> <img src="https://d7hftxdivxxvm.cloudfront.net/?resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FDcM9Ss5OjaLHk7EsN_LTVw%252Fdada.jpg&width=1200&quality=80" height="400px"></td>
+<td> <img src="https://d7hftxdivxxvm.cloudfront.net/?resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FDcM9Ss5OjaLHk7EsN_LTVw%252Fdada.jpg&width=1200&quality=80" width="600px"></td>
 </tr>
 </table>
 
