@@ -81,20 +81,19 @@ Another influencer of the modern layout comes form visual expression in "concret
 </tr>
 </table>
 
-During the First World War, the graphic design reflects a desire for political and social changes -- used bold composition of color, shape, and typography. The examples include De Stijl, Russian Constructivism and Dada.
+During the First World War, the graphic design reflects a desire for political and social changes -- used bold composition of color, shape, and typography. The examples include Dutch De Stijl, Russian Constructivism (cool video about Aleksandr Rodchenko https://youtu.be/-MMwGkUioFQ)  and Swiss Dada.
 
 <table>
 <tr>
-<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg" height="400px"></td>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg" width="300px"></td>
+<td> <img src="http://cdn2.all-art.org/art_20th_century/cubism/rodchenko/16.jpg" width="300px"></td>
+</tr>
+<tr>
 <td> <img src="https://d7hftxdivxxvm.cloudfront.net/?resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FDcM9Ss5OjaLHk7EsN_LTVw%252Fdada.jpg&width=1200&quality=80" height="400px"></td>
 </tr>
 </table>
 
-https://youtu.be/-MMwGkUioFQ
 
-https://www.artsy.net/artwork/alexander-rodchenko-books-please-in-all-branches-of-knowledge
-
-https://www.artsy.net/article/artsy-editorial-100-years-on-why-dada-still-matters
 
 
 
