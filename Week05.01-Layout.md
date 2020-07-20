@@ -2,7 +2,7 @@ Agenda [theory]
 1. visual balance - perceptual forces / power of center
 2. visual composition, historical perspective
 3. principles of composition
-4. rule of the third, activity02: analyze the photos, trim the photo
+4. rule of thirds, activity02: analyze the photos, crop the photo to apply the rue of thirds
 5. anatomy of a grid // modular system - basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
 
 ---
@@ -220,27 +220,24 @@ This is Karl Gerstner's modular system -- it may look complicated but nothing bu
 #### basic terms of Grid
 
 ![anatomy of grid](https://ux-ui-design-lab.github.io/DH150-viz/images/Modular-grid.jpg)
+
+Gutter is the space between the modules. 
  
 Please get familiar with the term of each part of grid system: margin, column, module, flowline, and gutter.
 
+---
 
-activity03: collect grid examples
+Activity03: collect grid examples
 
+So, can you find some grid examples? Pick any book or newspaper around you (except the text book) -- and find the structure of the page design. At least two different grid system (1-column, 2-columns, ...)
+
+step01: take a picture of the page layout
+step02: analyze the layout, marking margins, column, and gutter (and module and flowline if you can see)
+step03: organize the picture and your note in google slide (or similar)
+step04: repeat step01-03 with another type of grid system than you found. 
+** Please provide a picture of the book cover.
 
 ---
-references:
 
-Storytelling with data, ch.7 
-The principles & processes of interactive design, ch.5
-Thinking with type, ch.III
-The elements of typographic style, ch. 9
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485801/
-
-https://medium.com/svilenk/what-i-learned-from-the-2-000-elusive-design-book-designing-programmes-f518faefcf4b
-
-Gestalt theory of movement
-
-https://cosmolearning.org/documentaries/great-math-mystery/1/
-
+Next, we will practice more of the proportional experiment in PartII.
 
