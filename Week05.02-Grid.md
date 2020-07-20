@@ -36,8 +36,11 @@ So, you can easily match the musical harmony into the visual proportion, such th
 
 Therefore, some artists and musicians and mathematicians, have been shared a common interest in proportion -- some combination sounds/looks harmonious (at the moment) or create a tension for dynamics. It can be the relationship between multiple components (notes) or shape/sound vs. empty_space (silence). Some people see the colors in that way -- old philosophers see the geometric shapes in that way. So, the chromatic scale means colors and also musical scale. 
 
-If you feel it intriguing, and haven't check the PBS video (the great math mystery), please check it out. 
+If you feel it intriguing, and haven't check the PBS video [The great math mystery](https://cosmolearning.org/documentaries/great-math-mystery/1/), please check it out. 
 
+![ChromaticScale_Proportion](https://ux-ui-design-lab.github.io/DH150-viz/images/ChromaticScale_Proportion.jpg)
+
+---
 
 
 reading01: the typographic grid (Typography Workbook, by T. Samara, p.66-79)
