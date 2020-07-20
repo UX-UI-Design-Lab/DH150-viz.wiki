@@ -60,6 +60,8 @@ We intuitively know/see that  the circle is off the center and close to the wall
 
 ### Visual composition, historical perspective
 
+(A summary with added annotation from The principles & processes of interactive design, ch.5 p. 118-121)
+
 The modern design history usually starts from Art and Crafts Movement - a reaction to the industrial revolution, mass production of "overly decorative and often poorly designed" products in the Victorian era. William Morris who led the movement was a socialist/Marxist who supported the idea that "the separation of the intellectual act of design from the manual act of physical creation was both socially and aesthetically damaging" (John Ruskin). William Morris's workshop showed that mass production can be beautiful -- well-crafted forms of simplicity and a new use of asymmetrical design. (further reading: https://www.theguardian.com/artanddesign/jonathanjonesblog/2016/mar/24/william-morris-google-doodle-socialist)
 
 In layout and typography, the examples includes Aubrey Beardsley's yellow book (https://www.tate.org.uk/art/artworks/beardsley-cover-design-for-the-yellow-book-vol-i-n04171) and typefaces like Copperplate Gothic and Franklin Gothic. (more than 100 years old but still in use)
@@ -118,13 +120,41 @@ The Bauhaus's exhibition influenced Jan Tschichold to setup his minimal aestheti
 
 I will stop here for the historical review before we get to post-modern and deconstruction (rule breaker), because I think one needs to master the rule first to break. 
 
-### principles of composition
+---
+### Principles of composition 
+
+(A summary with added annotation from The principles & processes of interactive design, ch.5 p. 122-125) 
+
+To compose the layout, you need to consider the followings.
+
+#### Balance
+The placement and distribution of elements on a page. 
+
+You can make the layout symmetry -- but it can be no more attention is required. So, can be dull. For modernist designers (listed above with a historical perspective), unbalanced layout creates tension (and reading flow, the eyes will look for the next thing to fill the visual balancing) and asymmetrical layout is preferred.
+ 
+#### Shape and Space == foreground vs. background
+
+Layout is the relationship between the foreground and background. We call the foreground as shape/positive and background as space/negative. The gestalt law shows interesting interaction between foreground figures how they would form a bigger shape as a group. (recap: the gestalt principles, do you remember laws of closure, similarity, proximity, ...?)
+
+- Size and Scale: By adjusting size of the elements(shapes), you can create order and hierarchy of the information -- larger ones would draw more attention (and  understood as more important) than the smaller ones. 
+- Position and Placement: How to arrange the elements(shapes) can change the order of reading, and the change the story. The reading order typically follows the cultural convention (in western, reading order starts from the left top to right bottom). The proximity of the elements can suggest that they belong to the same group comparing to the elements distanced. (Sometimes the blank line used to indicate one block of the story has ended and new story will begin -- it is important to group the title, subtitle and paragraph of one story within a close position and make irrelevant components distanced. If the next story title is closer to the previous paragraph than its own paragraph following, people would be confused)
+
+- Color and Contrast: The hue and saturation can be used to adjust level of focus or importance. The different hue can notify a different group (similarity). 
+
+In sum, this 
+
+---
+
+### Rule of the third
 
 
-### rule of the third, activity02: analyze the photos, cropping the photo
 
+activity02: analyze the photos, cropping the photo
 
-### anatomy of a grid // modular system - basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
+---
+### anatomy of a grid // modular system 
+
+- basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
 
 
 ---
