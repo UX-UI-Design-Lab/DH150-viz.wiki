@@ -40,7 +40,26 @@ If you feel it intriguing, and haven't check the PBS video [The great math myste
 
 ![ChromaticScale_Proportion](https://ux-ui-design-lab.github.io/DH150-viz/images/ChromaticScale_Proportion.jpg)
 
+###### Shaping the page from The Elements of Typographic Style, p. 146
+
 ---
+
+Activity04: Chromatic scale
+
+Let's see how much our environment is full of these proportions -- I want you to analyze the objects around you in a proportional framework -- (you will play a nerd -- being obsessed with the numbers).
+
+If it were a large scale (like architecture, cathedral), you may refer the blue print with scales. But I think you may want to start with something around you -- like a door, window, or your room. Some furniture, the books, many kind of boxes, ... You can refer to IKEA catalogue, Crate & Barrel to search for the numbers, but don't use any images from internet somebody already analyzed as an example of proportional exploration. (I know there are many many examples, like the Beetles, Japanese garden, iphone). It is your research -- I want you train your eyes and find something by yourself with the objects in your everyday life. 
+
+Of course, you can investigate a leaf, a flower, a pine cone, but the natural objects may not be easy for you to see the numbers (because it needs a certain way of looking to see the spiral with that proportion, if you use a programming language to draw that curve, you will find that you need to use the golden ratio or Fibonacci numbers). So, for simplicity of the activity, I would recommend you to start with human-made objects. 
+
+Step01: Pick any object around you (ex, mobile phone), measure the width and height (in any unit, inch or cm or something else)
+Step02: Can you find any proportional pattern; that you can name form the reference? (musical interval, golden ratio, Fibonacci sequence) -- then, take a picture of the object and leave a note 1) the ratio (ex. 2:3) and 2) name it (ex. Fibonacci sequence or the firth)
+Step03: Organize the example in google slide (or similar) with the picture, measurement, and the ratio calculated. Name that ratio if possible.
+Step04: Repeat step01-03 to find FIVE examples (ex. all five can be about Golden ratio - surprisingly easy to find).
+Step05: Share the url of your work 
+
+---
+
 
 
 reading01: the typographic grid (Typography Workbook, by T. Samara, p.66-79)
@@ -49,7 +68,7 @@ reading01: the typographic grid (Typography Workbook, by T. Samara, p.66-79)
 reference01: Grid (Thinking with Type, by E. Lupin, p. 113, 115, 121, 123, 125, 128-9)
 
 
-Activity04: chromatic scale
+
 
 ---
 ### web design layout: Z and F
