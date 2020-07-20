@@ -5,7 +5,9 @@ Agenda [theory]
 4. rule of the third, activity02: analyze the photos, trim the photo
 5. anatomy of a grid // modular system - basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
 
-Agenda [practice[
+---
+Agenda [practice]
+
 6. proportion, chromatic scale, golden ratio/ Fibonacci numbers, activity04: chromatic scale
 7. web design layout: Z and F
 8. 3x4 grid, 960 gs, and Designing Programmes by Karl Gerstner
@@ -21,7 +23,7 @@ assignment04: It's all news to me
 - wireframe, put link/put contents, show the partition when mouse hovered
 - the texts should be legible/readable with proper font-sizes and spacing
 - margin and gutter should be clear
-- utilize negative space
+- utilize negative spaces (= don't need to fill out all modules)
 
 ---
 
@@ -34,9 +36,11 @@ I recall that during the process of funeral invitation and handout, it was chall
 
 ---
 
-### visual balance - perceptual forces / power of center
+### Visual balance - perceptual forces / power of center
 
-I would like to introduce some quotations in this week, rather summarize them:
+In this week, I want you to try to see the world by a certain rule of proportion, the ratio between the neighboring elements, the ratio between the whole vs. the part, the ratio between before and after the change. It is again the recap of Gestalt psychological perspective and the effort to (de)find the rule behind design/aesthetics and the interaction between the object we perceive and what we create in our mind. 
+
+I would like to introduce some quotations, rather summarize them:
 
 > Within psychological aesthetics one of the most important of writers has been Rudolf Arnheim (1904–2007), much of whose theorising originates within Gestalt psychology (Cupchik 2007; Verstegen 2007). In Art and Visual Perception (Arnheim 1954; 1974)(1) and The Power of the Center (1982), Arnheim emphasised an holistic interpretation of an entire image or space, in which there are interacting, balancing sets of forces. Despite the suggestion of Cupchik (2007) that the use of terms such as ‘forces’ should be considered as metaphorical, and he was writing specifically within the context of a critical reflection on Arnheim's theory, a close reading of Arnheim suggests that he did indeed want his theory to be taken in a fairly literal sense (and indeed, when talking about ‘perceptual forces’, Arnheim is very clear, since after speculating whether these forces are, ‘merely figures of speech, or are they real’, he continues, ‘they are assumed to be real in both realms of existence—that is, as both psychological and physical forces’ (Arnheim 1974, p. 16).
 
@@ -46,11 +50,62 @@ I would like to introduce some quotations in this week, rather summarize them:
 
 McManus, I. C., Stöver, K., & Kim, D. (2011). Arnheim's Gestalt theory of visual balance: Examining the compositional structure of art photographs and abstract images. i-Perception, 2(6), 615–647. https://doi.org/10.1068/i0445aap
 
+Well, we are looking forward to a nice summary of Arnheim's Book Art and Visual Perception in this week (thanks , but meanwhile, we will talk about layout: how to place (let's say) something (such as a circle) in a given space. We want to experience how to make that arrangement look nice (= organized). 
+
+According to Arnheim, there is a visual field that guides us to see the relationship between the visual objects. 
+
+![the circle in the square](https://www.spiedigitallibrary.org/ContentImages/Proceedings/9394/93940Y/FigureImages/00032_psisdg9394_93940Y_page_2_1.jpg)
+
+We intuitively know/see that  the circle is off the center and close to the wall. Because, there is some attraction/repulsion in visual perception that can make us feel the circle's position in the square -- in this case, we don't feel it balanced. Instead, we feel that it is needed to either attracted toward the wall (so may bump into the wall) or to move toward the center (so it can stable). It is in the middle of that process, it doesn't feel visually comfortable (or pleasing) yet. 
+
+### Visual composition, historical perspective
+
+The modern design history usually starts from Art and Crafts Movement - a reaction to the industrial revolution, mass production of "overly decorative and often poorly designed" products in the Victorian era. William Morris who led the movement was a socialist/Marxist who supported the idea that "the separation of the intellectual act of design from the manual act of physical creation was both socially and aesthetically damaging" (John Ruskin). William Morris's workshop showed that mass production can be beautiful -- well-crafted forms of simplicity and a new use of asymmetrical design. (further reading: https://www.theguardian.com/artanddesign/jonathanjonesblog/2016/mar/24/william-morris-google-doodle-socialist)
+
+In layout and typography, the examples includes Aubrey Beardsley's yellow book (https://www.tate.org.uk/art/artworks/beardsley-cover-design-for-the-yellow-book-vol-i-n04171) and typefaces like Copperplate Gothic and Franklin Gothic. 
+
+<table>
+<tr>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/CoppGothicSpec.svg/440px-CoppGothicSpec.svg.png" width="300px"> </td>
+<td> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/FranklinGothicSP.svg/1200px-FranklinGothicSP.svg.png" width="300px"> </td>
+</tr>
+</table>
 
 
-### visual composition, historical perspective
+Another influencer of the modern layout comes form visual expression in "concrete" poetry -- such as Apollinaire's calligram and Cummings'. 
+
+http://writing.upenn.edu/library/Apollinaire_Calligrammes.html
+
+https://qwiklit.files.wordpress.com/2014/05/f33b2-grasshopper255b1255d.png?w=550&zoom=2
+
+During the First World War, the graphic design reflects a desire for political and social changes -- used bold composition of color, shape, and typography. The examples include De Stijl, Russian Constructivism and Dada.
+
+https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg/500px-De_Stijl%2C_Vol._1%2C_no._1%2C_Delft%2C_October_1917_%28detail%29.jpg
+
+https://youtu.be/-MMwGkUioFQ
+
+https://www.artsy.net/artwork/alexander-rodchenko-books-please-in-all-branches-of-knowledge
+
+https://www.artsy.net/article/artsy-editorial-100-years-on-why-dada-still-matters
+
+
+
+
+
+ 
+
+
+
+There are some rules of finding the balancing point in Art -- learning from the experience of many artists and designers' trial and errors. 
+
+
+
 ### principles of composition
-### rule of the third, activity02: analyze the photos, trim the photo
+
+
+### rule of the third, activity02: analyze the photos, cropping the photo
+
+
 ### anatomy of a grid // modular system - basic terms of margin, column, module, flowline, gutter, activity03: collect grid examples
 
 
@@ -58,7 +113,7 @@ McManus, I. C., Stöver, K., & Kim, D. (2011). Arnheim's Gestalt theory of visua
 references:
 
 Storytelling with data, ch.7 
-The principles & processes of itneractive design, ch.5
+The principles & processes of interactive design, ch.5
 Thinking with type, ch.III
 The elements of typographic style, ch. 9
 
