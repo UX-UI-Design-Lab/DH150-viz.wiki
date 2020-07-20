@@ -134,18 +134,18 @@ You can make the layout symmetry -- but it can be no more attention is required.
  
 #### Shape and Space == foreground vs. background
 
-Layout is the relationship between the foreground and background. We call the foreground as shape/positive and background as space/negative. The gestalt law shows interesting interaction between foreground figures how they would form a bigger shape as a group. (recap: the gestalt principles, do you remember laws of closure, similarity, proximity, ...?)
+Layout is the relationship between the foreground and background. We call the foreground as shape/positive and background as space/negative. The gestalt law shows interesting interaction between foreground figures how they would form a bigger shape as a group. (recap: the gestalt principles, do you remember laws of closure, similarity, proximity, ...?) We already covered in the visual mapping about the visual attributes you can utilize to adjust this relationship between shape and space into visual balancing. Here are the recap:
 
 - Size and Scale: By adjusting size of the elements(shapes), you can create order and hierarchy of the information -- larger ones would draw more attention (and  understood as more important) than the smaller ones. 
 - Position and Placement: How to arrange the elements(shapes) can change the order of reading, and the change the story. The reading order typically follows the cultural convention (in western, reading order starts from the left top to right bottom). The proximity of the elements can suggest that they belong to the same group comparing to the elements distanced. (Sometimes the blank line used to indicate one block of the story has ended and new story will begin -- it is important to group the title, subtitle and paragraph of one story within a close position and make irrelevant components distanced. If the next story title is closer to the previous paragraph than its own paragraph following, people would be confused)
-
 - Color and Contrast: The hue and saturation can be used to adjust level of focus or importance. The different hue can notify a different group (similarity). 
-
-In sum, this 
 
 ---
 
 ### Rule of the third
+
+Interesting rule most frequently used in art and photography is the rule of the third. When you place the element of focus in the place of the third, overall layout looks good. Here are some examples:
+
 
 
 
