@@ -152,5 +152,6 @@ Phillips, W. A., Chapman, K. L., & Berry, P. D. (2004). Size perception is less 
 
 References:
 
-Grid (Thinking with Type, by E. Lupin, p. 113, 115, 121, 123, 125, 128-9)
-Typography Workbook, by T. Samara, p.66-79 
+Grid (Thinking with Type, by E. Lupton (CCLE)
+
+Typography Workbook, by T. Samara, p.66-79 (CCLE)
