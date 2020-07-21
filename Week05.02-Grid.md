@@ -58,6 +58,9 @@ Of course, you can investigate a leaf, a flower, a pine cone, but the natural ob
 - Step04: Repeat step01-03 to find FIVE examples (ex. all five can be about Golden ratio - surprisingly easy to find).
 - Step05: Share the url of your work 
 
+
+The example of work can be found [here](https://docs.google.com/presentation/d/1Pljuhcpy27o_KBRRmEAPaJZ3_cwVb14E_PYNUfQykt0/edit?usp=sharing).
+
 ---
 
 Activity05: Clean up your layout
