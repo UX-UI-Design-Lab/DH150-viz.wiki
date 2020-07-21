@@ -80,8 +80,6 @@ During the First World War, the graphic design reflects a desire for political a
 
 Under such a historical background, Bauhaus in Weimar Germany (1919) was formed based on the value of the liberal and modernist perspective. Constructivist Moholy-Nagy and De Stijl's founder Theo van Doesburg were joined the school to teach an experimental approach to asymmetrical compositions and photomontage. 
 
-[images of Bauhaus work]
-
 The Bauhaus's exhibition influenced Jan Tschichold to setup his minimal aesthetic for typography and grid layout (New typography, 1928) -- and Beatrice Ward's essay on typography ("Crystal Goblet", 1930). When the Bauhaus in Germany was forced to close, the teachers moved to Switzerland, Britain, and the USA and spread the Bauhaus's modernist approach. Known as the "International typographic style" -- Otl Aicher, Josef Muller-Brockmann, Massimo Vignelli and Paul Rand. 
 
 <table>
@@ -152,6 +150,10 @@ Could you make your photo look good in layout?
 
 I don't think you will need another example for this activity. *The photo should your own work, not from internet.* 
 
+The example of work can be found [here](https://docs.google.com/presentation/d/1z5jtNC2vy3JUJKsFqEcFrE7LYMM3AyDELzD6jHvL_ZM/edit?usp=sharing)
+
+---
+
 When you get accustomed to that rule, you will naturally/ (un)continuously apply that layout whenever you take a picture.
 
 >> Note: In Photoshop crop feature, there is a grid option for the rule of thirds (and other golden ratio as well). 
@@ -213,11 +215,15 @@ Activity03: collect grid examples
 
 So, can you find some grid examples? Pick any book or newspaper around you (except the text book) -- and find the structure of the page design. At least two different grid system (1-column, 2-columns, ...)
 
-step01: take a picture of the page layout
-step02: analyze the layout, marking margins, column, and gutter (and module and flowline if you can see)
-step03: organize the picture and your note in google slide (or similar)
-step04: repeat step01-03 with another type of grid system than you found. 
+- step01: take a picture of the page layout
+- step02: analyze the layout, marking margins, column, and gutter (and module and flowline if you can see)
+- step03: organize the picture and your note in google slide (or similar)
+- step04: repeat step01-03 with another type of grid system than you found. 
+
 ** Please provide a picture of the book cover.
+
+The example of the work can be found [here](https://docs.google.com/presentation/d/1EmeUzin1a_Ot4XdIhK-yDzSDCIiKFRFogFeH3WhRUbU/edit?usp=sharing)
+
 
 ---
 
