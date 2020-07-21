@@ -129,7 +129,7 @@ When you have a grid paper, it is easy to divide the space as you want for the p
 
 But in short, in responsive design (to deal with various ratio of windows), it is almost impossible to keep the intended proportion (i.e., width-height ratio). Rather, the designers should be prepared to play with the various window size (device size). The concept behind of viewport is helpful to understand. [example of viewport, unit vw, vh, vmin, vmax]
 
-Instead, the layout should be flexible by the environment -- css @media rule is for such contextual (dynamic) layout. 
+Instead, the layout should be flexible and adaptable by the environmental changes (vertical vs. horizontal view; mobile first vs. desktop large full screen view) -- css @media rule is for such contextual (dynamic) layout. 
 
 Recently introduced flex box and grid in css -- I will do my best to explain how you can be flexible in designing layout in web environment. 
 
