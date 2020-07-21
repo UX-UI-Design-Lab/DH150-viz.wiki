@@ -121,13 +121,31 @@ You need to have at least two contents
 
 ### 960 gs
 
+When you have a grid paper, it is easy to divide the space as you want for the proportional composition. But in the web design, it was not easy to see the grid line. To help, the designers drafted the grid system, which can be divided by 3, 4, and 6 -- so, 12 column system (for example, 60px column + 20 px gutter + 10 left margin + 10 right margin). Sometimes, 16 column system. You can adjust the size  template based on 960 and the template provide the guidelines how to divide the space (ex. 10-60-10, 60 for actual column size, and 10 for gutter)
+
 ---
 
 ### [advanced] responsive design, understanding of viewports and @media rule, flex
 
+But in short, in responsive design (to deal with various ratio of windows), it is almost impossible to keep the intended proportion (i.e., width-height ratio). Rather, the designers should be prepared to play with the various window size (device size). The concept behind of viewport is helpful to understand. [example of viewport, unit vw, vh, vmin, vmax]
+
+Instead, the layout should be flexible by the environment -- css @media rule is for such contextual (dynamic) layout. 
+
+Recently introduced flex box and grid in css -- I will do my best to explain how you can be flexible in designing layout in web environment. 
+
 ---
 
 ### [advanced] cultural factors - horizontal line
+
+Interesting psychological studies report that the perception of proportion and the frame of reference is hugely different by culture. for example, the setting up the proper horizon is significant different in western vs. eastern culture. The same rectangle (in different w-h ratio) is perceived as a different meaning by culture. there is a gender difference, and individual tendency how people understand the part (tree) out of the whole (forest).
+
+Masuda, T., Gonzalez, R., Kwan, L., & Nisbett, R. E. (2008). Culture and aesthetic preference: Comparing the attention to context of East Asians and Americans. Personality and Social Psychology Bulletin, 34(9), 1260-1275. DOI: 10.1177/0146167208320555
+
+McManus, I. C., & Wu, W. (2013). “The square is… bulky, heavy, contented, plain, good-natured, stupid…”: A cross-cultural study of the aesthetics and meanings of rectangles. Psychology of Aesthetics, Creativity, and the Arts, 7(2), 130-139. http://dx.doi.org/10.1037/
+
+Navon, D. (1977). Forest before trees: The precedence of global features in visual perception. Cognitive Psychology, 9(3), 353-383. https://doi.org/10.1016/0010-0285(77)90012-3
+
+Phillips, W. A., Chapman, K. L., & Berry, P. D. (2004). Size perception is less context-sensitive in males. Perception, 33(1), 79-86. DOI: 10.1068/p5110
 
 
 ---
