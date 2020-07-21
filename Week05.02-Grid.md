@@ -1,9 +1,9 @@
 Agenda [practice]
 
 6. Proportion: chromatic scale, golden ratio/ Fibonacci numbers, activity04: chromatic scale
-7. 3x4 grid, 960 gs 
-8. web design layout: Z and F
-9. [advanced] responsive design, understanding of viewports and @media rule, flex
+7. web design layout: Z and F
+8. 3x4 grid, 
+9. [advanced] 960 gs, responsive design, understanding of viewports and @media rule, flex
 10. [advanced] cultural factors - horizontal line
 
 Activity05: clean up your layout of assignment01-04, Have a clear grid system 
