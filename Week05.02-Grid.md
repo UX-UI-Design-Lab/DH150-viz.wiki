@@ -94,7 +94,7 @@ Because, as you remember, the position is most effective way to distinguish the 
 
 So, now we can talk about the storytelling structure suggested in Ch. 7 (Lessons in storytelling, Storytelling with data). 
 
-![bing-bang-bongo](https://static1.squarespace.com/static/55b6a6dce4b089e11621d3ed/55b6d08fe4b0d8b921b02f83/55b6d096e4b0d8b921b0322e/1438044310631/1000w/)
+![bing-bang-bongo](https://static1.squarespace.com/static/55b6a6dce4b089e11621d3ed/t/58d040762e69cfc2fd0f616e/1490043002929/?format=1500w)
 
 In visual storytelling, I would like you to remember what the author said about repetition. It is about the rhythm. Imagine Walts, time signature 3/4, it counts like big-small-small, you will have the impressive summary intro in the title (big) because almost all people would pay attention to that top line; and repeat in detail in the middle (and you would better not expect that many people would read it carefully), but end with summary again but add a bit for the action item (so... what? I want you to do this: action item). You can help people not miss your point and what you want them to do. This is a structure of storytelling, and you can implement that structure in 2D space: top to bottom. 
 
