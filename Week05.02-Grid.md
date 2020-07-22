@@ -124,13 +124,15 @@ You need to have at least two contents
 
 ### 960 gs
 
-When you have a grid paper, it is easy to divide the space as you want for the proportional composition. But in the web design, it was not easy to see the grid line. To help, the designers drafted the grid system, which can be divided by 3, 4, and 6 -- so, 12 column system (for example, 60px column + 20 px gutter + 10 left margin + 10 right margin). Sometimes, 16 column system. You can adjust the size  template based on 960 and the template provide the guidelines how to divide the space (ex. 10-60-10, 60 for actual column size, and 10 for gutter)
+When you have a grid paper, it is easy to divide the space as you want for the proportional composition. But in the web design, it was not easy to see the grid line. To help, the designers drafted the grid system, which can be divided by 3, 4, and 6 -- so, 12 column system (for example, 60px column + 20 px gutter + 10 left margin + 10 right margin). Sometimes, 16 column system. You can adjust the size of the template based on 960(pxl) and the template usually provides the guidelines how to divide the space (ex. 10-60-10, 60 for actual column size, and 10 for gutter). It has been useful to low resolution display (so it was safely assumed that 960 pxl would be enough size for the web contents) but now in the higher resolution display system, 960 system would look too small -- and create lots of space for the margin.
+
+So, referring to the 960 system can be a good start, but you definitely need to adjust the proportion for the larger space and responsive system. 
 
 ---
 
 ### [advanced] responsive design, understanding of viewports and @media rule, flex
 
-But in short, in responsive design (to deal with various ratio of windows), it is almost impossible to keep the intended proportion (i.e., width-height ratio). Rather, the designers should be prepared to play with the various window size (device size). The concept behind of viewport is helpful to understand. [example of viewport, unit vw, vh, vmin, vmax]
+In short, in responsive design (to deal with various ratio of windows), it is almost impossible to keep the intended proportion (i.e., width-height ratio like 960 by 600). Rather, designers should be prepared to play with the various window size (or device sizes). The concept behind of viewport is helpful to understand. [Understanding of viewport, meta tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag);  [concepts behind vw, vh, vmin, vmax](https://developer.mozilla.org/en-US/docs/Web/CSS/Viewport_concepts). 
 
 Instead, the layout should be flexible and adaptable by the environmental changes (vertical vs. horizontal view; mobile first vs. desktop large full screen view) -- css @media rule is for such contextual (dynamic) layout. 
 
