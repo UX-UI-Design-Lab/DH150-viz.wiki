@@ -109,7 +109,7 @@ Let's try a simple experiment with a modular system. Suppose that you are given 
 
 You will make a prototype with your preference, from the information your (imaginary) service would scrap/search from the news and media sites (such as Youtube, Netflix, Amazon, Instagram, Twitter, or NPR, ...). Pick a particular date and time the screen would play your news. 
 
-The requirement is using 3x4 grid system. You can pick any layout but #1. 
+The requirement is using a 3x4 grid system. You can pick any layout but #1. 
 
 You need to have at least two contents 
 1) your information (account-name), system info (date, time); 
