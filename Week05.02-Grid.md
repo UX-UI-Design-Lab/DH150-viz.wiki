@@ -105,9 +105,9 @@ In visual storytelling, I would like you to remember what the author said about 
 
 ### 3x4 grid: Assignment05 
 
-Let's try a simple experiment with modular system. Supposed that you are given with a desktop screen size (ex. 1440 x 900) and to design a novel news site. The news site is totally personalized and experimental - to show the relevant text, image, video news data according to the user's setting. The usage scenario would be like, it is a 24/7 news steaming system and always on on the wall like a screen savor - but the overall system should summarize what happens in the world (news) that you need to know by your preference. 
+Let's try a simple experiment with a modular system. Suppose that you are given with a desktop screen size (ex. 1440 x 900) and to design a novel news site. The news site is totally personalized and experimental - to show the relevant text, image, video, news, and or data, according to the user's setting. The usage scenario would be like, it is a 24/7 news steaming system and always on on the wall like a screen saver - but the overall system should summarize what happens in the world (news) that you need to know according to your preference setting. 
 
-You will make a prototype with your preference, from the information your (imaginary) service would scrap/search from the news and media sites (such as Youtube, Netflix, Amazon, Instagram, Twitter, or NPR). Pick a particular date and time the screen would play your news. 
+You will make a prototype with your preference, from the information your (imaginary) service would scrap/search from the news and media sites (such as Youtube, Netflix, Amazon, Instagram, Twitter, or NPR, ...). Pick a particular date and time the screen would play your news. 
 
 The requirement is using 3x4 grid system. You can pick any layout but #1. 
 
