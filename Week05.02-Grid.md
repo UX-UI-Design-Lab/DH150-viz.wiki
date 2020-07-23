@@ -136,7 +136,13 @@ In short, in responsive design (to deal with various ratio of windows), it is al
 
 Instead, the layout should be flexible and adaptable by the environmental changes (vertical vs. horizontal view; mobile first vs. desktop large full screen view) -- css @media rule is for such contextual (dynamic) layout. 
 
-Recently introduced flex box and grid in css -- I will do my best to explain how you can be flexible in designing layout in web environment. 
+Flex box and grid in css -- can be used to arrange web components on the screen according to the screen size (especially window width).
+
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+https://css-tricks.com/snippets/css/complete-guide-grid/
+
+Some guideline of mobile layout in material.io: https://material.io/design/layout/responsive-layout-grid.html#columns-gutters-and-margins 
 
 ---
 
