@@ -138,11 +138,10 @@ Instead, the layout should be flexible and adaptable by the environmental change
 
 Flex box and grid in css -- can be used to arrange web components on the screen according to the screen size (especially window width).
 
-https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+- https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+- https://css-tricks.com/snippets/css/complete-guide-grid/
 
-https://css-tricks.com/snippets/css/complete-guide-grid/
-
-Some guideline of mobile layout in material.io: https://material.io/design/layout/responsive-layout-grid.html#columns-gutters-and-margins 
+A guideline of mobile layout in material.io: https://material.io/design/layout/responsive-layout-grid.html#columns-gutters-and-margins 
 
 ---
 
