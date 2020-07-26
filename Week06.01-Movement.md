@@ -83,7 +83,16 @@ Talking about the movement is about sequence, which may not have been expected i
 In book Art and Visual perception, Arnheim shares the discussion between his students, the artist vs. the musician:
 
 > The painter said: "I cannot understand how you can keep the parts of a piece of music together since they are never given to you at the same time!" 
+
 > The musician assured him that his was not much of a difficulty, but, he said, "what I don't understand is how you find your way in a painting, not knowing where to start and where to end, nor where to turn next at any point!"
+
+Understanding movement is therefore, not direct visual perception but constructed in sequence and rearranged by time. It is like a convention to read the letters to understand meaning -- "The the order of a picture exists only in space, in simultaneity; but the observer can only can the various areas of the picture in succession because neither the eye nor the mind is capable of taking in everything simultaneously..." (p.376, Arnheim)
+
+The famous technique to create a storytelling by the sequence of pieces is Montage in film, or the Kuleshov Effect (https://www.studiobinder.com/blog/soviet-montage-theory/ )
+
+[![Hitchcock Kuleshov effect[(https://img.youtube.com/vi/96xx383lpiI/0.jpg)](https://youtu.be/96xx383lpiI)
+
+The story turns different how you present the sequence of images. 
 
 
 
