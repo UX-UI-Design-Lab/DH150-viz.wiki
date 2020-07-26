@@ -68,7 +68,7 @@ Can you explain each principle in your own term?
 
 They are based on the observation of the rule of nature -- how we use our body to spring out to jump, how an object is influenced by Newton's law of motion. These principles are not mutually exclusive; and some principles are more of drawing/keyframe techniques. It is useful to understand how animation designer's interpret the motions and used the visual cues to help viewers to create the illusion as if the drawing has a life in it. (http://frankandollie.com/PhysicalAnimation.html)
 
-### Understanding the rules of nature, simulation of the movement
+### Simulation of the movement
 
 The best way to create the illusion (or in computer system, to create the reality) is to simulate the nature. In nature, the source of motion comes from "force" -- which may not be visible, but we can only see the effect of the force. Most importantly, Force has direction and the magnitude (so represented by vector). If there is no force, the object doesn't move; if there were any force unbalanced, the object would move. If the object is heavier, it is hard to move; if it is lighter, it is easier to move; As times goes, the movement can be accelerated or decelerated, or stay consistent (in that moment, the forces from the various direction are perfectly balanced, so won't make any change). Here are some examples of Processing, how to simulate the perfect world --  https://natureofcode.com/book/chapter-2-forces/
 
@@ -76,7 +76,7 @@ What I mean by the perfect world is, what we perceive in the motion of the objec
 
 Therefore, the artistic interpretation and observation has been playing a significant role how we process visual information of movement. 
 
-3. perception of movement 
+### perception of movement 
 
 Talking about the movement is about sequence, which may not have been expected in  visual media in the old times. 
 
@@ -88,18 +88,37 @@ In book Art and Visual perception, Arnheim shares the discussion between his stu
 
 Understanding movement is therefore, not direct visual perception but constructed in sequence and rearranged by time. It is like a convention to read the letters to understand meaning -- "The the order of a picture exists only in space, in simultaneity; but the observer can only can the various areas of the picture in succession because neither the eye nor the mind is capable of taking in everything simultaneously..." (p.376, Arnheim)
 
-The famous technique to create a storytelling by the sequence of pieces is Montage in film, or the Kuleshov Effect (https://www.studiobinder.com/blog/soviet-montage-theory/ )
+The famous technique to create a storytelling by the sequence of pieces is Montage in film, or the Kuleshov Effect (https://www.studiobinder.com/blog/soviet-montage-theory/ ), The story turns different how you present the sequence of images. 
 
 [![Hitchcock Kuleshov effect](https://img.youtube.com/vi/96xx383lpiI/0.jpg)](https://youtu.be/96xx383lpiI)
 
-The story turns different how you present the sequence of images. 
 
+### perception of time/reality (modern Gestalt theories)
 
+The capturing the sequences into movement can be related with the kinesthetic perception: physical, optical, or perceptual movement.  Our body is moving continuously while we see -- the visual information we see is never still (at least it is shaky with our breathing); any movement by eyes, head, or body is reported to the sensory motor center of the brain, and the brain processes the adjusted images. But how we perceive which one is moving (mobile) while the other is not moving (immobile)? When perceiving a caterpillar is crossing the street, how can we know the caterpillar is moving not the ground is sliding the opposite direction (and caterpillar is actually staying in the same position)?
 
-It starts with the Gestalt Psychologists' "foreground - background" relationship. 
+It starts with the Gestalt Psychologists' "foreground - background" relationship. We tend to understand the background is immobile and the foreground is mobile. (= enclosedness) If one object changes in shape and size and the other remains constant, we perceive the variable object is moving. (=variability). If there are big and small objects, we tent to think the small objects are moving. (size difference). The the dimmer object is seen as dependent on the brighter, the dimmer one moves when displacement occurs and the brighter one remains still. (Intensity). Refer to D. Hoffman's Visual intelligence Ch.6 for the further information. https://books.google.com/books?id=_2iBn_G3E7MC&printsec=frontcover#v=onepage&q&f=false
+
+![Dynamic Color spreading](http://www.cogsci.uci.edu/~ddhoff/RedGreenBands.gif)
+
+http://www.cogsci.uci.edu/~ddhoff/pldthin.gif
+http://www.cogsci.uci.edu/~ddhoff/pldthinner2.gif
+
+http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html
+###### http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html
+This looks moving toward the different direction. 
+
+http://www.cogsci.uci.edu/~ddhoff/wheel.gif
+
+http://www.cogsci.uci.edu/~ddhoff/phi-arc.gif
+###### http://www.cogsci.uci.edu/~ddhoff/vi6fig4.html
+
+http://www.cogsci.uci.edu/~ddhoff/phi-square.gif
+###### http://www.cogsci.uci.edu/~ddhoff/vi6fig5.html
+
 
 
 motion parallax, 
-4. Psychology of animation and perception of time/reality (modern Gestalt theories)
+4. Psychology of animation and 
 
 
