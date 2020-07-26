@@ -97,23 +97,23 @@ The famous technique to create a storytelling by the sequence of pieces is Monta
 
 The capturing the sequences into movement can be related with the kinesthetic perception: physical, optical, or perceptual movement.  Our body is moving continuously while we see -- the visual information we see is never still (at least it is shaky with our breathing); any movement by eyes, head, or body is reported to the sensory motor center of the brain, and the brain processes the adjusted images. But how we perceive which one is moving (mobile) while the other is not moving (immobile)? When perceiving a caterpillar is crossing the street, how can we know the caterpillar is moving not the ground is sliding the opposite direction (and caterpillar is actually staying in the same position)?
 
-It starts with the Gestalt Psychologists' "foreground - background" relationship. We tend to understand the background is immobile and the foreground is mobile. (= enclosedness) If one object changes in shape and size and the other remains constant, we perceive the variable object is moving. (=variability). If there are big and small objects, we tent to think the small objects are moving. (size difference). The the dimmer object is seen as dependent on the brighter, the dimmer one moves when displacement occurs and the brighter one remains still. (Intensity). Refer to D. Hoffman's Visual intelligence Ch.6 for the further information. https://books.google.com/books?id=_2iBn_G3E7MC&printsec=frontcover#v=onepage&q&f=false
+It starts with the Gestalt Psychologists' "foreground - background" relationship. We tend to understand the background is immobile and the foreground is mobile. (= enclosedness) If one object changes in shape and size and the other remains constant, we perceive the variable object is moving. (=variability). If there are big and small objects, we tent to think the small objects are moving. (size difference). The the dimmer object is seen as dependent on the brighter, the dimmer one moves when displacement occurs and the brighter one remains still. (Intensity). Refer to D. Hoffman's Visual intelligence Ch.6 for the further information. https://books.google.com/books?id=_2iBn_G3E7MC&lpg=PP1&pg=PA139#v=onepage&q&f=false
 
 ![Dynamic Color spreading](http://www.cogsci.uci.edu/~ddhoff/RedGreenBands.gif)
 
-http://www.cogsci.uci.edu/~ddhoff/pldthin.gif
-http://www.cogsci.uci.edu/~ddhoff/pldthinner2.gif
+![](http://www.cogsci.uci.edu/~ddhoff/pldthin.gif)
+![](http://www.cogsci.uci.edu/~ddhoff/pldthinner2.gif)
 
-http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html
+![](http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html)
 ###### http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html
 This looks moving toward the different direction. 
 
-http://www.cogsci.uci.edu/~ddhoff/wheel.gif
+![](http://www.cogsci.uci.edu/~ddhoff/wheel.gif)
 
-http://www.cogsci.uci.edu/~ddhoff/phi-arc.gif
+![](http://www.cogsci.uci.edu/~ddhoff/phi-arc.gif)
 ###### http://www.cogsci.uci.edu/~ddhoff/vi6fig4.html
 
-http://www.cogsci.uci.edu/~ddhoff/phi-square.gif
+![](http://www.cogsci.uci.edu/~ddhoff/phi-square.gif)
 ###### http://www.cogsci.uci.edu/~ddhoff/vi6fig5.html
 
 
