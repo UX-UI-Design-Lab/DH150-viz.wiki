@@ -90,7 +90,7 @@ Understanding movement is therefore, not direct visual perception but constructe
 
 The famous technique to create a storytelling by the sequence of pieces is Montage in film, or the Kuleshov Effect (https://www.studiobinder.com/blog/soviet-montage-theory/ )
 
-[![Hitchcock Kuleshov effect[(https://img.youtube.com/vi/96xx383lpiI/0.jpg)](https://youtu.be/96xx383lpiI)
+[![Hitchcock Kuleshov effect](https://img.youtube.com/vi/96xx383lpiI/0.jpg)](https://youtu.be/96xx383lpiI)
 
 The story turns different how you present the sequence of images. 
 
