@@ -112,7 +112,7 @@ In short, the movement we perceive is NOT the reality but something we construct
 
 The perception of movement seems to be a necessary skill to survive -- here is an excerpt from the visual intelligence how a patient who was injured a specific part of brain related with (the construction of) movement.
 
-<img src="https://UX-UI-Design-Lab.github.io/images/viz-intelligence-p140.png" width"400px">
+<img src="https://UX-UI-Design-Lab.github.io/images/viz-intelligence-p140.png" width="400px">
 
 ---
 
@@ -144,7 +144,7 @@ The correspondence problem refers to "the requirement that elements in one image
 
 When we want to create an illusion that a pattern is moving (like moving boxes on the conveyer belt or circling a wheel), the distance between the pattern elements is important factor -- we will change the position of the element into the half of that distance (so in the middle of the pattern elements), no more than that. If that distance is manipulated in a wrong way, it creates "wagon-wheel effect" that the direction of movement seems turning opposite. Check this video about the wheel from the scene Stagecoach(1939).
 
-https://youtu.be/X4jF3xTxKWM?t=295
+[![Stagecoach,1939 Wagon-wheel effect example](https://img.youtube.com/vi/X4jF3xTxKWM/0.jpg)](https://youtu.be/X4jF3xTxKWM?t=295)
 
 ###### for more information https://www.wired.com/story/the-wagon-wheel-effect-shows-the-limits-of-the-human-brain/
 
@@ -154,7 +154,8 @@ It is related with the perceived speed of the object -- if the object position h
 
 The perception of movement is highly contextual -- and deeply influenced by the frame. You can see the dot moving as up and down within the frame, but without frame, the dot is moving diagonal as you can see in the following video. 
 
-https://youtu.be/1F5ICP9SYLU
+[![Johansson, 1973 experiment](https://img.youtube.com/vi/1F5ICP9SYLU/0.jpg)](https://youtu.be/1F5ICP9SYLU)
+
 
 ##### for more http://www.interactivearchitecture.org/visual-motion-perception-in-projected-space.html
 
@@ -164,19 +165,19 @@ If the changes are too dramatic, or out of expected range, people may not percei
 
 Perception of causality
 
-https://youtu.be/e_jKNlC2YKo
+[![Michotte, 1963,  The Perception of Causality](https://img.youtube.com/vi/e_jKNlC2YKo/0.jpg)](https://youtu.be/e_jKNlC2YKo)
 
-As you can see in the video, it needs some precise timing to create an illusion that the first (launching) ball seems to hit(entraining) the second ball to move (triggering). The second ball should start moving(?) within 70 milliseconds of contact (otherwise, we perceive them stuck together). (Michotte, 1963) The Perception of Causality)
+As you can see in the video, it needs some precise timing to create an illusion that the first (launching) ball seems to hit(entraining) the second ball to move (triggering). The second ball should start moving(?) within 70 milliseconds of contact (otherwise, we perceive them stuck together). (Michotte, 1963,  The Perception of Causality)
 
 ---
 
 Beyond the causality in Nature, we also tend to find some story from our understanding of the motion information. 
 
-[![Heider and Simmel (1944) animation](https://img.youtube.com/vi/1F5ICP9SYLU/0.jpg)](https://youtu.be/1F5ICP9SYLU?t=229)
+[![Johansson, 1973 experiment](https://img.youtube.com/vi/1F5ICP9SYLU/0.jpg)](https://youtu.be/1F5ICP9SYLU?t=229)
 
 This group of dots with some reason looks like walking and dancing human figure.
  
-[![Heider and Simmel (1944) animation](https://img.youtube.com/vi/VTNmLt7QX8E/0.jpg)](https://youtu.be/VTNmLt7QX8E)
+[![Heider and Simmel, 1944 animation](https://img.youtube.com/vi/VTNmLt7QX8E/0.jpg)](https://youtu.be/VTNmLt7QX8E)
 
 And can you tell me what is happening in this video between big and small triangles and the circle? Doesn't it sound(?) familiar? Do you think other people would find the same or different story?
 
