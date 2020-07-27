@@ -96,10 +96,34 @@ Activity01: Understanding web animation
 Visit this quiz in Khan academy https://www.khanacademy.org/partner-content/pixar/animate/ball/e/animation-101 and solve 7 questions -- provide the screenshot you mastered the quiz.
 
 ---
+### Interaction as an animation with choice
+
+Adding interactivity is from my perspective, another illusion of life -- and I would like to call it as animation with choices. When you provide interactivity, that means the interface has paused in animation but the user can choose whether and in which direction the animation would flow. In old days, the change has been rather too quick and sudden -- so designers want to smooth the effect of change. The transition effect was devised for that purpose. And now more and more, interaction is visualized with proper transition effects (ex. fade). 
+
+In framer, when you add interactions (+) on the right side, you will choose
+1) trigger: how do you want to initiate the change
+2) transition: what type of visual transition effect you want to apply? 
+- fade: changes in transparency (alpha value in color)
+- flip: changes in rotation 
+- instant
+- magic motion
+- modal: showing a popup box (centered)
+- overlay:
+- push: changes in position (sliding)
+- or goto somewhere, by url or back
+3) then, you will decide the details of animation (timing)
+- spring: this will show you popping-up kind of animation 
+- ease: this will show you rather smooth changes (and you can find the term familiar easy-in, out here)
+
+https://www.framer.com/support/using-framer/transitions/
+
+Well, it is time to play around -- I want you to make something consolidated by using interactions (and animation effect between that change).
+
+---
 
 Activity02: adding interactions to link the works as a solid experience design
 
-1. your cover_page 
+1. your cover_page ("what are you?" activity05 in Week01)
 2. assignment01: Visual Storytelling(magazine cover)
 3. assignment02: Visual Mapping (Simply Redrawn)
 4. assignment03: Color scheme for young kids
@@ -107,7 +131,10 @@ Activity02: adding interactions to link the works as a solid experience design
 6. assignment05: Grid
 7. individual research video
 
+I want you to add interactions from your first work in Framer ("what are you?" activity) to each assignment. Please provide returning flow (= transition back). If you have worked with other tools, you need to find the way to link all your work smoothly. (for example, use "open link" in Framer). You may want to add some visual cues (ex. buttons) to indicate where the viewers would visit. (ex. assignment01 icon) -- the example work will be provided but you can be creative. 
+
 ---
+
 Conclusion
 
 Reading: visual thinking for design, ch. 8: creative meta-seeing, by C. Ware
@@ -125,7 +152,7 @@ What did you learn during this course about visualization in terms of creative m
 
 Here is a timeline for the assignment06 and how we wrap up this course:
 
-1) by Thursday (July 30th), please complete activity02. I want you to add interactions from your first work in Framer ("what are you?" activity) to each assignment. Please provide returning flow (= transition back). If you have worked with other tools, you need to find the way to link all your work smoothly. (for example, use "open link" in Framer). You may want to add some visual cues (ex. buttons) to indicate where the viewers would visit. (ex. assignment01 icon) -- the example work will be provided but you can be creative. 
+1) by Thursday (July 30th), please complete activity02. 
 
 2) by Friday morning (July 31th, around noon), I will release the peer-review survey by the url of your first work. Please check the announcement.
 
