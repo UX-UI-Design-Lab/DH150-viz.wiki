@@ -152,6 +152,10 @@ What did you learn during this course about visualization in terms of creative m
 1) Evaluate your peer's works 
 2) Leave constructive comments
 
+The detailed rubric will be added here.
+
+---
+
 Here is a timeline for the assignment06 and how we wrap up this course:
 
 1) by Thursday (July 30th), please complete activity02. 
