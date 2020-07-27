@@ -7,7 +7,7 @@ Agenda (practice)
 
 ---
 
-### understanding animation by code
+### Understanding animation by code
 
 In this part, we will learn how computer (web browser) create the illusion of life (animation).
 
@@ -57,8 +57,8 @@ in <style>,
 
 For the animation-name, it actually calls a function named "@keyframes" -  (https://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 
-` @keyframes *animation-name* {
-` from { css_code to start with}
+` @keyframes *animation-name*{
+` from {css_code to start with}
 ` to {css-code to end with}
 ` }
 
@@ -83,10 +83,10 @@ https://www.w3schools.com/cssref/css3_pr_animation-timing-function.asp
 - linear: The animation has the same speed from start to end	
 - ease: Default value. The animation has a slow start, then fast, before it ends slowly	
 - ease-in: The animation has a slow start	
-- ease-out	The animation has a slow end	
-- ease-in-out	The animation has both a slow start and a slow end
+- ease-out: The animation has a slow end	
+- ease-in-out: The animation has both a slow start and a slow end
 
-<img src="https://UX-UI-Design-Lab.=github.io/DH150-viz/images/viz-Animation_ease.jpg">
+<img src="https://UX-UI-Design-Lab.github.io/DH150-viz/images/viz-Animation_ease.jpg">
 
 
 ---
