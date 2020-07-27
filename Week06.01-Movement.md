@@ -1,7 +1,7 @@
 Agenda (theory):
-1. animation: illusion of life, 12 principles of animation (Disney)
+1. Animation: illusion of life, 12 principles of animation (Disney)
 2. Understanding the rules of nature, simulation of the movement
-3. motion parallax, perception of movement 
+3. Motion parallax, perception of movement 
 4. Psychology of animation and perception of time/reality (modern Gestalt theories)
 
 Activity: examples of animations, from Disney
@@ -12,7 +12,7 @@ Activity: film theory (montage)
 
 ### Animation
 
-Illusion of life, 12 principles of animation (Disney)
+When we talk about movement/motion and visualization, we often associate animation film. Let's start from there. 
 
 Animate means, by definition, about life and soul. So, animation means giving a sense of life. The animation on the screen is to create an illusion of life. 
 
@@ -35,9 +35,21 @@ Please watch [Illusion of Life] -- https://vimeo.com/93206523
 11. Solid Drawing (same or different as Weight)
 12. Appeal
 
-Can you explain each principle in your own term?
+Can you explain each principle in your own term? Do you feel familiar with any of the principle provided above? (or not familiar with?)
 
-They are based on the observation of the rule of nature -- how we use our body to spring out to jump, how an object is influenced by Newton's law of motion. These principles are not mutually exclusive; and some principles are more of drawing/keyframe techniques. It is useful to understand how animation designer's interpret the motions and used the visual cues to help viewers to create the illusion as if the drawing has a life in it. (http://frankandollie.com/PhysicalAnimation.html)
+Which principle is this clip demonstrating?
+
+![bambi](https://ohmy.disney.com/wp-content/uploads/2016/07/Bambi.gif)
+
+How about this?
+
+![untangled](https://ohmy.disney.com/wp-content/uploads/2016/07/Rapunzel.gif)
+
+###### Check the answers or find more examples here: https://ohmy.disney.com/movies/2016/07/20/twelve-principles-animation-disney/
+
+Those principles are based on the observation of the rule of nature -- how we use our body to spring out to jump, how an object is influenced by Newton's law of motion. These principles are not mutually exclusive; and some principles are more of drawing/keyframe techniques. It is useful to understand how animation designer's interpret the motions and used the visual cues to help viewers to create the illusion as if the drawing has a life in it. (http://frankandollie.com/PhysicalAnimation.html)
+
+
 
 ### Simulation of the movement
 
