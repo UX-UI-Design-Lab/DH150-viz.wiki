@@ -112,7 +112,7 @@ In short, the movement we perceive is NOT the reality but something we construct
 
 The perception of movement seems to be a necessary skill to survive -- here is an excerpt from the visual intelligence how a patient who was injured a specific part of brain related with (the construction of) movement.
 
-<img src="https://UX-UI-Design-Lab.github.io/images/viz-intelligence-p140.png" width="400px">
+<img src="https://UX-UI-Design-Lab.github.io/DH150-viz/images/viz-intelligence-p140.png" width="400px">
 
 ---
 
