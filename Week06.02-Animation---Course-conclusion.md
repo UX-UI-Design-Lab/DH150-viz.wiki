@@ -105,10 +105,10 @@ In framer, when you add interactions (+) on the right side, you will choose
 2) transition: what type of visual transition effect you want to apply? 
 - fade: changes in transparency (alpha value in color)
 - flip: changes in rotation 
-- instant
-- magic motion
+- instant: no transition, just immediate/instant change
+- magic motion: some style of animation Framer developed and used as a default transition
 - modal: showing a popup box (centered)
-- overlay:
+- overlay:peeking/sliding from the side
 - push: changes in position (sliding)
 - or goto somewhere, by url or back
 3) then, you will decide the details of animation (timing)
