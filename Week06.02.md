@@ -135,9 +135,11 @@ I want you to add interactions from your first work in Framer ("what are you?" a
 
 ---
 
-Conclusion
+### Conclusion
 
-Reading: visual thinking for design, ch. 8: creative meta-seeing, by C. Ware
+So, this is the last part of visualization topic I wanted to introduce you. Hope you find something interesting and useful for your future career and your intellectual/practical development. As the last activity, I want you to read this chapter and think about what visualization means and what you learned. 
+
+Reading: visual thinking for design, ch. 8: creative meta-seeing, by C. Ware (CCLE)
 
 Activity03: Reflection of the course 
 
