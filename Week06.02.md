@@ -50,17 +50,17 @@ You don't need to remember all css code, but what you may need to check is how t
 
 in <style>, 
 
-> #something_to_be_animated {
-> ...
-> animation: animation-name, duration, timing, delay, iteration;
-> ...}
+` #something_to_be_animated {
+` ...
+` animation: animation-name, duration, timing, delay, iteration;
+` ...}
 
 For the animation-name, it actually calls a function named "@keyframes" -  (https://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 
-> @keyframes *animation-name* {
-> from { css_code to start with}
-> to {css-code to end with}
-> }
+` @keyframes *animation-name* {
+` from { css_code to start with}
+` to {css-code to end with}
+` }
 
 What you set up for the animation (in css) are these:
 - animation-name (what do you want to call this animation?)
