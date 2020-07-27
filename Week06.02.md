@@ -1,9 +1,90 @@
-(practice)
+Agenda (practice)
+
 1. understanding css animation, @keyframes and transition
 2. animatable 
 3. ease in-out, linear
 4. interactivity as an extension of animation
+
 ---
+
+In this part, we will learn how computer (web browser) create the illusion of life (animation).
+
+The animation is the visual presentation of change over time. So it is not much of structural changes, but just visual style. So, the relevant technology of web-animation is CSS (Cascading Style Sheet).
+
+The animators have developed visual language by mimicking the movement in Nature -- and it is very much related to Math formula (as we reviewed with natural simulation). Pretty much part of the simulation is about how fast you want to make the changes -- or "accelerate" -- it can be caused by gravity or some other forces (from inside or from outside). 
+
+https://www.khanacademy.org/computing/pixar/animate/ball/v/animation-1a
+
+This is the traditional technique how you creates Frames (the unit of visual changes). You can make a change a little by little by frame (like stop motion animation or flip-book animation).
+
+https://www.khanacademy.org/computing/pixar/animate/ball/v/a2-quick
+
+Or, you can use your assistant (= computer nowadays but in old time the interns) to work on the detailed frames (=inbetween) when you design the main changes (= keyframes).
+
+https://www.khanacademy.org/computing/pixar/animate/ball/v/animate-4
+
+And add some shape morphing, you can make the animation more realistic (=squash and stretch when the object starts and ends the movement).
+
+######. Note: Feel free to check this course on animation basic concept -- https://www.khanacademy.org/computing/pixar/animate
+
+In web-coding, you will use style-related code to change the visuals. There are two types of code you can use: animation and transition.
+
+- Transition is a classic version of simple animation, with only two basic frames. No repeat. Not much reusable.
+- Animation is a recently added css code for more sophisticated animation. You can add more frames, set the repetition (infinite = forever repeating), you can name it as specific function so you can reuse it. 
+
+(note: of course there are other options of creating animation on web -- using canvas and javascript or using svg animation attribute -- but it needs too much programming to be explained so I will simply go with CSS animation only)
+
+When you want to animate something on web, you need to first check if you can make it animated -- because some elements are pretty stubborn (metaphorically), it sometimes doesn't cooperate with css code. 
+
+Here is the list of animatable CSS properties: https://www.w3schools.com/cssref/css_animatable.asp
+
+Something you may want to remember is, you can change roundness (so rectangle to circle), and the colors, positions/rotate/scale (transform). I should say that the list properties are growing -- and very frequently updated. (the font-size was not animatable several years ago for example).
+
+You don't need to remember all css code, but what you may need to check is how to setup the animation. Because that is how most prototyping tools (xd, figma, invision, framer) make the animation. 
+
+in <style>, 
+
+#something_to_be_animated {
+...
+animation: animation-name, duration, timing, delay, iteration;
+...}
+
+For the animation-name, it actually calls a function named "@keyframes" -  (https://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
+
+@keyframes *animation-name* {
+ from { css_code to start with}
+ to {css-code to end with}
+}
+
+* you don't need to remember this code, but for your curiosity. 
+
+What you set up for the animation (in css) are these:
+- animation-name (what do you want to call this animation?)
+- animation-duration (how long do you want to make this change happen?)
+- animation-timing-function (how, fast or slow or complicated, do you want to make that change happen?)
+- animation-delay (when do you want to start the change? immediately or a bit later?)
+- animation-iteration-count (how many times do you want to repeat the change?)
+- animation-direction ( -- too technical so I skip it)
+- animation-fill-mode ( -- too technical again)
+- animation-play-state (-- too technical)
+
+so, for the "too technical" parts, you can refer to this: https://www.w3schools.com/cssref/css3_pr_animation.asp
+
+The important think I want to understand is "timing-function" -- it is about the manipulation of force and acceleration. 
+https://www.w3schools.com/cssref/css3_pr_animation-timing-function.asp
+
+- linear: The animation has the same speed from start to end	
+- ease: Default value. The animation has a slow start, then fast, before it ends slowly	
+- ease-in: The animation has a slow start	
+- ease-out	The animation has a slow end	
+- ease-in-out	The animation has both a slow start and a slow end
+
+<img src="viz-Animation_ease.jpg">
+
+
+
+---
+
 Activity01: Understanding web animation
 
 Visit this quiz in Khan academy https://www.khanacademy.org/partner-content/pixar/animate/ball/e/animation-101 and solve 7 questions -- provide the screenshot you mastered the quiz.
