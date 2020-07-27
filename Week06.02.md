@@ -7,6 +7,8 @@ Agenda (practice)
 
 ---
 
+### understanding animation by code
+
 In this part, we will learn how computer (web browser) create the illusion of life (animation).
 
 The animation is the visual presentation of change over time. So it is not much of structural changes, but just visual style. So, the relevant technology of web-animation is CSS (Cascading Style Sheet).
@@ -25,7 +27,10 @@ https://www.khanacademy.org/computing/pixar/animate/ball/v/animate-4
 
 And add some shape morphing, you can make the animation more realistic (=squash and stretch when the object starts and ends the movement).
 
-######. Note: Feel free to check this course on animation basic concept -- https://www.khanacademy.org/computing/pixar/animate
+###### Note: Feel free to check this course on animation basic concept -- https://www.khanacademy.org/computing/pixar/animate
+
+---
+### Transition vs. Animation, animatable
 
 In web-coding, you will use style-related code to change the visuals. There are two types of code you can use: animation and transition.
 
@@ -38,25 +43,24 @@ When you want to animate something on web, you need to first check if you can ma
 
 Here is the list of animatable CSS properties: https://www.w3schools.com/cssref/css_animatable.asp
 
-Something you may want to remember is, you can change roundness (so rectangle to circle), and the colors, positions/rotate/scale (transform). I should say that the list properties are growing -- and very frequently updated. (the font-size was not animatable several years ago for example).
+---
+### animation attributes
 
 You don't need to remember all css code, but what you may need to check is how to setup the animation. Because that is how most prototyping tools (xd, figma, invision, framer) make the animation. 
 
 in <style>, 
 
-#something_to_be_animated {
-...
-animation: animation-name, duration, timing, delay, iteration;
-...}
+> #something_to_be_animated {
+> ...
+> animation: animation-name, duration, timing, delay, iteration;
+> ...}
 
 For the animation-name, it actually calls a function named "@keyframes" -  (https://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 
-@keyframes *animation-name* {
- from { css_code to start with}
- to {css-code to end with}
-}
-
-* you don't need to remember this code, but for your curiosity. 
+> @keyframes *animation-name* {
+> from { css_code to start with}
+> to {css-code to end with}
+> }
 
 What you set up for the animation (in css) are these:
 - animation-name (what do you want to call this animation?)
@@ -70,6 +74,9 @@ What you set up for the animation (in css) are these:
 
 so, for the "too technical" parts, you can refer to this: https://www.w3schools.com/cssref/css3_pr_animation.asp
 
+---
+### ease-in/ ease-out: timing options
+
 The important think I want to understand is "timing-function" -- it is about the manipulation of force and acceleration. 
 https://www.w3schools.com/cssref/css3_pr_animation-timing-function.asp
 
@@ -79,8 +86,7 @@ https://www.w3schools.com/cssref/css3_pr_animation-timing-function.asp
 - ease-out	The animation has a slow end	
 - ease-in-out	The animation has both a slow start and a slow end
 
-<img src="viz-Animation_ease.jpg">
-
+<img src="https://UX-UI-Design-Lab.=github.io/DH150-viz/images/viz-Animation_ease.jpg">
 
 
 ---
