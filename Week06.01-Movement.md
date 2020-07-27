@@ -4,10 +4,6 @@ Agenda (theory):
 3. Motion parallax, perception of movement 
 4. Psychology of animation and perception of time/reality (modern Gestalt theories)
 
-Activity: examples of animations, from Disney
-Non-Disney, animation techniques
-Activity: film theory (montage)
-
 ---
 
 ### Animation
@@ -118,10 +114,20 @@ The perception of movement seems to be a necessary skill to survive -- here is a
 
 <img src="https://UX-UI-Design-Lab.github.io/images/viz-intelligence-p140.png" width"400px">
 
-
 ---
 
-motion parallax, 
+Motion parallax is another example of how movement helps our survival. (and how easily we can manipulate the distance from the objects we see) 
+
+[![Parallax examples in Game](https://img.youtube.com/vi/z9tBce8eFqE/0.jpg)](https://youtu.be/z9tBce8eFqE)
+
+
+When we see the objects in a distance, we compare the distance by the changes in position from our own perspective in relocation. The farthest object will move slowest, the closest object will move fast when I move around. 
+
+In web, the designers applies the parallax scrolling, which means the farthest on the background will scroll less than the closest contents in focus. 
+
+https://www.w3schools.com/howto/tryhow_css_parallax_demo.htm
+
+###### https://www.w3schools.com/howto/howto_css_parallax.asp
 
 
 ---
