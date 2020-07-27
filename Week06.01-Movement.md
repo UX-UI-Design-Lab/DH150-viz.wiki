@@ -49,8 +49,6 @@ How about this?
 
 Those principles are based on the observation of the rule of nature -- how we use our body to spring out to jump, how an object is influenced by Newton's law of motion. These principles are not mutually exclusive; and some principles are more of drawing/keyframe techniques. It is useful to understand how animation designer's interpret the motions and used the visual cues to help viewers to create the illusion as if the drawing has a life in it. (http://frankandollie.com/PhysicalAnimation.html)
 
-
-
 ### Simulation of the movement
 
 The best way to create the illusion (or in computer system, to create the reality) is to simulate the nature. In nature, the source of motion comes from "force" -- which may not be visible, but we can only see the effect of the force. Most importantly, Force has a direction and the magnitude (so represented by vector). If there is no force, the object doesn't move; if there were any force unbalanced, the object would move. If the object is heavier, it is hard to move; if it is lighter, it is easier to move; As times goes, the movement can be accelerated or decelerated, or stay consistent (in that moment, the forces from the various direction are perfectly balanced, so won't make any change). Here are some examples of Processing, how to simulate the perfect world --  https://natureofcode.com/book/chapter-2-forces/
@@ -94,21 +92,35 @@ You see the red column is moving
 ![](http://www.cogsci.uci.edu/~ddhoff/pldthin.gif)
 ![](http://www.cogsci.uci.edu/~ddhoff/pldthinner2.gif)
 
-You feel that your eyes are moving down (or the shapes are going up). But in different speed.
+You feel that your eyes are moving down (or the shapes are going up) in different speed. But nothing is actually moving.
 
 ![](http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html)
-###### http://www.cogsci.uci.edu/~ddhoff/vi6fig16.html
-This looks moving toward the different direction. 
+
+This looks moving toward the different direction. two gratings appear to move diagonally, but When two gratings overlapped, the plaid appears to move upward rather than along diagonals. Why?
 
 ![](http://www.cogsci.uci.edu/~ddhoff/wheel.gif)
 
+There are two dots -- moving on a different track. But why does the dot looks circling around the other one?
+
 ![](http://www.cogsci.uci.edu/~ddhoff/phi-arc.gif)
-###### http://www.cogsci.uci.edu/~ddhoff/vi6fig4.html
+
+Can you see the circle is jumping?
 
 ![](http://www.cogsci.uci.edu/~ddhoff/phi-square.gif)
-###### http://www.cogsci.uci.edu/~ddhoff/vi6fig5.html
+
+But why here the circle is not jumping? 
+
+In short, the movement we perceive is NOT the reality but something we construct (or some people "re"-construct) in our mind -- and according to D. Hoffman it is for our survival for fitness.
+
+[![Do we see reality as it is? | Donald Hoffman](https://img.youtube.com/vi/oYp5XuGYqqY/0.jpg)](https://youtu.be/oYp5XuGYqqY)
+
+The perception of movement seems to be a necessary skill to survive -- here is an excerpt from the visual intelligence how a patient who was injured a specific part of brain related with (the construction of) movement.
+
+<img src="https://UX-UI-Design-Lab.github.io/images/viz-intelligence-p140.png" width"400px">
+
 
 ---
+
 motion parallax, 
 
 
