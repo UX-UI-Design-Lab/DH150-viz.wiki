@@ -158,11 +158,31 @@ https://youtu.be/1F5ICP9SYLU
 
 ##### for more http://www.interactivearchitecture.org/visual-motion-perception-in-projected-space.html
 
-If the changes are too dramatic, or out of expected range, people may not perceive the movement as realistic. Or, we can perceive something we couldn't perceive before like flower blooming. It has been reported that the motion range that human feel comfortable with the changes is from 0.5cm to 4 cm per second of vivsual angle. [Dzhafarov et al., 1993](https://link.springer.com/content/pdf/10.3758/BF03211798.pdf) 
+If the changes are too dramatic, or out of expected range, people may not perceive the movement as realistic. Or, we can perceive something we couldn't perceive before like flower blooming. It has been reported that the motion range that human feel comfortable with the changes is from 0.5cm to 4 cm per second of visual angle. [Dzhafarov et al., 1993](https://link.springer.com/content/pdf/10.3758/BF03211798.pdf) 
+
+---
+
+Perception of causality
+
+https://youtu.be/e_jKNlC2YKo
+
+As you can see in the video, it needs some precise timing to create an illusion that the first (launching) ball seems to hit(entraining) the second ball to move (triggering). The second ball should start moving(?) within 70 milliseconds of contact (otherwise, we perceive them stuck together). (Michotte, 1963) The Perception of Causality)
+
+---
+
+Beyond the causality in Nature, we also tend to find some story from our understanding of the motion information. 
+
+[![Heider and Simmel (1944) animation](https://img.youtube.com/vi/1F5ICP9SYLU/0.jpg)](https://youtu.be/1F5ICP9SYLU?t=229)
+
+This group of dots with some reason looks like walking and dancing human figure.
+ 
+[![Heider and Simmel (1944) animation](https://img.youtube.com/vi/VTNmLt7QX8E/0.jpg)](https://youtu.be/VTNmLt7QX8E)
+
+And can you tell me what is happening in this video between big and small triangles and the circle? Doesn't it sound(?) familiar? Do you think other people would find the same or different story?
+
+So, it is another dimension of the interaction between the meaning and the visuals. 
 
 ---
 
 
-
-[![Heider and Simmel (1944) animation](https://img.youtube.com/vi/VTNmLt7QX8E/0.jpg)](https://youtu.be/VTNmLt7QX8E)
 
