@@ -134,4 +134,35 @@ https://www.w3schools.com/howto/tryhow_css_parallax_demo.htm
 
 ### Psychology of animation 
 
-https://youtu.be/VTNmLt7QX8E
+It can be understood that the construction of movement (animation) is finding pattern between the images that changes by time. 
+
+First, you need to have a least two images [or frames] that are difference. 
+
+Second, the difference should be understandable -- or easily connected to form a pattern. (= correspondence). 
+
+The correspondence problem refers to "the requirement that elements in one image must be matched by the visual system with the same elements in another image when the two images differ from one another in some respect. In stereopsis, the features seen through the left eye must be matched to the features seen through the right eye before depth information can be inferred. In apparent movement, the elements in one stationary image must be matched with the same elements in the next stationary image if the elements are to be perceived as moving. Theories of object recognition must take into account the ability to recognize objects as the same, even though they may appear from different perspectives in two different scenes. The correspondence problem is solved effortlessly by the visual system but has proven to be extremely difficult to solve in artificial vision." (https://dictionary.apa.org/correspondence-problem).
+
+When we want to create an illusion that a pattern is moving (like moving boxes on the conveyer belt or circling a wheel), the distance between the pattern elements is important factor -- we will change the position of the element into the half of that distance (so in the middle of the pattern elements), no more than that. If that distance is manipulated in a wrong way, it creates "wagon-wheel effect" that the direction of movement seems turning opposite. Check this video about the wheel from the scene Stagecoach(1939).
+
+https://youtu.be/X4jF3xTxKWM?t=295
+
+###### for more information https://www.wired.com/story/the-wagon-wheel-effect-shows-the-limits-of-the-human-brain/
+
+It is related with the perceived speed of the object -- if the object position has been changed much more than expected, our brain over-calculate the information. Or our perception of time. 
+
+---
+
+The perception of movement is highly contextual -- and deeply influenced by the frame. You can see the dot moving as up and down within the frame, but without frame, the dot is moving diagonal as you can see in the following video. 
+
+https://youtu.be/1F5ICP9SYLU
+
+##### for more http://www.interactivearchitecture.org/visual-motion-perception-in-projected-space.html
+
+If the changes are too dramatic, or out of expected range, people may not perceive the movement as realistic. Or, we can perceive something we couldn't perceive before like flower blooming. It has been reported that the motion range that human feel comfortable with the changes is from 0.5cm to 4 cm per second of vivsual angle. [Dzhafarov et al., 1993](https://link.springer.com/content/pdf/10.3758/BF03211798.pdf) 
+
+---
+
+
+
+[![Heider and Simmel (1944) animation](https://img.youtube.com/vi/VTNmLt7QX8E/0.jpg)](https://youtu.be/VTNmLt7QX8E)
+
