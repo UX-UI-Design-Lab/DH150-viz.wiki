@@ -114,6 +114,8 @@ The perception of movement seems to be a necessary skill to survive -- here is a
 
 <img src="https://UX-UI-Design-Lab.github.io/DH150-viz/images/viz-intelligence-p140.png" width="400px">
 
+###### Visual Intelligence p.140 by D. Hoffman
+
 ---
 
 Motion parallax is another example of how movement helps our survival. (and how easily we can manipulate the distance from the objects we see) 
