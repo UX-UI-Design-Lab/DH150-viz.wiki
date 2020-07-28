@@ -80,11 +80,11 @@ so, for the "too technical" parts, you can refer to this: https://www.w3schools.
 The important think I want to understand is "timing-function" -- it is about the manipulation of force and acceleration. 
 https://www.w3schools.com/cssref/css3_pr_animation-timing-function.asp
 
-- linear: The animation has the same speed from start to end	
-- ease: Default value. The animation has a slow start, then fast, before it ends slowly	
-- ease-in: The animation has a slow start	
-- ease-out: The animation has a slow end	
-- ease-in-out: The animation has both a slow start and a slow end
+- linear: The animation has the same speed from start to end (like sliding on the ice, without any friction)	
+- ease: Default value. The animation has a slow start, then fast, before it ends slowly	(imagine a pendulum or swing)
+- ease-in: The animation has a slow start (like falling down)	
+- ease-out: The animation has a slow end (like slow down and stop the toy car by losing energy)
+- ease-in-out: The animation has both a slow start and a slow end (a pendulum or swing) --  in short "ease"
 
 <img src="https://UX-UI-Design-Lab.github.io/DH150-viz/images/viz-Animation_ease.jpg">
 
